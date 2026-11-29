@@ -121,6 +121,7 @@ button{font:inherit;cursor:pointer;border:0;background:0;color:inherit}
 .catalog-tools{display:grid;grid-template-columns:minmax(180px,1.5fr) repeat(2,minmax(150px,1fr)) auto;gap:9px;margin:0 0 18px}.catalog-tools input,.catalog-tools select{min-width:0;background:#10171e;border:1px solid var(--line);color:var(--text);padding:11px 12px;border-radius:8px;font:inherit;font-size:12px}.product-note{font-size:11px;color:var(--muted);line-height:1.4}.product-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}.product-tags span{font-size:9px;color:#cbd5dd;background:#25313b;border:1px solid #36434f;padding:3px 6px;border-radius:20px}.product-actions .btn{background:#168b49;color:#fff}.product-actions .btn:hover,.wa-float:hover{background:#25d366}.wa-float{background:#168b49;right:16px;bottom:16px;left:auto;width:auto}.social[href*="wa.me"]{border-color:#25d366;background:#123a27}.social[href*="wa.me"] img{filter:none}.cart-panel{display:none;position:sticky;bottom:12px;z-index:80;margin:18px 0;padding:14px;background:#101820;border:1px solid #25d366;border-radius:12px;box-shadow:0 12px 35px #0009}.cart-panel.open{display:block}.cart-panel p{font-size:12px;color:var(--muted);margin:8px 0}.map-link{display:inline-block;margin-top:10px;color:#25d366;font-weight:700;font-size:13px}.product-grid{align-items:stretch}.product-card{cursor:default}.product-image{background:#f5f6f7}.product-image img{mix-blend-mode:multiply}.product-info h3{min-height:34px}
 @media(max-width:760px){.catalog-tools{grid-template-columns:1fr 1fr}.catalog-tools input{grid-column:1/-1}.hero{min-height:390px}.hero-content{padding:40px 18px}.hero-kicker{font-size:22px}.brand img{width:34px;height:34px}}
 @media(max-width:420px){.catalog-tools{grid-template-columns:1fr}.catalog-tools input{grid-column:auto}.hero{min-height:360px}.product-info{padding:9px}.product-info h3{font-size:12px}}
+.reveal{opacity:1!important;transform:none!important}.static-product[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -226,77 +227,5 @@ button{font:inherit;cursor:pointer;border:0;background:0;color:inherit}
     </div>
   </div>
 </div>
-<script>
-const items=[{id:"19_multivarka",code:"TS-MV-24",name:"Мультиварка 24В",cat:"kitchen",desc:"Компактная мультиварка 24В для кабины."},
-{id:"27_chainik500",code:"TS-KET-05",name:"Чайник 24В 0.5л",cat:"kitchen",desc:"Небольшой чайник 24В. Быстрый нагрев."},
-{id:"26_chainik12",code:"TS-KET-12",name:"Чайник 24В 1.2л",cat:"kitchen",desc:"Большой чайник 24В для дальних рейсов."},
-{id:"11_duyka",code:"TS-HT-01",name:"Пневмопистолет со спиральным шлангом",cat:"kitchen",desc:"Пневмопистолет со спиральным шлангом для продувки и очистки."},
-{id:"07_derzhatel",code:"TS-HOLD-01",name:"Держатель телефона",cat:"holders",desc:"Надёжный держатель телефона."},
-{id:"08_derzhatel2",code:"TS-HOLD-02",name:"Держатель планшета",cat:"holders",desc:"Держатель для телефона или планшета."},
-{id:"15_klipsy",code:"TS-CL-01",name:"Клипсы для кабелей",cat:"holders",desc:"Клипсы для организации кабелей в кабине."},
-{id:"12_zaryadka",code:"TS-CHG-01",name:"Зарядка 24В",cat:"holders",desc:"Многопортовая зарядка для розетки 24В."},
-{id:"29_charger",code:"TS-CHG-02",name:"USB зарядка 24В",cat:"holders",desc:"USB-зарядка для грузовика."},
-{id:"13_kabel",code:"TS-CB-01",name:"Кабель зарядки",cat:"holders",desc:"Прочный зарядный кабель."},
-{id:"05_gabarity",code:"TS-LED-01",name:"Габариты прицепа",cat:"light",desc:"Габаритные огни прицепа."},
-{id:"20_podsvetka",code:"TS-LED-02",name:"Подсветка кабины",cat:"light",desc:"Дополнительная LED-подсветка кабины."},
-{id:"25_fonar",code:"TS-FL-01",name:"Налобный фонарь",cat:"light",desc:"Фонарь с креплением на голову."},
-{id:"24_termokruzhka",code:"TS-TM-01",name:"Термокружка",cat:"comfort",desc:"Держит напиток горячим или холодным."},
-{id:"23_termo610",code:"TS-TM-02",name:"Термос 610 мл",cat:"comfort",desc:"Термос для дальних рейсов."},
-{id:"14_kanistra",code:"TS-CAN-10",name:"Канистра 10 л",cat:"comfort",desc:"Канистра для воды 10 литров."},
-{id:"16_kovrik",code:"TS-MAT-01",name:"Коврик в салон",cat:"comfort",desc:"Прочный коврик в кабину."},
-{id:"31_schetka",code:"TS-BR-01",name:"Щётка для снега",cat:"comfort",desc:"Щётка для снега и льда."},
-{id:"21_pylesos",code:"TS-VAC-01",name:"Автопылесос",cat:"comfort",desc:"Компактный пылесос для кабины."},
-{id:"03_aromatizator",code:"TS-AIR-01",name:"Ароматизатор",cat:"comfort",desc:"Ароматизатор в кабину."},
-{id:"01_cup_450ml",code:"TS-CUP-01",name:"Кружка 450 мл",cat:"comfort",desc:"Повседневная кружка в кабину."},
-{id:"32_zhilet",code:"TS-VEST-01",name:"Жилет сигнальный",cat:"safety",desc:"Сигнальный жилет повышенной видимости.",img:"incoming/жилет.jpg"},
-{id:"33_perchatki",code:"TS-GLV-01",name:"Перчатки рабочие",cat:"safety",desc:"Прочные рабочие перчатки для погрузки.",img:"incoming/перчатки.jpg"}];
-const grid=document.getElementById('grid');
-const modal=document.getElementById('modal');
-const IMG="../truckstop-images/";
-function path(p){return p.img?(IMG+p.img):(IMG+"products/"+p.id+".jpg")}
-function wa(n){return "https://wa.me/995511493394?text="+encodeURIComponent("Здравствуйте Truck Stop! Хочу заказать: "+n)}
-function render(list){
-  grid.innerHTML=list.map(p=>`<article class="product-card" data-id="${p.id}" data-cat="${p.cat}">
-    <div class="product-image"><img src="${path(p)}" alt="${p.name}" loading="lazy" width="400" height="400"></div>
-    <div class="product-info">
-      <div class="sku">${p.code}</div>
-      <h3>${p.name}</h3>
-      <div class="product-actions">
-        <button class="btn btn-ghost" style="border-color:var(--line)">Подробнее</button>
-        <a class="btn btn-wa" href="${wa(p.name)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">WhatsApp</a>
-      </div>
-    </div>
-  </article>`).join("");
-  grid.querySelectorAll(".product-card").forEach(c=>c.addEventListener("click",e=>{if(!e.target.closest("a"))openModal(c.dataset.id)}));
-}
-function openModal(id){
-  const p=items.find(x=>x.id===id);if(!p)return;
-  document.getElementById("mimg").src=path(p);
-  document.getElementById("mtitle").textContent=p.name;
-  document.getElementById("msku").textContent=p.code;
-  document.getElementById("mdesc").textContent=p.desc;
-  document.getElementById("mwa").href=wa(p.name);
-  modal.classList.add("open");document.body.style.overflow="hidden";
-}
-function closeModal(){modal.classList.remove("open");document.body.style.overflow=""}
-document.getElementById("modal-close").onclick=closeModal;
-document.getElementById("modal-close-2").onclick=closeModal;
-modal.onclick=e=>{if(e.target===modal)closeModal()};
-document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
-document.querySelectorAll(".cat").forEach(c=>c.addEventListener("click",()=>{
-  document.querySelectorAll(".cat").forEach(x=>x.classList.remove("active"));
-  c.classList.add("active");
-  const f=c.dataset.f;
-  render(f==="all"?items:items.filter(p=>p.cat===f));
-}));
-render(items);
-if("IntersectionObserver" in window){
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("vis");io.unobserve(e.target)}}),{threshold:.12});
-  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
-}else document.querySelectorAll(".reveal").forEach(el=>el.classList.add("vis"));
-</script>
-<script>
-(()=>{const grid=document.getElementById('grid');if(!grid)return;const cards=[...grid.querySelectorAll('.static-product')];const search=document.getElementById('product-search'),brand=document.getElementById('brand-filter'),voltage=document.getElementById('voltage-filter'),panel=document.getElementById('cart-panel'),count=document.getElementById('cart-count'),items=[];const cart=new Map();function filter(){const q=(search.value||'').toLowerCase();cards.forEach(c=>{const okText=c.innerText.toLowerCase().includes(q);const okBrand=brand.value==='all'||c.dataset.brand===brand.value;const okVoltage=voltage.value==='all'||c.dataset.voltage===voltage.value;c.hidden=!(okText&&okBrand&&okVoltage)})}search.addEventListener('input',filter);brand.addEventListener('change',filter);voltage.addEventListener('change',filter);cards.forEach(c=>{const b=document.createElement('button');b.className='btn btn-wa';b.type='button';b.textContent="В корзину";b.addEventListener('click',()=>{const id=c.dataset.id;cart.set(id,(cart.get(id)||0)+1);count.textContent=[...cart.values()].reduce((a,b)=>a+b,0);panel.classList.add('open');document.getElementById('cart-items').textContent=[...cart].map(([id,n])=>{const el=cards.find(x=>x.dataset.id===id);return el.querySelector('h3').textContent+' × '+n}).join(' · ')});c.querySelector('.product-actions').appendChild(b)});document.getElementById('cart-open').addEventListener('click',()=>panel.classList.toggle('open'));document.getElementById('cart-send').addEventListener('click',()=>{if(!cart.size)return;const lines=[...cart].map(([id,n])=>{const el=cards.find(x=>x.dataset.id===id);return el.querySelector('h3').textContent+' ('+el.querySelector('.sku').textContent+') × '+n});const msg="Здравствуйте! Хочу заказать:"+'\\n'+lines.join('\\n');location.href='https://wa.me/995511493394?text='+encodeURIComponent(msg)})})();
-</script>
 </body>
 </html>
