@@ -116,7 +116,7 @@ button{font:inherit;cursor:pointer;border:0;background:0;color:inherit}
 
 /* Truck Stop usability and responsive refinement */
 .brand img{width:38px;height:38px;object-fit:contain}.brand{gap:9px}
-.hero{min-height:440px;max-height:560px;align-items:center}.hero-bg img{object-fit:cover;object-position:center;opacity:.72;animation:ken 24s ease-in-out infinite alternate}.hero-ov{background:linear-gradient(90deg,rgba(5,9,13,.94),rgba(5,9,13,.64) 48%,rgba(5,9,13,.28)),linear-gradient(0deg,rgba(5,9,13,.55),transparent 60%)}.hero-content{padding-top:52px;padding-bottom:52px}.hero-kicker{font-size:clamp(20px,3vw,32px);letter-spacing:.12em;color:#fff;text-shadow:0 3px 20px #000}44%,46%{opacity:.9}45%,47%{opacity:.25}}
+.hero{min-height:440px;max-height:560px;align-items:center}.hero-bg img{object-fit:cover;object-position:center;opacity:.72;animation:ken 24s ease-in-out infinite alternate}.hero-ov{background:linear-gradient(90deg,rgba(5,9,13,.94),rgba(5,9,13,.64) 48%,rgba(5,9,13,.28)),linear-gradient(0deg,rgba(5,9,13,.55),transparent 60%)}.hero-content{padding-top:52px;padding-bottom:52px}.hero-kicker{font-size:clamp(20px,3vw,32px);letter-spacing:.12em;color:#fff;text-shadow:0 3px 20px #000}
 .nav{min-height:64px}.brand img{max-width:42px}.nav-cta{display:none}
 .catalog-tools{display:grid;grid-template-columns:minmax(180px,1.5fr) repeat(2,minmax(150px,1fr)) auto;gap:9px;margin:0 0 18px}.catalog-tools input,.catalog-tools select{min-width:0;background:#10171e;border:1px solid var(--line);color:var(--text);padding:11px 12px;border-radius:8px;font:inherit;font-size:12px}.product-note{font-size:11px;color:var(--muted);line-height:1.4}.product-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}.product-tags span{font-size:9px;color:#cbd5dd;background:#25313b;border:1px solid #36434f;padding:3px 6px;border-radius:20px}.product-actions .btn{background:#168b49;color:#fff}.product-actions .btn:hover,.wa-float:hover{background:#25d366}.wa-float{background:#168b49;right:16px;bottom:16px;left:auto;width:auto}.social[href*="wa.me"]{border-color:#25d366;background:#123a27}.social[href*="wa.me"] img{filter:none}.cart-panel{display:none;position:sticky;bottom:12px;z-index:80;margin:18px 0;padding:14px;background:#101820;border:1px solid #25d366;border-radius:12px;box-shadow:0 12px 35px #0009}.cart-panel.open{display:block}.cart-panel p{font-size:12px;color:var(--muted);margin:8px 0}.map-link{display:inline-block;margin-top:10px;color:#25d366;font-weight:700;font-size:13px}.product-grid{align-items:stretch}.product-card{cursor:default}.product-image{background:#f5f6f7}.product-image img{mix-blend-mode:multiply}.product-info h3{min-height:34px}
 @media(max-width:760px){.catalog-tools{grid-template-columns:1fr 1fr}.catalog-tools input{grid-column:1/-1}.hero{min-height:390px}.hero-content{padding:40px 18px}.hero-kicker{font-size:22px}.brand img{width:34px;height:34px}}
@@ -128,21 +128,6 @@ button{font:inherit;cursor:pointer;border:0;background:0;color:inherit}
 
 .clean-crop .product-image{overflow:hidden}.clean-crop[data-id="02_man"] .product-image img{transform:scale(1.25) translateY(7%)}.clean-crop[data-id="32_daf106_floor_mats"] .product-image img{transform:scale(1.24) translateY(-7%)}
 
-
-/* Final layout correction: clean hero composition and a single contained product grid */
-.hero-premium .hero-content{display:flex;flex-direction:column;align-items:center;gap:4px;width:100%}
-.hero-brand-stage{width:100%;grid-template-columns:minmax(0,1.1fr) minmax(190px,.8fr);align-items:end;gap:16px;margin:0 auto 12px}
-.hero-emblem{width:100%;max-width:560px}
-.hero-person{height:310px;justify-self:center;width:100%}
-.hero-person img{height:100%;max-width:100%;object-fit:contain;object-position:bottom}
-.hero-copy{width:100%;margin:0 auto}
-#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:stretch}
-#grid>.product-card{width:auto;min-width:0;max-width:none}
-#grid>.cart-panel{grid-column:1/-1;width:100%}
-#grid>.product-card .product-image{width:100%;aspect-ratio:1/1;max-height:none}
-@media(max-width:900px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:640px){.hero-brand-stage{grid-template-columns:minmax(0,1fr) 118px;gap:4px}.hero-person{height:210px}.hero-emblem{max-width:none}.hero-premium{min-height:480px}.hero-copy .hero-kicker{font-size:20px}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
-@media(max-width:380px){.hero-brand-stage{grid-template-columns:minmax(0,1fr) 100px}.hero-person{height:185px}}
 
 /* Truck Stop approved hero: subdued brand artwork as background, Max as brand face */
 .hero-premium{position:relative;isolation:isolate;min-height:570px;max-height:none;overflow:hidden;background:#0b1117}
@@ -169,6 +154,11 @@ button{font:inherit;cursor:pointer;border:0;background:0;color:inherit}
 @media(max-width:900px){.hero-premium,.hero-premium .hero-content{min-height:500px}.hero-layout{grid-template-columns:minmax(0,1fr) minmax(220px,.78fr);gap:12px}.hero-person{height:350px}.footer-inner-balanced{grid-template-columns:1fr 1fr;gap:22px}.footer-map-col .map-preview{max-width:100%}}
 @media(max-width:620px){.hero-premium,.hero-premium .hero-content{min-height:500px}.hero-premium .hero-content{padding:24px 16px}.hero-layout{grid-template-columns:minmax(0,1fr) 42%;gap:6px;align-items:center}.hero-copy{padding:12px 0}.hero-copy h1{font-size:clamp(27px,7vw,38px);margin-bottom:12px}.hero-copy .hero-sub{font-size:13px;line-height:1.45;margin-bottom:16px}.hero-copy .hero-actions{gap:8px}.hero-copy .hero-actions .btn{padding:10px 11px;font-size:11px}.hero-person{height:280px}.hero-person-panel .hero-kicker{font-size:clamp(13px,3.4vw,18px);letter-spacing:.10em;margin-top:5px}.hero-premium .hero-bg{background-size:cover,115% auto;background-position:center,left center}.footer-inner-balanced{grid-template-columns:1fr 1fr;gap:18px}.footer-map-col .map-preview iframe{height:112px}}
 @media(max-width:390px){.hero-premium,.hero-premium .hero-content{min-height:460px}.hero-layout{grid-template-columns:minmax(0,1fr) 40%}.hero-person{height:235px}.hero-copy h1{font-size:25px}.hero-copy .hero-sub{font-size:12px}.hero-copy .hero-actions{flex-direction:column;align-items:flex-start}.footer-inner-balanced{grid-template-columns:1fr}.footer-map-col .map-preview{max-width:100%}}
+
+.hero-premium:after{content:"";position:absolute;z-index:0;pointer-events:none;inset:0;background:radial-gradient(ellipse 2.2% 1.8% at 46.7% 53%,rgba(255,247,218,.95),rgba(255,126,52,.42) 42%,transparent 78%),radial-gradient(ellipse 2.2% 1.8% at 53.2% 53%,rgba(255,247,218,.95),rgba(255,126,52,.42) 42%,transparent 78%);opacity:.14;animation:brand-headlamp-pulse 4.8s infinite}
+@keyframes brand-headlamp-pulse{0%,34%,42%,100%{opacity:.12;filter:blur(1px)}36%,39%{opacity:.88;filter:blur(3px)}40%,41%{opacity:.28;filter:blur(1px)}}
+.hero-premium .hero-content{position:relative;z-index:1}
+@media(prefers-reduced-motion:reduce){.hero-premium:after{animation:none;opacity:.18}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Truck Stop","description":"Truck accessories and driver essentials in Tbilisi, Georgia.","telephone":"+995511493394","url":"https://alexberik.github.io/truckstop/","hasMap":"https://maps.app.goo.gl/WGLBk4DBQDrFh29R7","address":{"@type":"PostalAddress","addressLocality":"Tbilisi","addressCountry":"GE"},"geo":{"@type":"GeoCoordinates","latitude":41.809034,"longitude":44.8683641}}</script>
 <meta property="og:type" content="website"><meta property="og:title" content="Truck Stop — Truck Accessories in Tbilisi"><meta property="og:description" content="Accessories and practical gear for truck drivers. Tbilisi, Georgia."><meta property="og:image" content="https://alexberik.github.io/truckstop/truckstop-images/brand/banner.webp"><meta name="twitter:card" content="summary_large_image">
