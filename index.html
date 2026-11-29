@@ -3,115 +3,164 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Truck Stop | Truck Accessories in Tbilisi</title>
-<meta name="description" content="Online store in Tbilisi for drivers. 24V gear, holders, lighting, safety. Order via WhatsApp.">
+<title>Truck Stop | Truck Accessories & 24V Gear in Tbilisi</title>
+<meta name="description" content="Online store for truck drivers in Tbilisi. 24V kettles, phone holders, lighting, safety gear, cabin accessories. Order via WhatsApp. Delivery across Georgia.">
 <link rel="canonical" href="https://alexberik.github.io/truckstop/">
 <link rel="alternate" hreflang="en" href="https://alexberik.github.io/truckstop/">
 <link rel="alternate" hreflang="ru" href="https://alexberik.github.io/truckstop/ru/">
 <link rel="alternate" hreflang="ka" href="https://alexberik.github.io/truckstop/ka/">
+<link rel="alternate" hreflang="x-default" href="https://alexberik.github.io/truckstop/">
 <meta name="theme-color" content="#0c1217">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Truck Stop">
+<meta property="og:title" content="Truck Stop | Truck Accessories & 24V Gear in Tbilisi">
+<meta property="og:description" content="24V kettles, holders, lighting, safety gear for professional drivers. Order via WhatsApp. Delivery across Georgia.">
+<meta property="og:url" content="https://alexberik.github.io/truckstop/">
+<meta property="og:image" content="https://alexberik.github.io/truckstop/truckstop-images/brand/fb-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ka_GE">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Truck Stop | Truck Accessories in Tbilisi">
+<meta name="twitter:description" content="24V gear, holders, lighting and safety for drivers. Order via WhatsApp.">
+<meta name="twitter:image" content="https://alexberik.github.io/truckstop/truckstop-images/brand/fb-cover.jpg">
+
+<!-- LocalBusiness Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Truck Stop",
+  "description": "Truck accessories and 24V cabin gear for professional drivers in Tbilisi",
+  "url": "https://alexberik.github.io/truckstop/",
+  "telephone": "+995511493394",
+  "image": "https://alexberik.github.io/truckstop/truckstop-images/brand/logo2.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Tbilisi",
+    "addressRegion": "Tbilisi",
+    "addressCountry": "GE"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 41.809034,
+    "longitude": 44.8683641
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "09:00",
+    "closes": "20:00"
+  },
+  "priceRange": "$$",
+  "areaServed": "Georgia"
+}
+</script>
+
 <style>
-:root{--bg:#0c1217;--surface:#141b22;--card:#1a222b;--line:#2a333d;--text:#f2f4f6;--muted:#9aa3ad;--accent:#e85b2a}
+:root{--bg:#0c1217;--surface:#141b22;--card:#1a222b;--line:#2a333d;--text:#f2f4f6;--muted:#9aa3ad;--accent:#e85b2a;--wa:#25D366}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer;border:0;background:0;color:inherit}
-.site-header{position:sticky;top:0;z-index:100;background:rgba(12,18,23,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{max-width:1120px;margin:0 auto;padding:0 16px;height:56px;display:flex;align-items:center;gap:10px}
-.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px;letter-spacing:.03em;flex-shrink:0}
-.brand img{width:30px;height:30px;object-fit:contain}
-.nav-links{display:flex;align-items:center;gap:12px;margin-left:auto;font-size:12px;color:var(--muted);flex-shrink:1;min-width:0}
+
+.site-header{position:sticky;top:0;z-index:100;background:rgba(12,18,23,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1140px;margin:0 auto;padding:0 16px;min-height:60px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:16px;letter-spacing:.02em;flex-shrink:0}
+.brand img{width:36px;height:36px;object-fit:contain}
+.brand span span{color:var(--accent)}
+.nav-links{display:flex;align-items:center;gap:16px;margin-left:auto;font-size:13px;color:var(--muted)}
 .nav-links a:hover{color:#fff}
-.lang{display:flex;gap:2px;margin-left:4px;flex-shrink:0}
-.lang a{padding:3px 6px;border-radius:4px;font-size:11px;border:1px solid transparent}
-.lang a.active,.lang a:hover{border-color:var(--line);color:#fff}
-.nav-cta{background:var(--accent);color:#fff;padding:8px 12px;border-radius:999px;font-size:11px;font-weight:700;white-space:nowrap;flex-shrink:0;transition:.2s}
-.nav-cta:hover{filter:brightness(1.1);transform:translateY(-1px)}
-.hero{position:relative;min-height:min(78vh,620px);display:flex;align-items:flex-end;overflow:hidden}
-.hero-bg{position:absolute;inset:0}
-.hero-bg{background:radial-gradient(ellipse at 18% 45%,rgba(232,91,42,.12),transparent 42%),linear-gradient(135deg,#18212a,#080d12)}
-@keyframes ken{from{transform:scale(1.04)}to{transform:scale(1.12) translateX(-1%)}}
-.hero-ov{position:absolute;inset:0;background:linear-gradient(105deg,rgba(8,12,16,.93) 0%,rgba(8,12,16,.5) 55%,rgba(8,12,16,.25) 100%),linear-gradient(0deg,rgba(8,12,16,.75),transparent 50%)}
-.hero-content{position:relative;z-index:2;max-width:1120px;width:100%;margin:0 auto;padding:48px 16px 56px}
-.hero-kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:12px}
-.hero h1{font-size:clamp(30px,5.5vw,58px);line-height:1.05;font-weight:800;letter-spacing:-.02em;max-width:14ch;margin-bottom:14px}
-.hero-sub{font-size:15px;color:#c5ced6;max-width:400px;margin-bottom:22px;line-height:1.55}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:999px;font-size:12px;font-weight:700;transition:.2s}
+.lang{display:flex;gap:2px;margin-left:8px;flex-shrink:0}
+.lang a{padding:4px 8px;border-radius:5px;font-size:12px;border:1px solid transparent;font-weight:600}
+.lang a.active,.lang a:hover{border-color:var(--line);color:#fff;background:rgba(255,255,255,.06)}
+
+.hero{position:relative;min-height:480px;display:flex;align-items:center;overflow:hidden;background:#0a1016}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(105deg,rgba(8,12,16,.92) 0%,rgba(8,12,16,.55) 55%,rgba(8,12,16,.3) 100%),radial-gradient(ellipse at 70% 50%,rgba(232,91,42,.15),transparent 50%)}
+.hero-content{position:relative;z-index:2;max-width:1140px;width:100%;margin:0 auto;padding:48px 16px}
+.hero-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:14px}
+.hero h1{font-size:clamp(32px,5.5vw,56px);line-height:1.08;font-weight:800;letter-spacing:-.02em;max-width:16ch;margin-bottom:16px}
+.hero-sub{font-size:16px;color:#c5ced6;max-width:420px;margin-bottom:28px;line-height:1.55}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:999px;font-size:13px;font-weight:700;transition:.2s}
 .btn:active{transform:scale(.97)}
-.btn-primary{background:var(--accent);color:#fff}
-.btn-primary:hover{filter:brightness(1.12);transform:translateY(-2px)}
-.btn-ghost{border:1px solid rgba(255,255,255,.3);color:#fff}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:#1ebe57;transform:translateY(-2px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.28);color:#fff}
 .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
-.btn-wa{background:#1faa55;color:#fff}
-.btn-wa:hover{background:#25d366}
-.cats{border-bottom:1px solid var(--line);background:var(--surface);overflow-x:auto;-webkit-overflow-scrolling:touch}
-.cats-inner{max-width:1120px;margin:0 auto;padding:12px 16px;display:flex;gap:8px;min-width:min-content}
-.cat{padding:8px 14px;border-radius:999px;font-size:11px;font-weight:600;color:var(--muted);border:1px solid var(--line);white-space:nowrap;transition:.2s;cursor:pointer}
-.cat:hover,.cat.active{background:rgba(232,91,42,.15);color:#fff;border-color:var(--accent)}
-.section{max-width:1120px;margin:0 auto;padding:48px 16px}
-.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:20px;flex-wrap:wrap}
-.section-head h2{font-size:clamp(20px,3vw,28px);font-weight:700}
-.section-head p{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
-.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.product-card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s;display:flex;flex-direction:column}
-.product-card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(0,0,0,.4)}
-.product-image{aspect-ratio:1;background:#0f151b;padding:14px;display:grid;place-items:center}
-.product-image img{width:100%;height:100%;object-fit:contain;transition:transform .4s}
-.product-card:hover .product-image img{transform:scale(1.06)}
-.product-info{padding:12px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px;flex:1}
-.sku{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.product-info h3{font-size:13px;font-weight:600;line-height:1.3}
-.product-actions{margin-top:10px;display:flex;gap:6px}
-.product-actions .btn{flex:1;padding:8px 6px;font-size:10px}
-.modal-bg{position:fixed;inset:0;background:rgba(4,7,10,.85);backdrop-filter:blur(8px);z-index:200;display:flex;align-items:center;justify-content:center;padding:16px;opacity:0;visibility:hidden;transition:.28s}
-.modal-bg.open{opacity:1;visibility:visible}
-.modal{background:var(--surface);border:1px solid var(--line);border-radius:14px;max-width:860px;width:100%;max-height:90vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr;position:relative;transform:translateY(12px) scale(.98);transition:transform .3s cubic-bezier(.22,1,.36,1)}
-.modal-bg.open .modal{transform:none}
-.modal-media{background:#0f151b;padding:20px;display:grid;place-items:center}
-.modal-media img{max-height:50vh;width:100%;object-fit:contain}
-.modal-body{padding:22px;display:flex;flex-direction:column;gap:10px}
-.modal-body h2{font-size:20px;font-weight:700}
-.modal-desc{color:var(--muted);font-size:14px;line-height:1.55}
-.modal-close{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;font-size:18px;display:grid;place-items:center;z-index:2}
-.about{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}
-.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
-.box h3{font-size:16px;margin-bottom:10px}
+
+.benefits{display:flex;flex-wrap:wrap;gap:20px;margin-top:32px;font-size:13px;color:#b0bac4}
+.benefits span{display:flex;align-items:center;gap:6px}
+.benefits strong{color:#fff}
+
+.brands{background:var(--surface);border-bottom:1px solid var(--line);overflow-x:auto}
+.brands-inner{max-width:1140px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;gap:18px;font-size:12px;color:var(--muted);white-space:nowrap}
+.brands-inner strong{color:#fff;font-weight:600}
+.brands-inner .sep{opacity:.4}
+
+.section{max-width:1140px;margin:0 auto;padding:48px 16px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:24px;flex-wrap:wrap}
+.section-head h2{font-size:clamp(22px,3vw,28px);font-weight:700}
+.section-head p{font-size:13px;color:var(--muted)}
+
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.product-card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.product-card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(0,0,0,.35)}
+.product-image{aspect-ratio:1;background:#f4f5f6;padding:16px;display:grid;place-items:center}
+.product-image img{width:100%;height:100%;object-fit:contain}
+.product-info{padding:14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px;flex:1}
+.sku{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.product-info h3{font-size:14px;font-weight:600;line-height:1.3}
+.product-note{font-size:12px;color:var(--muted);line-height:1.4}
+.product-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.product-tags span{font-size:10px;padding:3px 8px;border-radius:20px;background:#25313b;border:1px solid #36434f;color:#cbd5dd}
+.tag-stock{background:#143d2a!important;border-color:#25D366!important;color:#8dffb5!important}
+.product-actions{margin-top:12px}
+.product-actions .btn{width:100%;padding:10px;font-size:12px;background:var(--wa);color:#fff}
+.product-actions .btn:hover{background:#1ebe57}
+
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.box h3{font-size:17px;margin-bottom:12px}
 .box p,.box li{color:var(--muted);font-size:14px;line-height:1.55}
-.box ul{margin-top:10px;list-style:none;display:grid;gap:6px}
+.box ul{margin-top:12px;list-style:none;display:grid;gap:8px}
 .box li::before{content:"— ";color:var(--accent)}
-.side .label{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
-.side .big{font-size:18px;font-weight:700;margin:8px 0}
-.footer{border-top:1px solid var(--line);background:#090e13;padding:40px 16px 24px}
-.footer-inner{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px}
-.footer-label{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
-.footer p,.footer a{font-size:13px;color:#b0bac4}
+
+.footer{border-top:1px solid var(--line);background:#090e13;padding:40px 16px 28px}
+.footer-inner{max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:28px}
+.footer-label{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.footer p,.footer a{font-size:14px;color:#b0bac4}
 .footer a:hover{color:#fff}
-.socials{display:flex;gap:8px;margin-top:8px}
-.social{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
-.social img{width:16px;height:16px}
-.copy{max-width:1120px;margin:24px auto 0;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:11px;color:var(--muted)}
-.wa-float{position:fixed;right:14px;bottom:14px;z-index:90;background:#25D366;color:#fff;padding:12px 16px;border-radius:999px;font-size:12px;font-weight:700;box-shadow:0 8px 24px rgba(37,211,102,.35);animation:pulse 4.5s ease-in-out infinite}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s,transform .55s}
-.reveal.vis{opacity:1;transform:none}
+.footer a.wa-link{color:var(--wa);font-weight:600}
+.map-link{display:inline-block;margin-top:8px;color:var(--wa);font-weight:600;font-size:13px}
+.socials{display:flex;gap:10px;margin-top:12px}
+.social{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:14px}
+.social.wa{border-color:var(--wa);background:#123a27;color:var(--wa)}
+.copy{max-width:1140px;margin:28px auto 0;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:90;background:var(--wa);color:#fff;padding:13px 18px;border-radius:999px;font-size:13px;font-weight:700;box-shadow:0 8px 24px rgba(37,211,102,.4);display:flex;align-items:center;gap:8px}
+.wa-float:hover{background:#1ebe57;transform:translateY(-2px)}
+
 @media(max-width:900px){
   .product-grid{grid-template-columns:repeat(3,1fr)}
-  .about,.footer-inner{grid-template-columns:1fr}
-  .modal{grid-template-columns:1fr}
+  .about-grid,.footer-inner{grid-template-columns:1fr 1fr}
 }
 @media(max-width:640px){
-  .nav-links a.desk{display:none}
-  .hero{min-height:70vh}
-  .hero h1{font-size:clamp(26px,8vw,40px)}
+  .nav-links{display:none}
+  .hero{min-height:420px}
+  .hero h1{font-size:clamp(28px,8vw,40px)}
   .product-grid{grid-template-columns:repeat(2,1fr);gap:10px}
-  .wa-float{left:14px;right:14px;text-align:center}
-}
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .reveal{opacity:1;transform:none}
+  .footer-inner{grid-template-columns:1fr}
+  .wa-float{left:16px;right:16px;justify-content:center}
 }
 </style>
 </head>
@@ -119,8 +168,8 @@ button{font:inherit;cursor:pointer;border:0;background:0;color:inherit}
 <header class="site-header">
   <div class="nav">
     <a class="brand" href="./">
-      <img src="truckstop-images/brand/logo2.jpg" alt="Truck Stop" width="38" height="38">
-      <span>Truck<span style="color:var(--accent)">Stop</span></span>
+      <img src="truckstop-images/brand/logo2.jpg" alt="Truck Stop logo" width="36" height="36">
+      <span>Truck<span>Stop</span></span>
     </a>
     <nav class="nav-links">
       <a href="#catalog">Catalog</a>
@@ -128,53 +177,353 @@ button{font:inherit;cursor:pointer;border:0;background:0;color:inherit}
       <a href="#contacts">Contacts</a>
     </nav>
     <div class="lang">
-      <a class="active" href="./">EN</a>
-      <a href="./ru/">RU</a>
-      <a href="./ka/">KA</a>
+      <a class="active" href="./" hreflang="en">EN</a>
+      <a href="./ru/" hreflang="ru">RU</a>
+      <a href="./ka/" hreflang="ka">KA</a>
     </div>
   </div>
 </header>
+
 <main>
   <section class="hero">
     <div class="hero-bg"></div>
-    <div class="hero-ov"></div>
     <div class="hero-content">
       <div class="hero-kicker">Tbilisi · Industrial zone</div>
       <h1>Everything for your cabin</h1>
-      <p class="hero-sub">Practical 24V accessories and essentials for drivers who live on the road. Order via WhatsApp.</p>
+      <p class="hero-sub">Practical 24V accessories and essentials for drivers who live on the road. Fast WhatsApp order. Delivery across Georgia.</p>
       <div class="hero-actions">
-        <a class="btn btn-wa" href="https://wa.me/995511493394" target="_blank" rel="noopener">Order via WhatsApp</a>
+        <a class="btn btn-wa" href="https://wa.me/995511493394?text=Hello%20Truck%20Stop!" target="_blank" rel="noopener">Order via WhatsApp</a>
         <a class="btn btn-ghost" href="#catalog">Browse catalog</a>
+      </div>
+      <div class="benefits">
+        <span><strong>24V</strong> ready</span>
+        <span><strong>Delivery</strong> across Georgia</span>
+        <span><strong>Reply</strong> within minutes</span>
       </div>
     </div>
   </section>
+
+  <div class="brands">
+    <div class="brands-inner">
+      <strong>Compatible with</strong>
+      <span>DAF</span><span class="sep">|</span>
+      <span>MAN</span><span class="sep">|</span>
+      <span>Volvo</span><span class="sep">|</span>
+      <span>Scania</span><span class="sep">|</span>
+      <span>Mercedes-Benz</span>
+      <span class="sep">·</span>
+      <strong>12V / 24V</strong>
+      <span class="sep">·</span>
+      <span>Kitchen · Holders · Lighting · Comfort · Safety · Electronics</span>
+    </div>
+  </div>
+
   <section class="section" id="catalog">
     <div class="section-head">
       <h2>Catalog</h2>
-      <p>Tap a product to order via WhatsApp</p>
+      <p>Click “Order” — message opens in WhatsApp with the product name</p>
     </div>
+
     <div class="product-grid">
-      <!-- Products will be restored in next update -->
-      <p style="grid-column:1/-1;color:var(--muted)">Catalog is being updated. Please contact via WhatsApp.</p>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/19_multivarka.jpg" alt="24V Multicooker for truck cabin" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-001</div>
+          <h3>24V Multicooker</h3>
+          <p class="product-note">Cook meals on the road. 24V cigarette lighter.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span><span>24V</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%2024V%20Multicooker%20(TS-001)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/27_chainik500.jpg" alt="24V Kettle 0.5L for truck" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-002</div>
+          <h3>24V Kettle 0.5L</h3>
+          <p class="product-note">Fast boil. Compact size for cabin.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span><span>24V</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%2024V%20Kettle%200.5L%20(TS-002)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/26_chainik12.jpg" alt="24V Kettle 1.2L" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-003</div>
+          <h3>24V Kettle 1.2L</h3>
+          <p class="product-note">Larger volume for long hauls.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span><span>24V</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%2024V%20Kettle%201.2L%20(TS-003)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/01_cup_450ml.jpg" alt="Thermo mug 450ml for truck drivers" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-004</div>
+          <h3>Thermo Mug 450ml</h3>
+          <p class="product-note">Keeps coffee hot for hours.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%20Thermo%20Mug%20450ml%20(TS-004)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/07_derzhatel.jpg" alt="Phone holder for truck dashboard" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-005</div>
+          <h3>Phone Holder</h3>
+          <p class="product-note">Secure mount for cabin dashboard.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%20Phone%20Holder%20(TS-005)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/08_derzhatel2.jpg" alt="Tablet and phone holder for trucks" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-006</div>
+          <h3>Phone / Tablet Holder</h3>
+          <p class="product-note">Strong grip, adjustable.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%20Phone%20Tablet%20Holder%20(TS-006)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/12_zaryadka.jpg" alt="Car charger for cigarette lighter 24V" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-007</div>
+          <h3>Cigarette Lighter Charger</h3>
+          <p class="product-note">Fast charge for phone and devices.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span><span>12V/24V</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%20Cigarette%20Lighter%20Charger%20(TS-007)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/05_gabarity.jpg" alt="Trailer marker lights" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-008</div>
+          <h3>Trailer Marker Lights</h3>
+          <p class="product-note">Side and rear marker lights.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span><span>24V</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%20Trailer%20Marker%20Lights%20(TS-008)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/03_aromatizator.jpg" alt="Cabin air freshener for truck" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-009</div>
+          <h3>Cabin Air Freshener</h3>
+          <p class="product-note">Long-lasting scent for the cab.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%20Cabin%20Air%20Freshener%20(TS-009)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/14_kanistra.jpg" alt="Water canister 8-10L for truck" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-010</div>
+          <h3>Water Canister 8–10L</h3>
+          <p class="product-note">Food-grade plastic, with tap.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%20Water%20Canister%208-10L%20(TS-010)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/16_kovrik.jpg" alt="Cabin floor mats for truck" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-011</div>
+          <h3>Cabin Floor Mats</h3>
+          <p class="product-note">Durable rubber mats for cab.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%20Cabin%20Floor%20Mats%20(TS-011)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/11_duyka.jpg" alt="Pneumatic blow gun with spiral hose" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-012</div>
+          <h3>Pneumatic Blow Gun</h3>
+          <p class="product-note">With spiral hose for cleaning.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%20Pneumatic%20Blow%20Gun%20(TS-012)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/20_podsvetka.jpg" alt="Cabin LED lighting for truck" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-013</div>
+          <h3>Cabin LED Lighting</h3>
+          <p class="product-note">Bright and low power draw.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span><span>12V/24V</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%20Cabin%20LED%20Lighting%20(TS-013)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/15_klipsy.jpg" alt="Cable clips and holders" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-014</div>
+          <h3>Cable Clips & Holders</h3>
+          <p class="product-note">Keep wires tidy in the cab.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%20Cable%20Clips%20(TS-014)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/13_kabel.jpg" alt="Extension cable for truck" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-015</div>
+          <h3>Extension Cable</h3>
+          <p class="product-note">Reliable power extension.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%20Extension%20Cable%20(TS-015)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="truckstop-images/products/17_krepezh.jpg" alt="Mounting hardware for truck accessories" width="400" height="400" loading="lazy" decoding="async">
+        </div>
+        <div class="product-info">
+          <div class="sku">TS-016</div>
+          <h3>Mounting Hardware</h3>
+          <p class="product-note">Clips, brackets and fasteners.</p>
+          <div class="product-tags"><span class="tag-stock">In stock</span></div>
+          <div class="product-actions">
+            <a class="btn" href="https://wa.me/995511493394?text=Hello!%20I%20want%3A%20Mounting%20Hardware%20(TS-016)" target="_blank" rel="noopener">Order via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="about-grid">
+      <div class="box">
+        <h3>Why Truck Stop</h3>
+        <p>We focus only on what drivers really need in the cabin and on the road: 24V kitchen gear, reliable holders, lighting, safety and comfort items.</p>
+        <ul>
+          <li>Selected for European trucks (MAN, DAF, Volvo, Scania, Mercedes)</li>
+          <li>Most items work on 24V (and many on 12V)</li>
+          <li>Fast reply on WhatsApp</li>
+          <li>Delivery across Georgia</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Delivery & Payment</h3>
+        <p><strong>Tbilisi:</strong> same day or next day (by agreement).</p>
+        <p><strong>Regions:</strong> 1–3 days depending on location.</p>
+        <p style="margin-top:12px">Payment: cash on delivery, bank transfer or card (details in WhatsApp).</p>
+        <p style="margin-top:12px;color:var(--muted);font-size:13px">Exact price and availability confirmed in chat before order.</p>
+      </div>
     </div>
   </section>
 </main>
+
 <footer class="footer" id="contacts">
   <div class="footer-inner">
     <div>
       <div class="footer-label">Truck Stop</div>
-      <p>Tbilisi, Industrial zone<br>41.809034, 44.8683641</p>
-      <a href="https://maps.app.goo.gl/WGLBk4DBQDrFh29R7" target="_blank" rel="noopener">View on Google Maps</a>
+      <p>Tbilisi, Industrial zone</p>
+      <p>41.809034, 44.8683641</p>
+      <a class="map-link" href="https://maps.app.goo.gl/WGLBk4DBQDrFh29R7" target="_blank" rel="noopener">View on Google Maps →</a>
     </div>
     <div>
       <div class="footer-label">WhatsApp</div>
-      <p><a href="https://wa.me/995511493394">+995 511 49 33 94</a></p>
+      <p><a class="wa-link" href="https://wa.me/995511493394">+995 511 49 33 94</a></p>
+      <p style="margin-top:6px;font-size:13px;color:var(--muted)">Usually reply within minutes</p>
+    </div>
+    <div>
+      <div class="footer-label">Hours</div>
+      <p>Daily 09:00 – 20:00</p>
+    </div>
+    <div>
+      <div class="footer-label">Follow</div>
+      <div class="socials">
+        <a class="social wa" href="https://wa.me/995511493394" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+        <a class="social" href="#" aria-label="Facebook">FB</a>
+        <a class="social" href="#" aria-label="TikTok">TT</a>
+      </div>
     </div>
   </div>
   <div class="copy">
-    <span>© 2026 Truck Stop</span>
+    <span>© 2026 Truck Stop · Tbilisi</span>
+    <span>EN · <a href="./ru/">RU</a> · <a href="./ka/">KA</a></span>
   </div>
 </footer>
-<a class="wa-float" href="https://wa.me/995511493394" target="_blank" rel="noopener">WhatsApp</a>
+
+<a class="wa-float" href="https://wa.me/995511493394?text=Hello%20Truck%20Stop!" target="_blank" rel="noopener">WhatsApp Order</a>
 </body>
 </html>
