@@ -71,7 +71,7 @@
       var okC = st.cat === "all" || c.dataset.cat === st.cat;
       var br = (c.dataset.brands || "all").toLowerCase().split(",");
       var okB = st.brand === "all" || br.indexOf("all") > -1 || br.indexOf(st.brand.toLowerCase()) > -1;
-      var okV = !st.volt || c.dataset.volt !== "";
+      var okV = !st.volt || /^(12V|24V|12\/24V)$/i.test((c.dataset.volt || "").trim());
       var okQ = !q || (c.dataset.name + " " + c.dataset.code + " " + c.dataset.desc).toLowerCase().indexOf(q) > -1;
       var ok = okC && okB && okV && okQ; c.hidden = !ok; if (ok) shown++;
     });
@@ -121,8 +121,7 @@
       lines.push("• " + c.dataset.name + " (" + c.dataset.code + ") × " + q + (p !== null ? " — " + money(p * q) : ""));
     });
     var tot = $("#cart-total"); tot.hidden = !allPriced; if (allPriced) { $("#cart-total b").textContent = money(total); lines.push(T.totalLine.replace("{t}", money(total))); }
-    $("#cart-send").href = "https://wa.me/" + T.phone + "?text=" + encodeURIComponent(lines.join("
-"));
+    $("#cart-send").href = "https://wa.me/" + T.phone + "?text=" + encodeURIComponent(lines.join("\n"));
   }
   $$("#grid .card .add").forEach(function (a) {
     a.addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); addItem(a.closest(".card").dataset.id); });
@@ -149,7 +148,8 @@
     var sp = $("#mspecs"); sp.innerHTML = ""; (specsByLang[c.dataset.id] || []).forEach(function (t) { var li = document.createElement("li"); li.textContent = t; sp.appendChild(li); });
     show(modal, ".x");
   }
-  cards.forEach(function (c) { c.addEventListener("click", function (e) { if (!e.target.closest("a")) openModal(c); }); });
+  cards.forEach(function (c) { c.addEventListener("click", function (e) { if (e.target.closest(".add, a")) return; openModal(c); }); });
+  $("#grid .card .details").forEach(function (b) { b.addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); openModal(b.closest(".card")); }); });
   var madd = $("#madd"); if (madd) madd.onclick = function () { if (current) addItem(current.dataset.id); };
 
   /* ---------- reveal ---------- */
