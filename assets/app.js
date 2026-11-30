@@ -120,7 +120,8 @@
       lines.push("• " + c.dataset.name + " (" + c.dataset.code + ") × " + q + (p !== null ? " — " + money(p * q) : ""));
     });
     var tot = $("#cart-total"); tot.hidden = !allPriced; if (allPriced) { $("#cart-total b").textContent = money(total); lines.push(T.totalLine.replace("{t}", money(total))); }
-    $("#cart-send").href = "https://wa.me/" + T.phone + "?text=" + encodeURIComponent(lines.join("\n"));
+    $("#cart-send").href = "https://wa.me/" + T.phone + "?text=" + encodeURIComponent(lines.join("
+"));
   }
   $$("#grid .card .add").forEach(function (a) {
     a.addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); addItem(a.closest(".card").dataset.id); });
