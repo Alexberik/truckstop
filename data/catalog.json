@@ -44,7 +44,7 @@
     "34_pneumatic_blow_gun": {
       "price": null,
       "stock": "in",
-      "volt": "24V",
+      "volt": "",
       "brands": [
         "all"
       ],
