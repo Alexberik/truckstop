@@ -69,9 +69,11 @@
     var q = st.q.trim().toLowerCase();
     cards.forEach(function (c) {
       var okC = st.cat === "all" || c.dataset.cat === st.cat;
-      var br = (c.dataset.brands || "all").toLowerCase().split(",");
-      var okB = st.brand === "all" || br.indexOf("all") > -1 || br.indexOf(st.brand.toLowerCase()) > -1;
-      var okV = !st.volt || /^(12V|24V|12\/24V)$/i.test((c.dataset.volt || "").trim());
+      var br = (c.dataset.brands || "all").toLowerCase().split(",").map(function(x){return x.trim().replace(/[^a-z]/g, "");});
+      var selectedBrand = st.brand.toLowerCase().replace(/[^a-z]/g, "");
+      if (selectedBrand === "mercedesbenz") selectedBrand = "mercedes";
+      var okB = st.brand === "all" || br.indexOf("all") > -1 || br.indexOf(selectedBrand) > -1;
+      var okV = !st.volt || /(12|24)[ ]*(\/[ ]*(12|24))?[ ]*[vв]/i.test((c.dataset.volt || "").trim());
       var okQ = !q || (c.dataset.name + " " + c.dataset.code + " " + c.dataset.desc).toLowerCase().indexOf(q) > -1;
       var ok = okC && okB && okV && okQ; c.hidden = !ok; if (ok) shown++;
     });
