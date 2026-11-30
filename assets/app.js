@@ -95,11 +95,11 @@
 
   /* ---------- cart ---------- */
   var cart = {};
-  try { cart = JSON.parse(store(CART_KEY) || "{}") || {}; } catch (e) { cart = {}; }
+  try { cart = JSON.parse(store(CART_KEY) || "{}") || {}; Object.keys(cart).forEach(function (id) { var q = Math.floor(Number(cart[id]) || 0); if (q > 0) cart[id] = q; else delete cart[id]; }); } catch (e) { cart = {}; }
   function saveCart() { store(CART_KEY, JSON.stringify(cart)); renderCart(); }
   function cardById(id) { return cards.filter(function (c) { return c.dataset.id === id; })[0]; }
   function toast(msg) { var t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toast.h); toast.h = setTimeout(function () { t.classList.remove("show"); }, 1600); }
-  function addItem(id) { cart[id] = (cart[id] || 0) + 1; saveCart(); toast(T.added); }
+  function addItem(id) { var current = Math.max(0, Math.floor(Number(cart[id]) || 0)); cart[id] = current + 1; saveCart(); toast(T.added); }
   function renderCart() {
     var ids = Object.keys(cart).filter(function (id) { return cart[id] > 0 && cardById(id); });
     var count = ids.reduce(function (s, id) { return s + cart[id]; }, 0);
@@ -111,11 +111,12 @@
       var c = cardById(id), q = cart[id], p = c.dataset.price === "" ? null : +c.dataset.price;
       if (p === null) allPriced = false; else total += p * q;
       var el = document.createElement("div"); el.className = "ci";
-      el.innerHTML = '<img alt="" src="' + c.dataset.img + '"><div><b></b><small></small></div><div class="qty"><button type="button" aria-label="−">−</button><span>' + q + '</span><button type="button" aria-label="+">+</button></div>';
+      el.innerHTML = '<img alt="" src="' + c.dataset.img + '"><div><b></b><small></small></div><div class="qty"><button type="button" class="qty-minus" aria-label="−">−</button><span>' + q + '</span><button type="button" class="qty-plus" aria-label="+">+</button><button type="button" class="qty-remove" aria-label="Remove item" title="Remove">×</button></div>';
       $("b", el).textContent = c.dataset.name; $("small", el).textContent = c.dataset.code + (p !== null ? " · " + money(p * q) : "");
       var bs = $$("button", el);
-      bs[0].onclick = function () { cart[id] = q - 1; if (cart[id] <= 0) delete cart[id]; saveCart(); };
+      bs[0].onclick = function () { if (q <= 1) delete cart[id]; else cart[id] = q - 1; saveCart(); };
       bs[1].onclick = function () { cart[id] = q + 1; saveCart(); };
+      bs[2].onclick = function () { delete cart[id]; saveCart(); };
       list.appendChild(el);
       lines.push("• " + c.dataset.name + " (" + c.dataset.code + ") × " + q + (p !== null ? " — " + money(p * q) : ""));
     });
@@ -123,7 +124,7 @@
     $("#cart-send").href = "https://wa.me/" + T.phone + "?text=" + encodeURIComponent(lines.join("
 "));
   }
-  $$("#grid .card .add").forEach(function (a) {
+  $("#grid .card .add").forEach(function (a) {
     a.addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); addItem(a.closest(".card").dataset.id); });
   });
   var clr = $("#cart-clear"); if (clr) clr.onclick = function () { cart = {}; saveCart(); };
