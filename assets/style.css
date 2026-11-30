@@ -250,3 +250,18 @@ details[open]>summary .chev{transform:rotate(180deg)}
 .driver-info-card .accent{color:var(--orange);font-size:20px;display:block;margin-bottom:8px}
 .card-actions .details{cursor:pointer}
 @media(max-width:700px){.driver-info-grid{grid-template-columns:1fr}.driver-info{padding:20px 14px 8px}.driver-info-card{min-height:0;padding:15px}.footer-one-line{justify-content:center}}
+
+
+/* ===== final refinement: compact hero, centered footer ===== */
+@media(min-width:701px){
+  .hero{min-height:510px;max-height:570px}
+  .hero-in{padding-top:76px;padding-bottom:26px}
+  .hero h1{font-size:clamp(34px,4.4vw,64px)}
+  .hero-plate{width:min(55%,790px)}
+}
+.footer-compact{padding:18px 20px}
+.footer-one-line{display:flex;align-items:center;justify-content:center;text-align:center;gap:clamp(12px,2vw,26px);flex-wrap:wrap}
+.footer-one-line .logo,.footer-one-line p,.footer-one-line .copy{flex:0 1 auto;margin:0;text-align:center}
+.footer-one-line .copy{padding:0;border:0;max-width:none}
+.footer-one-line .copy span{white-space:normal}
+@media(max-width:700px){.footer-one-line{flex-direction:column;gap:8px}.footer-one-line p,.footer-one-line .copy{width:100%}}
