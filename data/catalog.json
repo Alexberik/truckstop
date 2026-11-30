@@ -1,0 +1,344 @@
+{
+  "_help": "Edit prices (GEL), stock ('in' or 'order'), voltage ('24V','12V','12/24V' or ''), brands (['all'] or ['DAF','MAN','Volvo','Scania','Mercedes']) and optional specs per language. The site reads this file.",
+  "currency": "GEL",
+  "items": {
+    "19_multivarka": {
+      "price": null,
+      "stock": "order",
+      "volt": "24V",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "27_chainik500": {
+      "price": null,
+      "stock": "order",
+      "volt": "24V",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "26_chainik12": {
+      "price": null,
+      "stock": "order",
+      "volt": "24V",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "34_pneumatic_blow_gun": {
+      "price": null,
+      "stock": "order",
+      "volt": "24V",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "07_derzhatel": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "08_derzhatel2": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "15_klipsy": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "12_zaryadka": {
+      "price": null,
+      "stock": "order",
+      "volt": "24V",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "29_charger": {
+      "price": null,
+      "stock": "order",
+      "volt": "24V",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "13_kabel": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "05_gabarity": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "20_podsvetka": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "25_fonar": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "24_termokruzhka": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "23_termo610": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "14_kanistra": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "16_kovrik": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "31_schetka": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "21_pylesos": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "03_aromatizator": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "01_cup_450ml": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "32_zhilet": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "33_perchatki": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "32_daf106_floor_mats": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "DAF"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "42_man_floor_mats": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "MAN"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "43_actros_floor_mats": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "Mercedes"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    }
+  }
+}

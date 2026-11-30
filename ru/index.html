@@ -1,76 +1,537 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Truck Stop | Аксессуары для грузовиков в Тбилиси</title>
-<meta name="description" content="Интернет-магазин для водителей в Тбилиси. Чайники 24В, держатели, освещение, защита. Заказ в WhatsApp. Доставка по Грузии.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Truck Stop Тбилиси — аксессуары для грузовиков, техника 24В и товары для водителей</title>
+<meta name="description" content="Интернет-магазин в Тбилиси: чайники и мультиварки 24В, держатели телефона, габариты, жилеты и другое для дальнобойщиков. Заказ в WhatsApp.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#07090c">
 <link rel="canonical" href="https://alexberik.github.io/truckstop/ru/">
 <link rel="alternate" hreflang="en" href="https://alexberik.github.io/truckstop/">
 <link rel="alternate" hreflang="ru" href="https://alexberik.github.io/truckstop/ru/">
 <link rel="alternate" hreflang="ka" href="https://alexberik.github.io/truckstop/ka/">
 <link rel="alternate" hreflang="x-default" href="https://alexberik.github.io/truckstop/">
-<meta name="theme-color" content="#0c1217">
-<meta property="og:title" content="Truck Stop | Аксессуары для грузовиков в Тбилиси">
-<meta property="og:description" content="24В чайники, держатели, освещение, защита. Заказ в WhatsApp.">
+<link rel="icon" href="../truckstop-images/brand/favicon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="../truckstop-images/brand/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Truck Stop">
+<meta property="og:title" content="Truck Stop Тбилиси — аксессуары для грузовиков, техника 24В и товары для водителей">
+<meta property="og:description" content="Интернет-магазин в Тбилиси: чайники и мультиварки 24В, держатели телефона, габариты, жилеты и другое для дальнобойщиков. Заказ в WhatsApp.">
 <meta property="og:url" content="https://alexberik.github.io/truckstop/ru/">
-<meta property="og:image" content="https://alexberik.github.io/truckstop/truckstop-images/brand/fb-cover.jpg">
 <meta property="og:locale" content="ru_RU">
-<style>
-:root{--bg:#0c1217;--surface:#141b22;--card:#1a222b;--line:#2a333d;--text:#f2f4f6;--muted:#9aa3ad;--accent:#e85b2a;--wa:#25D366}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
-a{color:inherit;text-decoration:none}
-.site-header{position:sticky;top:0;z-index:100;background:rgba(12,18,23,.95);border-bottom:1px solid var(--line)}
-.nav{max-width:1140px;margin:0 auto;padding:0 16px;min-height:60px;display:flex;align-items:center;gap:12px}
-.brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:16px}
-.brand img{width:36px;height:36px;object-fit:contain}
-.brand span span{color:var(--accent)}
-.lang{display:flex;gap:2px;margin-left:auto}
-.lang a{padding:4px 8px;border-radius:5px;font-size:12px;border:1px solid transparent;font-weight:600}
-.lang a.active,.lang a:hover{border-color:var(--line);color:#fff}
-.hero{padding:60px 16px;max-width:1140px;margin:0 auto}
-.hero h1{font-size:clamp(28px,5vw,48px);margin:12px 0 16px}
-.hero p{color:#c5ced6;max-width:420px;margin-bottom:24px}
-.btn{display:inline-flex;padding:13px 20px;border-radius:999px;font-size:13px;font-weight:700;background:var(--wa);color:#fff}
-.section{max-width:1140px;margin:0 auto;padding:40px 16px}
-.footer{border-top:1px solid var(--line);background:#090e13;padding:40px 16px;margin-top:40px}
-.footer a{color:var(--wa)}
-.wa-float{position:fixed;right:16px;bottom:16px;background:var(--wa);color:#fff;padding:13px 18px;border-radius:999px;font-weight:700}
-</style>
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ka_GE">
+<meta property="og:image" content="https://alexberik.github.io/truckstop/truckstop-images/brand/og-fire.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Логотип Truck Stop">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Truck Stop Тбилиси — аксессуары для грузовиков, техника 24В и товары для водителей">
+<meta name="twitter:description" content="Интернет-магазин в Тбилиси: чайники и мультиварки 24В, держатели телефона, габариты, жилеты и другое для дальнобойщиков. Заказ в WhatsApp.">
+<meta name="twitter:image" content="https://alexberik.github.io/truckstop/truckstop-images/brand/og-fire.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Store",
+ "name": "Truck Stop",
+ "description": "Интернет-магазин аксессуаров и товаров для водителей грузовиков в Тбилиси. Техника 24В, держатели, освещение, защита. Заказ в WhatsApp.",
+ "url": "https://alexberik.github.io/truckstop/ru/",
+ "inLanguage": "ru",
+ "telephone": "+995511493394",
+ "logo": "https://alexberik.github.io/truckstop/truckstop-images/brand/fire-logo.jpg",
+ "image": [
+  "https://alexberik.github.io/truckstop/truckstop-images/brand/og-fire.jpg",
+  "https://alexberik.github.io/truckstop/truckstop-images/brand/fire-logo.jpg"
+ ],
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Тбилиси",
+  "addressCountry": "GE"
+ },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": 41.809034,
+  "longitude": 44.8683641
+ },
+ "areaServed": {
+  "@type": "Country",
+  "name": "Georgia"
+ },
+ "sameAs": [
+  "https://www.facebook.com/profile.php?id=61596573707524",
+  "https://www.tiktok.com/@truckstop_tbs"
+ ],
+ "hasMap": "https://maps.app.goo.gl/WGLBk4DBQDrFh29R7",
+ "hasOfferCatalog": {
+  "@type": "OfferCatalog",
+  "name": "Аксессуары для грузовиков",
+  "itemListElement": [
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Мультиварка 24В",
+     "description": "Компактная мультиварка 24В для кабины.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/19_multivarka.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Чайник 24В 0.5л",
+     "description": "Небольшой чайник 24В. Быстрый нагрев.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/27_chainik500.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Чайник 24В 1.2л",
+     "description": "Большой чайник 24В для дальних рейсов.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/26_chainik12.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Пневматический продувочный пистолет",
+     "description": "Продувочный пистолет со спиральным шлангом и быстросъёмными разъёмами для очистки.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/34_pneumatic_blow_gun.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Держатель телефона",
+     "description": "Надёжный держатель телефона.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/07_derzhatel.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Держатель планшета",
+     "description": "Держатель для телефона или планшета.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/08_derzhatel2.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Клипсы (38 шт.)",
+     "description": "Набор из 38 пластиковых клипс.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/15_klipsy.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Зарядка 24В",
+     "description": "Многопортовая зарядка для розетки 24В.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/12_zaryadka.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "USB зарядка 24В",
+     "description": "USB-зарядка для грузовика.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/29_charger.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Кабель зарядки",
+     "description": "Прочный зарядный кабель.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/13_kabel.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Габариты прицепа",
+     "description": "Габаритные огни прицепа.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/05_gabarity.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Подсветка кабины",
+     "description": "Дополнительная LED-подсветка кабины.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/20_podsvetka.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Налобный фонарь",
+     "description": "Фонарь с креплением на голову.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/25_fonar.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Термокружка",
+     "description": "Держит напиток горячим или холодным.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/24_termokruzhka.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Термос 610 мл",
+     "description": "Термос для дальних рейсов.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/23_termo610.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Канистра 10 л",
+     "description": "Канистра для воды 10 литров.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/14_kanistra.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Коврик в салон",
+     "description": "Прочный коврик в кабину.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/16_kovrik.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Щётка для снега",
+     "description": "Щётка для снега и льда.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/31_schetka.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Автопылесос",
+     "description": "Компактный пылесос для кабины.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/21_pylesos.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Ароматизатор",
+     "description": "Ароматизатор в кабину.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/03_aromatizator.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Кружка 450 мл",
+     "description": "Повседневная кружка в кабину.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/01_cup_450ml.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Жилет сигнальный",
+     "description": "Сигнальный жилет повышенной видимости.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/35_high_visibility_vest.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Перчатки рабочие",
+     "description": "Прочные рабочие перчатки для погрузки.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/36_work_gloves.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Коврики в кабину — DAF 106 (автомат)",
+     "description": "Стёганый комплект ковриков в кабину для DAF 106 с автоматической коробкой.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/32_daf106_floor_mats.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Коврики в кабину — MAN",
+     "description": "Комплект ковриков в кабину для грузовиков MAN. Модель уточняйте в WhatsApp.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/42_man_floor_mats.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "Коврики в кабину — Mercedes Actros",
+     "description": "Комплект ковриков в кабину для Mercedes Actros. Модель уточняйте в WhatsApp.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/43_actros_floor_mats.jpg"
+    }
+   }
+  ]
+ }
+}
+</script>
+<link rel="stylesheet" href="../assets/style.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
-<header class="site-header">
-  <div class="nav">
-    <a class="brand" href="../">
-      <img src="../truckstop-images/brand/logo2.jpg" alt="Truck Stop" width="36" height="36">
-      <span>Truck<span>Stop</span></span>
-    </a>
-    <div class="lang">
-      <a href="../" hreflang="en">EN</a>
-      <a class="active" href="./" hreflang="ru">RU</a>
-      <a href="../ka/" hreflang="ka">KA</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l9.5 8.4h-3V21h-5.3v-6.2h-2.4V21H5.5V11.2h-3z"/></symbol>
+<symbol id="i-chev" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-arr" viewBox="0 0 16 16"><path d="M5 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c3 3 3 16 0 19M12 2.5c-3 3-3 16 0 19"/></symbol>
+<symbol id="i-cart" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h4l3 14h14l3-10H8.5"/><circle cx="12" cy="25" r="2" fill="currentColor"/><circle cx="23" cy="25" r="2" fill="currentColor"/></symbol>
+<symbol id="i-menu" viewBox="0 0 28 28"><path d="M4 8h20M4 14h20M4 20h20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="1.5" fill="#ff7a1a"/><rect x="13" y="3" width="8" height="8" rx="1.5" fill="#ff7a1a"/><rect x="3" y="13" width="8" height="8" rx="1.5" fill="#ff7a1a"/><rect x="13" y="13" width="8" height="8" rx="1.5" fill="#ff7a1a"/></symbol>
+<symbol id="i-tf" viewBox="0 0 48 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h30l4 14v14H5V18L9 4z"/><path d="M11 8h26l2.4 8H8.6z"/><rect x="17" y="21" width="14" height="6" rx="1.5"/><circle cx="11.5" cy="24" r="2"/><circle cx="36.5" cy="24" r="2"/><path d="M7 32v5M41 32v5"/></symbol>
+<symbol id="i-mb" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="24" cy="24" r="20"/><path d="M24 4v20L6.7 34M24 24l17.3 10"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 1.5L4 14h6.2l-1.4 8.5L20 9.5h-6.4z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 48 48"><path fill="currentColor" d="M24 3C15 3 8 10 8 19c0 12 16 26 16 26s16-14 16-26C40 10 33 3 24 3z"/><circle cx="24" cy="19" r="6" fill="#0b0f14"/></symbol>
+<symbol id="i-del" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 12h18v20H16zM34 19h7l4 6v7H34z"/><circle cx="23" cy="35" r="3.5"/><circle cx="39" cy="35" r="3.5"/><path d="M3 17h9M6 23h8M3 29h9"/></symbol>
+<symbol id="i-shield" viewBox="0 0 48 48"><path fill="currentColor" d="M24 3l16 6v13c0 11-7 19-16 22C15 41 8 33 8 22V9z"/><path d="M16 24l6 6 11-12" fill="none" stroke="#0b0f14" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">К содержимому</a>
+<header class="site-header" id="top">
+  <div class="hdr">
+    <a class="logo" href="./" aria-label="Truck Stop"><picture><source srcset="../truckstop-images/brand/emblem.webp" type="image/webp"><img src="../truckstop-images/brand/emblem.png" alt="" width="112" height="106"></picture><span class="wm"><b>Truck</b> <i>Stop</i></span></a>
+    <nav class="main-nav" aria-label="Main">
+      <a class="home" href="#top" aria-label="Главная"><svg class="" aria-hidden="true"><use href="#i-home"/></svg></a>
+      <details class="dd cat-dd"><summary>Каталог<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="dd-menu"><button type="button" data-g="cat" data-v="all">Все</button><button type="button" data-g="cat" data-v="kitchen">24В Кухня</button><button type="button" data-g="cat" data-v="holders">Держатели</button><button type="button" data-g="cat" data-v="light">Освещение</button><button type="button" data-g="cat" data-v="comfort">Комфорт</button><button type="button" data-g="cat" data-v="safety">Защита</button><button type="button" data-g="cat" data-v="electronics">Электроника</button></div></details>
+      <a href="#about">О нас</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <div class="hdr-right">
+      <details class="dd lang-dd"><summary aria-label="Язык"><svg class="globe" aria-hidden="true"><use href="#i-globe"/></svg><span>RU</span><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="dd-menu"><a href="../" hreflang="en" lang="en">English</a><a href="./" hreflang="ru" lang="ru" aria-current="true">Русский</a><a href="../ka/" hreflang="ka" lang="ka">ქართული</a></div></details>
+      <button class="cart-btn" type="button" aria-label="Открыть заказ"><svg class="" aria-hidden="true"><use href="#i-cart"/></svg><span class="cart-count" data-n="0">0</span></button>
+      <details class="dd menu-dd"><summary aria-label="Меню"><svg class="" aria-hidden="true"><use href="#i-menu"/></svg></summary><div class="dd-menu"><a href="#catalog">Каталог</a><a href="#about">О нас</a><a href="#contact">Контакты</a></div></details>
     </div>
   </div>
 </header>
-<main>
-  <section class="hero">
-    <div style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700">Тбилиси · Индустриальная зона</div>
-    <h1>Всё для вашей кабины</h1>
-    <p>Практичные аксессуары 24В и товары для водителей. Быстрый заказ в WhatsApp. Доставка по Грузии.</p>
-    <a class="btn" href="https://wa.me/995511493394?text=Здравствуйте%20Truck%20Stop!" target="_blank" rel="noopener">Заказать в WhatsApp</a>
-  </section>
-  <section class="section">
-    <p style="color:var(--muted)">Полный каталог на русском обновляется. Пока заказы принимаем через WhatsApp — напишите, что нужно.</p>
-    <p style="margin-top:16px"><a href="../#catalog" style="color:var(--accent)">Смотреть каталог на английском →</a></p>
-  </section>
+<main id="main">
+<section class="hero">
+  <div class="hero-plate" aria-hidden="true"><picture><source srcset="../truckstop-images/brand/hero-plate.webp" type="image/webp"><img src="../truckstop-images/brand/hero-plate.jpg" alt="" width="822" height="682" fetchpriority="high"></picture></div>
+  <div class="hero-in">
+    <h1><span>Всё</span><span>для вашей <em>кабины</em></span></h1>
+    <p class="sub">Практичные аксессуары и необходимые товары для водителей, которые живут в дороге.</p>
+    <div class="hero-actions"><a class="btn btn-wa lg" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>Заказать в WhatsApp</span><svg class="arr" aria-hidden="true"><use href="#i-arr"/></svg></a><a class="btn btn-outline lg" href="#catalog"><svg class="" aria-hidden="true"><use href="#i-grid"/></svg><span>Смотреть каталог</span><svg class="arr" aria-hidden="true"><use href="#i-arr"/></svg></a></div>
+    <div class="ribbon" aria-hidden="true"><span class="sl"><i></i><i></i></span><span class="t">АКСЕССУАРЫ ДЛЯ ГРУЗОВИКОВ</span></div>
+  </div>
+</section>
+<section class="brandbar" aria-label="Выберите марку грузовика"><div class="bb-in"><button class="bb-btn" type="button" data-g="brand" data-v="DAF" aria-pressed="false"><svg class="" aria-hidden="true"><use href="#i-tf"/></svg><span>DAF</span></button><button class="bb-btn" type="button" data-g="brand" data-v="MAN" aria-pressed="false"><svg class="" aria-hidden="true"><use href="#i-tf"/></svg><span>MAN</span></button><button class="bb-btn" type="button" data-g="brand" data-v="Volvo" aria-pressed="false"><svg class="" aria-hidden="true"><use href="#i-tf"/></svg><span>Volvo</span></button><button class="bb-btn" type="button" data-g="brand" data-v="Scania" aria-pressed="false"><svg class="" aria-hidden="true"><use href="#i-tf"/></svg><span>Scania</span></button><button class="bb-btn" type="button" data-g="brand" data-v="Mercedes" aria-pressed="false"><svg class="" aria-hidden="true"><use href="#i-mb"/></svg><span>Mercedes-Benz</span></button><button class="bb-btn volt" type="button" data-g="volt" data-v="1" aria-pressed="false"><svg class="" aria-hidden="true"><use href="#i-bolt"/></svg><span>12V / 24V</span></button></div></section>
+<section class="catbar" aria-label="Категории товаров"><div class="cb-in2"><button class="chip" type="button" data-g="cat" data-v="all" aria-pressed="true">Все</button><button class="chip" type="button" data-g="cat" data-v="kitchen" aria-pressed="false">24В Кухня</button><button class="chip" type="button" data-g="cat" data-v="holders" aria-pressed="false">Держатели</button><button class="chip" type="button" data-g="cat" data-v="light" aria-pressed="false">Освещение</button><button class="chip" type="button" data-g="cat" data-v="comfort" aria-pressed="false">Комфорт</button><button class="chip" type="button" data-g="cat" data-v="safety" aria-pressed="false">Защита</button><button class="chip" type="button" data-g="cat" data-v="electronics" aria-pressed="false">Электроника</button></div><p class="note" id="brand-note" aria-live="polite"></p></section>
+<section class="contactbar" id="contact">
+  <div class="cb-in">
+    <div class="cb-item"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><div><b>Truck Stop, Тбилиси</b><span>41.809034, 44.8683641</span><a class="vm" href="https://maps.app.goo.gl/WGLBk4DBQDrFh29R7" target="_blank" rel="noopener">Открыть в Google Картах →</a></div></div>
+    <div class="cb-item"><svg class="ic" aria-hidden="true"><use href="#i-del"/></svg><div><b>Быстрая доставка</b><span>По всей Грузии</span></div></div>
+    <div class="cb-item"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><div><b>Надёжное качество</b><span>Для профессиональных водителей</span></div></div>
+    <a class="cb-map" href="https://maps.app.goo.gl/WGLBk4DBQDrFh29R7" target="_blank" rel="noopener" aria-label="Открыть место в Google Картах"><span class="fallback">Google Maps ↗</span><iframe src="https://www.google.com/maps?q=41.809034,44.8683641&z=15&output=embed" title="Карта: Truck Stop, Тбилиси" loading="lazy" referrerpolicy="no-referrer-when-downgrade" tabindex="-1"></iframe></a>
+    <div class="cb-follow"><b>Мы в соцсетях:</b><div class="socs">
+      <a class="soc wa" href="https://wa.me/995511493394" target="_blank" rel="noopener" aria-label="Truck Stop в WhatsApp"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt=""></a>
+      <a class="soc fb" href="https://www.facebook.com/profile.php?id=61596573707524" target="_blank" rel="noopener" aria-label="Truck Stop в Facebook"><img src="../truckstop-images/brand/icons/facebook.svg" alt=""></a>
+      <a class="soc tt" href="https://www.tiktok.com/@truckstop_tbs" target="_blank" rel="noopener" aria-label="Truck Stop в TikTok"><img src="../truckstop-images/brand/icons/tiktok.svg" alt=""></a></div></div>
+  </div>
+</section>
+<section class="section" id="catalog">
+  <div class="section-head"><h2>Каталог</h2><p>Добавляйте товары в заказ и отправляйте список в WhatsApp</p></div>
+  <div class="tools"><input class="search" id="q" type="search" placeholder="Поиск товаров…" aria-label="Поиск товаров…"><select class="sort" id="sort" hidden aria-label="Сортировка"><option value="default">По умолчанию</option><option value="asc">Цена: по возрастанию</option><option value="desc">Цена: по убыванию</option></select></div>
+  <div class="grid" id="grid">
+    <article class="card" data-id="19_multivarka" data-cat="kitchen" data-brands="all" data-name="Мультиварка 24В" data-code="TS-MV-24" data-desc="Компактная мультиварка 24В для кабины." data-img="../truckstop-images/products/clean/19_multivarka.jpg" data-stock="order" data-volt="24V" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/19_multivarka.webp" type="image/webp"><img src="../truckstop-images/products/clean/19_multivarka.jpg" alt="Мультиварка 24В" width="400" height="300" loading="eager" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span><span class="tag tag-volt">24V</span></div>
+      <div class="card-body"><div class="sku">TS-MV-24</div><h3>Мультиварка 24В</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9C%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D0%B2%D0%B0%D1%80%D0%BA%D0%B0%2024%D0%92" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="27_chainik500" data-cat="kitchen" data-brands="all" data-name="Чайник 24В 0.5л" data-code="TS-KET-05" data-desc="Небольшой чайник 24В. Быстрый нагрев." data-img="../truckstop-images/products/clean/27_chainik500.jpg" data-stock="order" data-volt="24V" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/27_chainik500.webp" type="image/webp"><img src="../truckstop-images/products/clean/27_chainik500.jpg" alt="Чайник 24В 0.5л" width="400" height="300" loading="eager" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span><span class="tag tag-volt">24V</span></div>
+      <div class="card-body"><div class="sku">TS-KET-05</div><h3>Чайник 24В 0.5л</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A7%D0%B0%D0%B9%D0%BD%D0%B8%D0%BA%2024%D0%92%200.5%D0%BB" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="26_chainik12" data-cat="kitchen" data-brands="all" data-name="Чайник 24В 1.2л" data-code="TS-KET-12" data-desc="Большой чайник 24В для дальних рейсов." data-img="../truckstop-images/products/clean/26_chainik12.jpg" data-stock="order" data-volt="24V" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/26_chainik12.webp" type="image/webp"><img src="../truckstop-images/products/clean/26_chainik12.jpg" alt="Чайник 24В 1.2л" width="400" height="300" loading="eager" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span><span class="tag tag-volt">24V</span></div>
+      <div class="card-body"><div class="sku">TS-KET-12</div><h3>Чайник 24В 1.2л</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A7%D0%B0%D0%B9%D0%BD%D0%B8%D0%BA%2024%D0%92%201.2%D0%BB" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="34_pneumatic_blow_gun" data-cat="comfort" data-brands="all" data-name="Пневматический продувочный пистолет" data-code="TS-GUN-01" data-desc="Продувочный пистолет со спиральным шлангом и быстросъёмными разъёмами для очистки." data-img="../truckstop-images/products/clean/34_pneumatic_blow_gun.jpg" data-stock="order" data-volt="24V" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/34_pneumatic_blow_gun.webp" type="image/webp"><img src="../truckstop-images/products/clean/34_pneumatic_blow_gun.jpg" alt="Пневматический продувочный пистолет" width="400" height="300" loading="eager" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span><span class="tag tag-volt">24V</span></div>
+      <div class="card-body"><div class="sku">TS-GUN-01</div><h3>Пневматический продувочный пистолет</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9F%D0%BD%D0%B5%D0%B2%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B8%D1%81%D1%82%D0%BE%D0%BB%D0%B5%D1%82" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="07_derzhatel" data-cat="holders" data-brands="all" data-name="Держатель телефона" data-code="TS-HOLD-01" data-desc="Надёжный держатель телефона." data-img="../truckstop-images/products/clean/07_derzhatel.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/07_derzhatel.webp" type="image/webp"><img src="../truckstop-images/products/clean/07_derzhatel.jpg" alt="Держатель телефона" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-HOLD-01</div><h3>Держатель телефона</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B0" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="08_derzhatel2" data-cat="holders" data-brands="all" data-name="Держатель планшета" data-code="TS-HOLD-02" data-desc="Держатель для телефона или планшета." data-img="../truckstop-images/products/clean/08_derzhatel2.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/08_derzhatel2.webp" type="image/webp"><img src="../truckstop-images/products/clean/08_derzhatel2.jpg" alt="Держатель планшета" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-HOLD-02</div><h3>Держатель планшета</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%BF%D0%BB%D0%B0%D0%BD%D1%88%D0%B5%D1%82%D0%B0" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="15_klipsy" data-cat="comfort" data-brands="all" data-name="Клипсы (38 шт.)" data-code="TS-CL-01" data-desc="Набор из 38 пластиковых клипс." data-img="../truckstop-images/products/clean/15_klipsy.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/15_klipsy.webp" type="image/webp"><img src="../truckstop-images/products/clean/15_klipsy.jpg" alt="Клипсы (38 шт.)" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-CL-01</div><h3>Клипсы (38 шт.)</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9A%D0%BB%D0%B8%D0%BF%D1%81%D1%8B%20%2838%20%D1%88%D1%82.%29" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="12_zaryadka" data-cat="electronics" data-brands="all" data-name="Зарядка 24В" data-code="TS-CHG-01" data-desc="Многопортовая зарядка для розетки 24В." data-img="../truckstop-images/products/clean/12_zaryadka.jpg" data-stock="order" data-volt="24V" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/12_zaryadka.webp" type="image/webp"><img src="../truckstop-images/products/clean/12_zaryadka.jpg" alt="Зарядка 24В" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span><span class="tag tag-volt">24V</span></div>
+      <div class="card-body"><div class="sku">TS-CHG-01</div><h3>Зарядка 24В</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%97%D0%B0%D1%80%D1%8F%D0%B4%D0%BA%D0%B0%2024%D0%92" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="29_charger" data-cat="electronics" data-brands="all" data-name="USB зарядка 24В" data-code="TS-CHG-02" data-desc="USB-зарядка для грузовика." data-img="../truckstop-images/products/clean/29_charger.jpg" data-stock="order" data-volt="24V" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/29_charger.webp" type="image/webp"><img src="../truckstop-images/products/clean/29_charger.jpg" alt="USB зарядка 24В" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span><span class="tag tag-volt">24V</span></div>
+      <div class="card-body"><div class="sku">TS-CHG-02</div><h3>USB зарядка 24В</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20USB%20%D0%B7%D0%B0%D1%80%D1%8F%D0%B4%D0%BA%D0%B0%2024%D0%92" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="13_kabel" data-cat="electronics" data-brands="all" data-name="Кабель зарядки" data-code="TS-CB-01" data-desc="Прочный зарядный кабель." data-img="../truckstop-images/products/clean/13_kabel.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/13_kabel.webp" type="image/webp"><img src="../truckstop-images/products/clean/13_kabel.jpg" alt="Кабель зарядки" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-CB-01</div><h3>Кабель зарядки</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9A%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%B7%D0%B0%D1%80%D1%8F%D0%B4%D0%BA%D0%B8" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="05_gabarity" data-cat="light" data-brands="all" data-name="Габариты прицепа" data-code="TS-LED-01" data-desc="Габаритные огни прицепа." data-img="../truckstop-images/products/clean/05_gabarity.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/05_gabarity.webp" type="image/webp"><img src="../truckstop-images/products/clean/05_gabarity.jpg" alt="Габариты прицепа" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-LED-01</div><h3>Габариты прицепа</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%93%D0%B0%D0%B1%D0%B0%D1%80%D0%B8%D1%82%D1%8B%20%D0%BF%D1%80%D0%B8%D1%86%D0%B5%D0%BF%D0%B0" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="20_podsvetka" data-cat="light" data-brands="all" data-name="Подсветка кабины" data-code="TS-LED-02" data-desc="Дополнительная LED-подсветка кабины." data-img="../truckstop-images/products/clean/20_podsvetka.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/20_podsvetka.webp" type="image/webp"><img src="../truckstop-images/products/clean/20_podsvetka.jpg" alt="Подсветка кабины" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-LED-02</div><h3>Подсветка кабины</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9F%D0%BE%D0%B4%D1%81%D0%B2%D0%B5%D1%82%D0%BA%D0%B0%20%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D1%8B" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="25_fonar" data-cat="light" data-brands="all" data-name="Налобный фонарь" data-code="TS-FL-01" data-desc="Фонарь с креплением на голову." data-img="../truckstop-images/products/clean/25_fonar.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/25_fonar.webp" type="image/webp"><img src="../truckstop-images/products/clean/25_fonar.jpg" alt="Налобный фонарь" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-FL-01</div><h3>Налобный фонарь</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9D%D0%B0%D0%BB%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9%20%D1%84%D0%BE%D0%BD%D0%B0%D1%80%D1%8C" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="24_termokruzhka" data-cat="comfort" data-brands="all" data-name="Термокружка" data-code="TS-TM-01" data-desc="Держит напиток горячим или холодным." data-img="../truckstop-images/products/clean/24_termokruzhka.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/24_termokruzhka.webp" type="image/webp"><img src="../truckstop-images/products/clean/24_termokruzhka.jpg" alt="Термокружка" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-TM-01</div><h3>Термокружка</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A2%D0%B5%D1%80%D0%BC%D0%BE%D0%BA%D1%80%D1%83%D0%B6%D0%BA%D0%B0" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="23_termo610" data-cat="comfort" data-brands="all" data-name="Термос 610 мл" data-code="TS-TM-02" data-desc="Термос для дальних рейсов." data-img="../truckstop-images/products/clean/23_termo610.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/23_termo610.webp" type="image/webp"><img src="../truckstop-images/products/clean/23_termo610.jpg" alt="Термос 610 мл" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-TM-02</div><h3>Термос 610 мл</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A2%D0%B5%D1%80%D0%BC%D0%BE%D1%81%20610%20%D0%BC%D0%BB" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="14_kanistra" data-cat="comfort" data-brands="all" data-name="Канистра 10 л" data-code="TS-CAN-10" data-desc="Канистра для воды 10 литров." data-img="../truckstop-images/products/clean/14_kanistra.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/14_kanistra.webp" type="image/webp"><img src="../truckstop-images/products/clean/14_kanistra.jpg" alt="Канистра 10 л" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-CAN-10</div><h3>Канистра 10 л</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9A%D0%B0%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%2010%20%D0%BB" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="16_kovrik" data-cat="comfort" data-brands="all" data-name="Коврик в салон" data-code="TS-MAT-01" data-desc="Прочный коврик в кабину." data-img="../truckstop-images/products/clean/16_kovrik.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/16_kovrik.webp" type="image/webp"><img src="../truckstop-images/products/clean/16_kovrik.jpg" alt="Коврик в салон" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-MAT-01</div><h3>Коврик в салон</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9A%D0%BE%D0%B2%D1%80%D0%B8%D0%BA%20%D0%B2%20%D1%81%D0%B0%D0%BB%D0%BE%D0%BD" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="31_schetka" data-cat="comfort" data-brands="all" data-name="Щётка для снега" data-code="TS-BR-01" data-desc="Щётка для снега и льда." data-img="../truckstop-images/products/clean/31_schetka.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/31_schetka.webp" type="image/webp"><img src="../truckstop-images/products/clean/31_schetka.jpg" alt="Щётка для снега" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-BR-01</div><h3>Щётка для снега</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A9%D1%91%D1%82%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%BD%D0%B5%D0%B3%D0%B0" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="21_pylesos" data-cat="comfort" data-brands="all" data-name="Автопылесос" data-code="TS-VAC-01" data-desc="Компактный пылесос для кабины." data-img="../truckstop-images/products/clean/21_pylesos.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/21_pylesos.webp" type="image/webp"><img src="../truckstop-images/products/clean/21_pylesos.jpg" alt="Автопылесос" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-VAC-01</div><h3>Автопылесос</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%90%D0%B2%D1%82%D0%BE%D0%BF%D1%8B%D0%BB%D0%B5%D1%81%D0%BE%D1%81" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="03_aromatizator" data-cat="comfort" data-brands="all" data-name="Ароматизатор" data-code="TS-AIR-01" data-desc="Ароматизатор в кабину." data-img="../truckstop-images/products/clean/03_aromatizator.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/03_aromatizator.webp" type="image/webp"><img src="../truckstop-images/products/clean/03_aromatizator.jpg" alt="Ароматизатор" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-AIR-01</div><h3>Ароматизатор</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%90%D1%80%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="01_cup_450ml" data-cat="comfort" data-brands="all" data-name="Кружка 450 мл" data-code="TS-CUP-01" data-desc="Повседневная кружка в кабину." data-img="../truckstop-images/products/clean/01_cup_450ml.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/01_cup_450ml.webp" type="image/webp"><img src="../truckstop-images/products/clean/01_cup_450ml.jpg" alt="Кружка 450 мл" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-CUP-01</div><h3>Кружка 450 мл</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9A%D1%80%D1%83%D0%B6%D0%BA%D0%B0%20450%20%D0%BC%D0%BB" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="32_zhilet" data-cat="safety" data-brands="all" data-name="Жилет сигнальный" data-code="TS-VEST-01" data-desc="Сигнальный жилет повышенной видимости." data-img="../truckstop-images/products/clean/35_high_visibility_vest.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/35_high_visibility_vest.webp" type="image/webp"><img src="../truckstop-images/products/clean/35_high_visibility_vest.jpg" alt="Жилет сигнальный" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-VEST-01</div><h3>Жилет сигнальный</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%96%D0%B8%D0%BB%D0%B5%D1%82%20%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="33_perchatki" data-cat="safety" data-brands="all" data-name="Перчатки рабочие" data-code="TS-GLV-01" data-desc="Прочные рабочие перчатки для погрузки." data-img="../truckstop-images/products/clean/36_work_gloves.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/36_work_gloves.webp" type="image/webp"><img src="../truckstop-images/products/clean/36_work_gloves.jpg" alt="Перчатки рабочие" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-GLV-01</div><h3>Перчатки рабочие</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9F%D0%B5%D1%80%D1%87%D0%B0%D1%82%D0%BA%D0%B8%20%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B5" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="32_daf106_floor_mats" data-cat="comfort" data-brands="DAF" data-name="Коврики в кабину — DAF 106 (автомат)" data-code="TS-MAT-02" data-desc="Стёганый комплект ковриков в кабину для DAF 106 с автоматической коробкой." data-img="../truckstop-images/products/clean/32_daf106_floor_mats.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/32_daf106_floor_mats.webp" type="image/webp"><img src="../truckstop-images/products/clean/32_daf106_floor_mats.jpg" alt="Коврики в кабину — DAF 106 (автомат)" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-MAT-02</div><h3>Коврики в кабину — DAF 106 (автомат)</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9A%D0%BE%D0%B2%D1%80%D0%B8%D0%BA%D0%B8%20%D0%B2%20%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D1%83%20%E2%80%94%20DAF%20106%20%28%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%29" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="42_man_floor_mats" data-cat="comfort" data-brands="MAN" data-name="Коврики в кабину — MAN" data-code="TS-MAT-03" data-desc="Комплект ковриков в кабину для грузовиков MAN. Модель уточняйте в WhatsApp." data-img="../truckstop-images/products/clean/42_man_floor_mats.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/42_man_floor_mats.webp" type="image/webp"><img src="../truckstop-images/products/clean/42_man_floor_mats.jpg" alt="Коврики в кабину — MAN" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-MAT-03</div><h3>Коврики в кабину — MAN</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9A%D0%BE%D0%B2%D1%80%D0%B8%D0%BA%D0%B8%20%D0%B2%20%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D1%83%20%E2%80%94%20MAN" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+    <article class="card" data-id="43_actros_floor_mats" data-cat="comfort" data-brands="Mercedes" data-name="Коврики в кабину — Mercedes Actros" data-code="TS-MAT-04" data-desc="Комплект ковриков в кабину для Mercedes Actros. Модель уточняйте в WhatsApp." data-img="../truckstop-images/products/clean/43_actros_floor_mats.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/43_actros_floor_mats.webp" type="image/webp"><img src="../truckstop-images/products/clean/43_actros_floor_mats.jpg" alt="Коврики в кабину — Mercedes Actros" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">Под заказ</span></div>
+      <div class="card-body"><div class="sku">TS-MAT-04</div><h3>Коврики в кабину — Mercedes Actros</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">Подробнее</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9A%D0%BE%D0%B2%D1%80%D0%B8%D0%BA%D0%B8%20%D0%B2%20%D0%BA%D0%B0%D0%B1%D0%B8%D0%BD%D1%83%20%E2%80%94%20Mercedes%20Actros" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></a></div></div>
+    </article>
+  </div>
+  <p class="empty" id="empty" hidden>Ничего не найдено.</p>
+</section>
+<section class="section reveal" id="about">
+  <div class="about">
+    <div class="box"><h3>О Truck Stop</h3><p>Truck Stop — интернет-магазин аксессуаров и товаров для водителей грузовиков в Тбилиси, Грузия: техника 24В, держатели, освещение и защита для жизни в дороге.</p><h3 style="margin-top:20px">Как заказать</h3><p>Выберите товар и напишите нам в WhatsApp. Подтвердим наличие и доставку.</p><ul><li>Заказ за 1 минуту в WhatsApp</li><li>Доставка по договорённости</li><li>Товары для реальных нужд водителя</li></ul></div>
+    <div class="box side"><div class="label">Доставка</div><div class="big">Тбилиси и Грузия</div><p>Быстрые ответы днём.</p>
+      <dl><div><dt>Адрес</dt><dd>Тбилиси, индустриальная зона</dd></div><div><dt>Телефон / WhatsApp</dt><dd><a href="tel:+995511493394">+995 511 493 394</a></dd></div></dl>
+      <a class="btn btn-wa" href="https://wa.me/995511493394?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%20Truck%20Stop%21%20%D0%A1%D0%BF%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D1%83" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>Спросить про доставку</span></a></div>
+  </div>
+</section>
 </main>
 <footer class="footer">
-  <p><strong>Truck Stop</strong> · Тбилиси, Индустриальная зона</p>
-  <p><a href="https://wa.me/995511493394">+995 511 49 33 94</a></p>
-  <p><a href="https://maps.app.goo.gl/WGLBk4DBQDrFh29R7" target="_blank">Открыть в Google Maps</a></p>
-  <p style="margin-top:16px;font-size:13px;color:var(--muted)">© 2026 Truck Stop</p>
+  <div class="footer-in"><a class="logo" href="./" aria-label="Truck Stop"><span class="wm"><b>Truck</b> <i>Stop</i></span></a><p>Аксессуары и товары для водителей. Тбилиси, Грузия.</p></div>
+  <div class="copy"><span>© 2026 Truck Stop</span><span>YOUR CAB. YOUR WORLD.</span></div>
 </footer>
-<a class="wa-float" href="https://wa.me/995511493394" target="_blank" rel="noopener">WhatsApp</a>
+<aside aria-label="WhatsApp"><a class="wa-float" href="https://wa.me/995511493394" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>WhatsApp</span></a></aside>
+<div class="overlay" id="ov"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+  <button class="x" type="button" data-close aria-label="Закрыть">×</button>
+  <div class="modal-media"><img id="mimg" alt="" width="400" height="300"></div>
+  <div class="modal-body"><div class="sku" id="msku"></div><h2 id="mtitle"></h2><div class="modal-tags" id="mtags"></div><p class="modal-desc" id="mdesc"></p><ul class="specs" id="mspecs"></ul>
+    <button class="btn btn-wa lg" id="madd" type="button"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>В заказ</span></button><button class="btn btn-ghost" type="button" data-close>Закрыть</button></div>
+</div>
+<aside class="drawer" id="drawer" aria-label="Ваш заказ">
+  <div class="drawer-head"><h2>Ваш заказ</h2><button class="x" type="button" data-close aria-label="Закрыть">×</button></div>
+  <div class="drawer-list" id="cart-list"></div>
+  <div class="drawer-foot" id="cart-foot" hidden><div class="total" id="cart-total"><span>Итого</span><b></b></div>
+    <a class="btn btn-wa lg" id="cart-send" href="#" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>Отправить заказ в WhatsApp</span></a><button class="clear" type="button" id="cart-clear">Очистить заказ</button></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>window.TS={"lang": "ru", "phone": "995511493394", "dataUrl": "../data/catalog.json", "stockIn": "В наличии", "stockOrder": "Под заказ", "added": "Добавлено ✓", "cartEmpty": "Заказ пуст. Добавьте товары из каталога.", "cartGreeting": "Здравствуйте Truck Stop! Хочу заказать:", "totalLine": "Итого: {t}", "brandNote": "Показаны товары для {b} и универсальные."};</script>
+<script src="../assets/app.js" defer></script>
 </body>
 </html>

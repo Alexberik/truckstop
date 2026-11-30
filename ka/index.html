@@ -1,325 +1,537 @@
 <!DOCTYPE html>
 <html lang="ka">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Truck Stop | სატვირთო აქსესუარები თბილისში</title>
-<meta name="description" content="ონლაინ მაღაზია თბილისში. 24V ტექნიკა, სამაგრები, განათება, დაცვა. შეკვეთა WhatsApp-ით.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Truck Stop თბილისი — სატვირთო აქსესუარები, 24V ტექნიკა და მძღოლის ნივთები</title>
+<meta name="description" content="ონლაინ მაღაზია თბილისში: 24V ჩაიდნები და მულტივარკები, ტელეფონის დამჭერები, გაბარიტული განათება, ჟილეტები და სხვა სატვირთოს მძღოლებისთვის. შეკვეთა WhatsApp-ით.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#07090c">
 <link rel="canonical" href="https://alexberik.github.io/truckstop/ka/">
 <link rel="alternate" hreflang="en" href="https://alexberik.github.io/truckstop/">
 <link rel="alternate" hreflang="ru" href="https://alexberik.github.io/truckstop/ru/">
 <link rel="alternate" hreflang="ka" href="https://alexberik.github.io/truckstop/ka/">
-<meta name="theme-color" content="#0c1217">
-<style>
-:root{--bg:#0c1217;--surface:#141b22;--card:#1a222b;--line:#2a333d;--text:#f2f4f6;--muted:#9aa3ad;--accent:#e85b2a}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-button{font:inherit;cursor:pointer;border:0;background:0;color:inherit}
-.site-header{position:sticky;top:0;z-index:100;background:rgba(12,18,23,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{max-width:1120px;margin:0 auto;padding:0 16px;height:56px;display:flex;align-items:center;gap:10px}
-.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px;letter-spacing:.03em;flex-shrink:0}
-.brand img{width:30px;height:30px;object-fit:contain}
-.nav-links{display:flex;align-items:center;gap:12px;margin-left:auto;font-size:12px;color:var(--muted);flex-shrink:1;min-width:0}
-.nav-links a:hover{color:#fff}
-.lang{display:flex;gap:2px;margin-left:4px;flex-shrink:0}
-.lang a{padding:3px 6px;border-radius:4px;font-size:11px;border:1px solid transparent}
-.lang a.active,.lang a:hover{border-color:var(--line);color:#fff}
-.nav-cta{background:var(--accent);color:#fff;padding:8px 12px;border-radius:999px;font-size:11px;font-weight:700;white-space:nowrap;flex-shrink:0;transition:.2s}
-.nav-cta:hover{filter:brightness(1.1);transform:translateY(-1px)}
-.hero{position:relative;min-height:min(78vh,620px);display:flex;align-items:flex-end;overflow:hidden}
-.hero-bg{position:absolute;inset:0}
-.hero-bg{background:radial-gradient(ellipse at 18% 45%,rgba(232,91,42,.12),transparent 42%),linear-gradient(135deg,#18212a,#080d12)}
-@keyframes ken{from{transform:scale(1.04)}to{transform:scale(1.12) translateX(-1%)}}
-.hero-ov{position:absolute;inset:0;background:linear-gradient(105deg,rgba(8,12,16,.93) 0%,rgba(8,12,16,.5) 55%,rgba(8,12,16,.25) 100%),linear-gradient(0deg,rgba(8,12,16,.75),transparent 50%)}
-.hero-content{position:relative;z-index:2;max-width:1120px;width:100%;margin:0 auto;padding:48px 16px 56px}
-.hero-kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:12px}
-.hero h1{font-size:clamp(30px,5.5vw,58px);line-height:1.05;font-weight:800;letter-spacing:-.02em;max-width:14ch;margin-bottom:14px}
-.hero-sub{font-size:15px;color:#c5ced6;max-width:400px;margin-bottom:22px;line-height:1.55}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:999px;font-size:12px;font-weight:700;transition:.2s}
-.btn:active{transform:scale(.97)}
-.btn-primary{background:var(--accent);color:#fff}
-.btn-primary:hover{filter:brightness(1.12);transform:translateY(-2px)}
-.btn-ghost{border:1px solid rgba(255,255,255,.3);color:#fff}
-.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
-.btn-wa{background:#1faa55;color:#fff}
-.btn-wa:hover{background:#25d366}
-.cats{border-bottom:1px solid var(--line);background:var(--surface);overflow-x:auto;-webkit-overflow-scrolling:touch}
-.cats-inner{max-width:1120px;margin:0 auto;padding:12px 16px;display:flex;gap:8px;min-width:min-content}
-.cat{padding:8px 14px;border-radius:999px;font-size:11px;font-weight:600;color:var(--muted);border:1px solid var(--line);white-space:nowrap;transition:.2s;cursor:pointer}
-.cat:hover,.cat.active{background:rgba(232,91,42,.15);color:#fff;border-color:var(--accent)}
-.section{max-width:1120px;margin:0 auto;padding:48px 16px}
-.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:20px;flex-wrap:wrap}
-.section-head h2{font-size:clamp(20px,3vw,28px);font-weight:700}
-.section-head p{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
-.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.product-card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s;display:flex;flex-direction:column}
-.product-card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(0,0,0,.4)}
-.product-image{aspect-ratio:1;background:#0f151b;padding:14px;display:grid;place-items:center}
-.product-image img{width:100%;height:100%;object-fit:contain;transition:transform .4s}
-.product-card:hover .product-image img{transform:scale(1.06)}
-.product-info{padding:12px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px;flex:1}
-.sku{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.product-info h3{font-size:13px;font-weight:600;line-height:1.3}
-.product-actions{margin-top:10px;display:flex;gap:6px}
-.product-actions .btn{flex:1;padding:8px 6px;font-size:10px}
-.modal-bg{position:fixed;inset:0;background:rgba(4,7,10,.85);backdrop-filter:blur(8px);z-index:200;display:flex;align-items:center;justify-content:center;padding:16px;opacity:0;visibility:hidden;transition:.28s}
-.modal-bg.open{opacity:1;visibility:visible}
-.modal{background:var(--surface);border:1px solid var(--line);border-radius:14px;max-width:860px;width:100%;max-height:90vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr;position:relative;transform:translateY(12px) scale(.98);transition:transform .3s cubic-bezier(.22,1,.36,1)}
-.modal-bg.open .modal{transform:none}
-.modal-media{background:#0f151b;padding:20px;display:grid;place-items:center}
-.modal-media img{max-height:50vh;width:100%;object-fit:contain}
-.modal-body{padding:22px;display:flex;flex-direction:column;gap:10px}
-.modal-body h2{font-size:20px;font-weight:700}
-.modal-desc{color:var(--muted);font-size:14px;line-height:1.55}
-.modal-close{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;font-size:18px;display:grid;place-items:center;z-index:2}
-.about{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}
-.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
-.box h3{font-size:16px;margin-bottom:10px}
-.box p,.box li{color:var(--muted);font-size:14px;line-height:1.55}
-.box ul{margin-top:10px;list-style:none;display:grid;gap:6px}
-.box li::before{content:"— ";color:var(--accent)}
-.side .label{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
-.side .big{font-size:18px;font-weight:700;margin:8px 0}
-.footer{border-top:1px solid var(--line);background:#090e13;padding:40px 16px 24px}
-.footer-inner{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px}
-.footer-label{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
-.footer p,.footer a{font-size:13px;color:#b0bac4}
-.footer a:hover{color:#fff}
-.socials{display:flex;gap:8px;margin-top:8px}
-.social{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
-.social img{width:16px;height:16px}
-.copy{max-width:1120px;margin:24px auto 0;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:11px;color:var(--muted)}
-.wa-float{position:fixed;right:14px;bottom:14px;z-index:90;background:#25D366;color:#fff;padding:12px 16px;border-radius:999px;font-size:12px;font-weight:700;box-shadow:0 8px 24px rgba(37,211,102,.35);animation:pulse 4.5s ease-in-out infinite}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s,transform .55s}
-.reveal.vis{opacity:1;transform:none}
-@media(max-width:900px){
-  .product-grid{grid-template-columns:repeat(3,1fr)}
-  .about,.footer-inner{grid-template-columns:1fr}
-  .modal{grid-template-columns:1fr}
+<link rel="alternate" hreflang="x-default" href="https://alexberik.github.io/truckstop/">
+<link rel="icon" href="../truckstop-images/brand/favicon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="../truckstop-images/brand/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Truck Stop">
+<meta property="og:title" content="Truck Stop თბილისი — სატვირთო აქსესუარები, 24V ტექნიკა და მძღოლის ნივთები">
+<meta property="og:description" content="ონლაინ მაღაზია თბილისში: 24V ჩაიდნები და მულტივარკები, ტელეფონის დამჭერები, გაბარიტული განათება, ჟილეტები და სხვა სატვირთოს მძღოლებისთვის. შეკვეთა WhatsApp-ით.">
+<meta property="og:url" content="https://alexberik.github.io/truckstop/ka/">
+<meta property="og:locale" content="ka_GE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:image" content="https://alexberik.github.io/truckstop/truckstop-images/brand/og-fire.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Truck Stop-ის ლოგო">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Truck Stop თბილისი — სატვირთო აქსესუარები, 24V ტექნიკა და მძღოლის ნივთები">
+<meta name="twitter:description" content="ონლაინ მაღაზია თბილისში: 24V ჩაიდნები და მულტივარკები, ტელეფონის დამჭერები, გაბარიტული განათება, ჟილეტები და სხვა სატვირთოს მძღოლებისთვის. შეკვეთა WhatsApp-ით.">
+<meta name="twitter:image" content="https://alexberik.github.io/truckstop/truckstop-images/brand/og-fire.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Store",
+ "name": "Truck Stop",
+ "description": "სატვირთო აქსესუარებისა და მძღოლის ნივთების ონლაინ მაღაზია თბილისში. 24V ტექნიკა, დამჭერები, განათება, დაცვა. შეკვეთა WhatsApp-ით.",
+ "url": "https://alexberik.github.io/truckstop/ka/",
+ "inLanguage": "ka",
+ "telephone": "+995511493394",
+ "logo": "https://alexberik.github.io/truckstop/truckstop-images/brand/fire-logo.jpg",
+ "image": [
+  "https://alexberik.github.io/truckstop/truckstop-images/brand/og-fire.jpg",
+  "https://alexberik.github.io/truckstop/truckstop-images/brand/fire-logo.jpg"
+ ],
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "თბილისი",
+  "addressCountry": "GE"
+ },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": 41.809034,
+  "longitude": 44.8683641
+ },
+ "areaServed": {
+  "@type": "Country",
+  "name": "Georgia"
+ },
+ "sameAs": [
+  "https://www.facebook.com/profile.php?id=61596573707524",
+  "https://www.tiktok.com/@truckstop_tbs"
+ ],
+ "hasMap": "https://maps.app.goo.gl/WGLBk4DBQDrFh29R7",
+ "hasOfferCatalog": {
+  "@type": "OfferCatalog",
+  "name": "სატვირთო აქსესუარები",
+  "itemListElement": [
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "24V მულტივარკა",
+     "description": "კომპაქტური 24V მულტივარკა კაბინისთვის.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/19_multivarka.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "24V ქვაბი 0.5ლ",
+     "description": "პატარა 24V ქვაბი. სწრაფი ადუღება.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/27_chainik500.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "24V ქვაბი 1.2ლ",
+     "description": "დიდი 24V ქვაბი გრძელი მარშრუტებისთვის.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/26_chainik12.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "ჰაერის საბერტყი პისტოლეტი",
+     "description": "საბერტყი პისტოლეტი სპირალური შლანგითა და სწრაფი ჩამრთველებით გასაწმენდად.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/34_pneumatic_blow_gun.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "ტელეფონის სამაგრი",
+     "description": "საიმედო ტელეფონის სამაგრი.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/07_derzhatel.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "ტაბლეტის სამაგრი",
+     "description": "სამაგრი ტელეფონის ან ტაბლეტისთვის.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/08_derzhatel2.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "კლიპსები (38 ც.)",
+     "description": "38 პლასტმასის კლიპსის ნაკრები.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/15_klipsy.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "24V დამტენი",
+     "description": "მრავალპორტიანი დამტენი 24V როზეტისთვის.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/12_zaryadka.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "USB დამტენი 24V",
+     "description": "USB დამტენი სატვირთოსთვის.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/29_charger.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "დამტენის კაბელი",
+     "description": "მტკიცე დამტენის კაბელი.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/13_kabel.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "მისაბმელის განათება",
+     "description": "მისაბმელის განათების ნათურები.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/05_gabarity.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "კაბინის LED",
+     "description": "დამატებითი LED განათება კაბინაში.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/20_podsvetka.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "თავის ფანარი",
+     "description": "თავზე დასამაგრებელი ფანარი.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/25_fonar.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "თერმოჭიქა",
+     "description": "სასმელს ინარჩუნებს ცხელს ან ცივს.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/24_termokruzhka.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "თერმოსი 610 მლ",
+     "description": "თერმოსი გრძელი მარშრუტებისთვის.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/23_termo610.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "კანისტრა 10ლ",
+     "description": "წყლის კანისტრა 10 ლიტრი.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/14_kanistra.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "იატაკის ხალიჩა",
+     "description": "მტკიცე ხალიჩა კაბინისთვის.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/16_kovrik.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "თოვლის ჯაგრისი",
+     "description": "ჯაგრისი თოვლისა და ყინულისთვის.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/31_schetka.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "მანქანის მტვერსასრუტი",
+     "description": "კომპაქტური მტვერსასრუტი კაბინისთვის.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/21_pylesos.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "არომატიზატორი",
+     "description": "არომატიზატორი კაბინაში.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/03_aromatizator.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "ჭიქა 450 მლ",
+     "description": "ყოველდღიური ჭიქა კაბინისთვის.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/01_cup_450ml.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "სიგნალური ჟილეტი",
+     "description": "მაღალი ხილვადობის სიგნალური ჟილეტი.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/35_high_visibility_vest.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "სამუშაო ხელთათმანები",
+     "description": "მტკიცე სამუშაო ხელთათმანები.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/36_work_gloves.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "ხალიჩები კაბინისთვის — DAF 106 (ავტომატი)",
+     "description": "DAF 106-ის კაბინის ხალიჩების ნაკრები (ავტომატური გადაცემათა კოლოფი).",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/32_daf106_floor_mats.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "ხალიჩები კაბინისთვის — MAN",
+     "description": "MAN-ის სატვირთოების კაბინის ხალიჩების ნაკრები. მოდელი დააზუსტეთ WhatsApp-ში.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/42_man_floor_mats.jpg"
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Product",
+     "name": "ხალიჩები კაბინისთვის — Mercedes Actros",
+     "description": "Mercedes Actros-ის კაბინის ხალიჩების ნაკრები. მოდელი დააზუსტეთ WhatsApp-ში.",
+     "image": "https://alexberik.github.io/truckstop/truckstop-images/products/clean/43_actros_floor_mats.jpg"
+    }
+   }
+  ]
+ }
 }
-@media(max-width:640px){
-  .nav-links a.desk{display:none}
-  .hero{min-height:70vh}
-  .hero h1{font-size:clamp(26px,8vw,40px)}
-  .product-grid{grid-template-columns:repeat(2,1fr);gap:10px}
-  .wa-float{left:14px;right:14px;text-align:center}
-}
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .reveal{opacity:1;transform:none}
-}
-
-/* Truck Stop usability and responsive refinement */
-.brand img{width:38px;height:38px;object-fit:contain}.brand{gap:9px}
-.hero{min-height:440px;max-height:560px;align-items:center}.hero-bg img{object-fit:cover;object-position:center;opacity:.72;animation:ken 24s ease-in-out infinite alternate}.hero-ov{background:linear-gradient(90deg,rgba(5,9,13,.94),rgba(5,9,13,.64) 48%,rgba(5,9,13,.28)),linear-gradient(0deg,rgba(5,9,13,.55),transparent 60%)}.hero-content{padding-top:52px;padding-bottom:52px}.hero-kicker{font-size:clamp(20px,3vw,32px);letter-spacing:.12em;color:#fff;text-shadow:0 3px 20px #000}
-.nav{min-height:64px}.brand img{max-width:42px}.nav-cta{display:none}
-.catalog-tools{display:grid;grid-template-columns:minmax(180px,1.5fr) repeat(2,minmax(150px,1fr)) auto;gap:9px;margin:0 0 18px}.catalog-tools input,.catalog-tools select{min-width:0;background:#10171e;border:1px solid var(--line);color:var(--text);padding:11px 12px;border-radius:8px;font:inherit;font-size:12px}.product-note{font-size:11px;color:var(--muted);line-height:1.4}.product-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}.product-tags span{font-size:9px;color:#cbd5dd;background:#25313b;border:1px solid #36434f;padding:3px 6px;border-radius:20px}.product-actions .btn{background:#168b49;color:#fff}.product-actions .btn:hover,.wa-float:hover{background:#25d366}.wa-float{background:#168b49;right:16px;bottom:16px;left:auto;width:auto}.social[href*="wa.me"]{border-color:#25d366;background:#123a27}.social[href*="wa.me"] img{filter:none}.cart-panel{display:none;position:sticky;bottom:12px;z-index:80;margin:18px 0;padding:14px;background:#101820;border:1px solid #25d366;border-radius:12px;box-shadow:0 12px 35px #0009}.cart-panel.open{display:block}.cart-panel p{font-size:12px;color:var(--muted);margin:8px 0}.map-link{display:inline-block;margin-top:10px;color:#25d366;font-weight:700;font-size:13px}.product-grid{align-items:stretch}.product-card{cursor:default}.product-image{background:#f5f6f7}.product-image img{mix-blend-mode:multiply}.product-info h3{min-height:34px}
-@media(max-width:760px){.catalog-tools{grid-template-columns:1fr 1fr}.catalog-tools input{grid-column:1/-1}.hero{min-height:390px}.hero-content{padding:40px 18px}.hero-kicker{font-size:22px}.brand img{width:34px;height:34px}}
-@media(max-width:420px){.catalog-tools{grid-template-columns:1fr}.catalog-tools input{grid-column:auto}.hero{min-height:360px}.product-info{padding:9px}.product-info h3{font-size:12px}}
-.reveal{opacity:1!important;transform:none!important}.static-product[hidden]{display:none!important}
-
-.cart-lines{display:grid;gap:8px;margin:10px 0}.cart-line{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:12px}.cart-line button{border:1px solid #a33;border-radius:6px;color:#ff8a80;padding:4px 8px;font-size:11px}.cart-line .qty{color:#fff;white-space:nowrap}.cart-empty{color:var(--muted);font-size:12px}.cart-actions{display:flex;gap:8px;flex-wrap:wrap}.cart-actions button{font-size:11px}.product-card .product-tags span{line-height:1.3}
-@media(max-width:640px){.hero-premium{min-height:500px;max-height:none}.hero-brand-stage{grid-template-columns:1fr 125px;gap:0;align-items:end}.hero-emblem{width:100%;align-self:center}.hero-person{height:220px}.hero-copy .hero-kicker{font-size:20px}.hero-copy h1{font-size:28px}.hero-premium .hero-content{padding:24px 14px}.map-preview{width:100%;max-width:320px}}
-
-.clean-crop .product-image{overflow:hidden}.clean-crop[data-id="02_man"] .product-image img{transform:scale(1.25) translateY(7%)}.clean-crop[data-id="32_daf106_floor_mats"] .product-image img{transform:scale(1.24) translateY(-7%)}
-
-
-/* Truck Stop approved hero: subdued brand artwork as background, Max as brand face */
-.hero-premium{position:relative;isolation:isolate;min-height:570px;max-height:none;overflow:hidden;background:#0b1117}
-.hero-premium .hero-bg{position:absolute;inset:0;z-index:-2;background-image:linear-gradient(90deg,rgba(7,12,17,.82),rgba(7,12,17,.62) 55%,rgba(7,12,17,.48)),url("../truckstop-images/brand/banner.webp");background-repeat:no-repeat;background-position:center,left center;background-size:cover, min(78%,1050px) auto;opacity:.78}
-.hero-premium .hero-ov{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,12,17,.30),rgba(7,12,17,.05) 55%,rgba(7,12,17,.38))}
-.hero-premium .hero-content{width:min(1180px,100%);margin:0 auto;padding:34px 28px 28px;min-height:570px;display:flex;align-items:center}
-.hero-layout{width:100%;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(300px,.82fr);gap:28px;align-items:center}
-.hero-copy{text-align:left;max-width:620px;margin:0;padding:30px 0}
-.hero-copy h1{font-size:clamp(36px,5vw,62px);line-height:1.04;max-width:580px;margin:0 0 18px;text-shadow:0 3px 18px #000}
-.hero-copy .hero-sub{font-size:clamp(15px,1.5vw,19px);line-height:1.55;max-width:520px;margin:0 0 24px;color:#e2e7eb}
-.hero-copy .hero-actions{justify-content:flex-start;display:flex;gap:12px;flex-wrap:wrap}
-.hero-person-panel{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:0;align-self:stretch}
-.hero-person{height:420px;width:100%;display:flex;align-items:flex-end;justify-content:center;overflow:visible}
-.hero-person img{height:100%;width:auto;max-width:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 16px 26px #000b)}
-.hero-person-panel .hero-kicker{font-size:clamp(20px,2.4vw,30px);font-weight:900;letter-spacing:.16em;color:#fff;text-align:center;margin:8px 0 4px;text-shadow:0 3px 18px #000}
-.footer-inner-balanced{display:grid;grid-template-columns:1.05fr 1fr 1.05fr .65fr;gap:24px;align-items:center}
-.footer-inner-balanced>div{min-width:0}
-.footer-place{margin-top:7px}
-.footer-map-col .map-preview{display:block;width:100%;max-width:300px;margin:8px 0 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#101820;text-decoration:none}
-.footer-map-col .map-preview iframe{width:100%;height:132px;border:0;display:block;pointer-events:none}
-.footer-map-col .map-preview span{display:block;padding:8px 10px;color:#25d366;font-size:11px;font-weight:700;line-height:1.35}
-.social-whatsapp{border-color:#25d366!important;background:#123a27!important}
-.social-whatsapp img{filter:none!important}
-@media(max-width:900px){.hero-premium,.hero-premium .hero-content{min-height:500px}.hero-layout{grid-template-columns:minmax(0,1fr) minmax(220px,.78fr);gap:12px}.hero-person{height:350px}.footer-inner-balanced{grid-template-columns:1fr 1fr;gap:22px}.footer-map-col .map-preview{max-width:100%}}
-@media(max-width:620px){.hero-premium,.hero-premium .hero-content{min-height:500px}.hero-premium .hero-content{padding:24px 16px}.hero-layout{grid-template-columns:minmax(0,1fr) 42%;gap:6px;align-items:center}.hero-copy{padding:12px 0}.hero-copy h1{font-size:clamp(27px,7vw,38px);margin-bottom:12px}.hero-copy .hero-sub{font-size:13px;line-height:1.45;margin-bottom:16px}.hero-copy .hero-actions{gap:8px}.hero-copy .hero-actions .btn{padding:10px 11px;font-size:11px}.hero-person{height:280px}.hero-person-panel .hero-kicker{font-size:clamp(13px,3.4vw,18px);letter-spacing:.10em;margin-top:5px}.hero-premium .hero-bg{background-size:cover,115% auto;background-position:center,left center}.footer-inner-balanced{grid-template-columns:1fr 1fr;gap:18px}.footer-map-col .map-preview iframe{height:112px}}
-@media(max-width:390px){.hero-premium,.hero-premium .hero-content{min-height:460px}.hero-layout{grid-template-columns:minmax(0,1fr) 40%}.hero-person{height:235px}.hero-copy h1{font-size:25px}.hero-copy .hero-sub{font-size:12px}.hero-copy .hero-actions{flex-direction:column;align-items:flex-start}.footer-inner-balanced{grid-template-columns:1fr}.footer-map-col .map-preview{max-width:100%}}
-
-.hero-premium:after{content:"";position:absolute;z-index:0;pointer-events:none;inset:0;background:radial-gradient(ellipse 2.2% 1.8% at 46.7% 53%,rgba(255,247,218,.95),rgba(255,126,52,.42) 42%,transparent 78%),radial-gradient(ellipse 2.2% 1.8% at 53.2% 53%,rgba(255,247,218,.95),rgba(255,126,52,.42) 42%,transparent 78%);opacity:.14;animation:brand-headlamp-pulse 4.8s infinite}
-@keyframes brand-headlamp-pulse{0%,34%,42%,100%{opacity:.12;filter:blur(1px)}36%,39%{opacity:.88;filter:blur(3px)}40%,41%{opacity:.28;filter:blur(1px)}}
-.hero-premium .hero-content{position:relative;z-index:1}
-@media(prefers-reduced-motion:reduce){.hero-premium:after{animation:none;opacity:.18}}
-
-/* === Truck Stop approved visual system v2 === */
-.site-header .brand img{width:42px;height:42px;object-fit:contain}
-.hero-premium{min-height:540px;max-height:none;align-items:stretch;background:#090e13;isolation:isolate}
-.hero-premium .hero-bg{inset:0;z-index:-2;background-image:linear-gradient(90deg,rgba(7,12,17,.78),rgba(7,12,17,.58) 48%,rgba(7,12,17,.42)),url("../truckstop-images/brand/logo2.webp");background-size:cover,auto 92%;background-repeat:no-repeat;background-position:center,78% center;opacity:.75}
-.hero-premium .hero-ov{inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,9,13,.30),rgba(5,9,13,.10) 58%,rgba(5,9,13,.24))}
-.hero-premium .hero-content{width:min(1180px,100%);min-height:540px;padding:34px 24px;display:flex;align-items:center}
-.hero-premium .hero-layout{width:100%;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.9fr);gap:28px;align-items:center}
-.hero-premium .hero-copy{max-width:600px;padding:24px 0;text-align:left}
-.hero-premium .hero-copy h1{font-size:clamp(38px,5vw,64px);line-height:1.02;max-width:10ch;margin:0 0 18px}
-.hero-premium .hero-copy .hero-sub{font-size:clamp(15px,1.5vw,19px);max-width:440px;line-height:1.55;margin:0 0 24px}
-.hero-premium .hero-copy .hero-actions{justify-content:flex-start;gap:12px}
-.hero-premium .hero-person-panel{display:flex;align-items:center;justify-content:flex-end;align-self:stretch;min-width:0}
-.hero-premium .hero-person{height:440px;width:100%;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
-.hero-premium .hero-person img{height:100%;width:auto;max-width:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 14px 24px #000b)}
-.hero-premium .hero-person-panel .hero-kicker{font-size:clamp(20px,2.4vw,30px);font-weight:900;letter-spacing:.15em;color:#fff;text-align:center;margin:7px 0 0;white-space:nowrap}
-.catalog-nav{background:#111920;border-bottom:1px solid var(--line)}
-.fitment-row{max-width:1120px;margin:0 auto;padding:12px 16px 8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.filter-caption{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;margin-right:6px}
-.fitment-chip{padding:7px 13px;border-radius:7px;border:1px solid #35414b;color:#d5dbe0;font-size:11px;font-weight:800;letter-spacing:.04em}
-.fitment-chip:hover,.fitment-chip.active{border-color:var(--accent);background:rgba(232,91,42,.16);color:#fff}
-.catalog-nav .cats{border:0;background:transparent}
-.catalog-nav .cats-inner{padding-top:6px;padding-bottom:13px}
-.footer-inner-balanced{display:grid;grid-template-columns:1.05fr 1fr 1.05fr .65fr;gap:22px;align-items:center;max-width:1120px}
-.footer-inner-balanced>div{min-width:0}
-.footer-map-col .map-preview{display:block;width:100%;max-width:300px;margin:8px 0 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#101820}
-.footer-map-col .map-preview iframe{display:block;width:100%;height:136px;border:0;pointer-events:none}
-.footer-map-col .map-preview span{display:block;padding:8px 10px;color:#25d366;font-size:11px;font-weight:700}
-.social-whatsapp{border-color:#25d366!important;background:#123a27!important}
-.social-whatsapp img{filter:none!important}
-.cart-panel.open{display:block}
-@media(max-width:900px){.hero-premium,.hero-premium .hero-content{min-height:470px}.hero-premium .hero-layout{grid-template-columns:minmax(0,1fr) minmax(230px,.78fr);gap:12px}.hero-premium .hero-person{height:380px}.footer-inner-balanced{grid-template-columns:1fr 1fr;gap:20px}.footer-map-col .map-preview{max-width:100%}}
-@media(max-width:620px){.hero-premium,.hero-premium .hero-content{min-height:440px}.hero-premium .hero-content{padding:22px 14px}.hero-premium .hero-layout{grid-template-columns:minmax(0,1fr) 42%;gap:5px}.hero-premium .hero-copy{padding:8px 0}.hero-premium .hero-copy h1{font-size:clamp(27px,7vw,38px);margin-bottom:12px}.hero-premium .hero-copy .hero-sub{font-size:12px;margin-bottom:16px}.hero-premium .hero-copy .hero-actions{gap:7px}.hero-premium .hero-copy .btn{padding:9px 10px;font-size:10px}.hero-premium .hero-person{height:270px}.hero-premium .hero-person-panel .hero-kicker{font-size:clamp(11px,3vw,16px);letter-spacing:.08em}.hero-premium .hero-bg{background-size:cover,auto 80%;background-position:center,78% center}.footer-inner-balanced{grid-template-columns:1fr 1fr;gap:16px}.footer-map-col .map-preview iframe{height:112px}}
-@media(max-width:390px){.hero-premium,.hero-premium .hero-content{min-height:410px}.hero-premium .hero-layout{grid-template-columns:minmax(0,1fr) 39%}.hero-premium .hero-person{height:230px}.hero-premium .hero-copy h1{font-size:25px}.hero-premium .hero-copy .hero-sub{font-size:11px}.hero-premium .hero-copy .hero-actions{flex-direction:column;align-items:flex-start}.footer-inner-balanced{grid-template-columns:1fr}.footer-map-col .map-preview{max-width:100%}}
-</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Truck Stop","description":"Truck accessories and driver essentials in Tbilisi, Georgia.","telephone":"+995511493394","url":"https://alexberik.github.io/truckstop/ka/","hasMap":"https://maps.app.goo.gl/WGLBk4DBQDrFh29R7","address":{"@type":"PostalAddress","addressLocality":"Tbilisi","addressCountry":"GE"},"geo":{"@type":"GeoCoordinates","latitude":41.809034,"longitude":44.8683641}}</script>
-<meta property="og:type" content="website"><meta property="og:title" content="Truck Stop — Truck Accessories in Tbilisi"><meta property="og:description" content="Accessories and practical gear for truck drivers. Tbilisi, Georgia."><meta property="og:image" content="https://alexberik.github.io/truckstop/truckstop-images/brand/banner.webp"><meta name="twitter:card" content="summary_large_image">
+</script>
+<link rel="stylesheet" href="../assets/style.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
-<header class="site-header">
-  <div class="nav">
-    <a class="brand" href="../">
-      <img src="../truckstop-images/brand/logo2.webp" alt="Truck Stop" width="30" height="30" onerror="this.src='../truckstop-images/brand/logo.jpg'">
-      <span>Truck Stop</span>
-    </a>
-    <nav class="nav-links">
-      <a class="desk" href="#catalog">კატალოგი</a>
-      <a class="desk" href="#delivery">მიწოდება</a>
-      <a class="desk" href="#contact">კონტაქტი</a>
-      <span class="lang">
-        <a href="../">EN</a>
-        <a href="../ru/">RU</a>
-        <a class="active" href="../ka/">KA</a>
-      </span>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l9.5 8.4h-3V21h-5.3v-6.2h-2.4V21H5.5V11.2h-3z"/></symbol>
+<symbol id="i-chev" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-arr" viewBox="0 0 16 16"><path d="M5 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c3 3 3 16 0 19M12 2.5c-3 3-3 16 0 19"/></symbol>
+<symbol id="i-cart" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h4l3 14h14l3-10H8.5"/><circle cx="12" cy="25" r="2" fill="currentColor"/><circle cx="23" cy="25" r="2" fill="currentColor"/></symbol>
+<symbol id="i-menu" viewBox="0 0 28 28"><path d="M4 8h20M4 14h20M4 20h20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="1.5" fill="#ff7a1a"/><rect x="13" y="3" width="8" height="8" rx="1.5" fill="#ff7a1a"/><rect x="3" y="13" width="8" height="8" rx="1.5" fill="#ff7a1a"/><rect x="13" y="13" width="8" height="8" rx="1.5" fill="#ff7a1a"/></symbol>
+<symbol id="i-tf" viewBox="0 0 48 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h30l4 14v14H5V18L9 4z"/><path d="M11 8h26l2.4 8H8.6z"/><rect x="17" y="21" width="14" height="6" rx="1.5"/><circle cx="11.5" cy="24" r="2"/><circle cx="36.5" cy="24" r="2"/><path d="M7 32v5M41 32v5"/></symbol>
+<symbol id="i-mb" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="24" cy="24" r="20"/><path d="M24 4v20L6.7 34M24 24l17.3 10"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 1.5L4 14h6.2l-1.4 8.5L20 9.5h-6.4z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 48 48"><path fill="currentColor" d="M24 3C15 3 8 10 8 19c0 12 16 26 16 26s16-14 16-26C40 10 33 3 24 3z"/><circle cx="24" cy="19" r="6" fill="#0b0f14"/></symbol>
+<symbol id="i-del" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 12h18v20H16zM34 19h7l4 6v7H34z"/><circle cx="23" cy="35" r="3.5"/><circle cx="39" cy="35" r="3.5"/><path d="M3 17h9M6 23h8M3 29h9"/></symbol>
+<symbol id="i-shield" viewBox="0 0 48 48"><path fill="currentColor" d="M24 3l16 6v13c0 11-7 19-16 22C15 41 8 33 8 22V9z"/><path d="M16 24l6 6 11-12" fill="none" stroke="#0b0f14" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">გადასვლა კონტენტზე</a>
+<header class="site-header" id="top">
+  <div class="hdr">
+    <a class="logo" href="./" aria-label="Truck Stop"><picture><source srcset="../truckstop-images/brand/emblem.webp" type="image/webp"><img src="../truckstop-images/brand/emblem.png" alt="" width="112" height="106"></picture><span class="wm"><b>Truck</b> <i>Stop</i></span></a>
+    <nav class="main-nav" aria-label="Main">
+      <a class="home" href="#top" aria-label="მთავარი"><svg class="" aria-hidden="true"><use href="#i-home"/></svg></a>
+      <details class="dd cat-dd"><summary>კატალოგი<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="dd-menu"><button type="button" data-g="cat" data-v="all">ყველა</button><button type="button" data-g="cat" data-v="kitchen">24V სამზარეულო</button><button type="button" data-g="cat" data-v="holders">დამჭერები</button><button type="button" data-g="cat" data-v="light">განათება</button><button type="button" data-g="cat" data-v="comfort">კომფორტი</button><button type="button" data-g="cat" data-v="safety">დაცვა</button><button type="button" data-g="cat" data-v="electronics">ელექტრონიკა</button></div></details>
+      <a href="#about">ჩვენ შესახებ</a>
+      <a href="#contact">კონტაქტი</a>
     </nav>
+    <div class="hdr-right">
+      <details class="dd lang-dd"><summary aria-label="ენა"><svg class="globe" aria-hidden="true"><use href="#i-globe"/></svg><span>KA</span><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="dd-menu"><a href="../" hreflang="en" lang="en">English</a><a href="../ru/" hreflang="ru" lang="ru">Русский</a><a href="./" hreflang="ka" lang="ka" aria-current="true">ქართული</a></div></details>
+      <button class="cart-btn" type="button" aria-label="შეკვეთის გახსნა"><svg class="" aria-hidden="true"><use href="#i-cart"/></svg><span class="cart-count" data-n="0">0</span></button>
+      <details class="dd menu-dd"><summary aria-label="მენიუ"><svg class="" aria-hidden="true"><use href="#i-menu"/></svg></summary><div class="dd-menu"><a href="#catalog">კატალოგი</a><a href="#about">ჩვენ შესახებ</a><a href="#contact">კონტაქტი</a></div></details>
+    </div>
   </div>
 </header>
-<section class="hero hero-premium">
-  <div class="hero-bg" aria-hidden="true"></div><div class="hero-ov" aria-hidden="true"></div>
-  <div class="hero-content">
-    <div class="hero-layout">
-      <div class="hero-copy">
-        <h1>ყველაფერი თქვენი კაბინისთვის</h1>
-        <p class="hero-sub">პრაქტიკული აქსესუარები და ყველაფერი, რაც გზაზე მყოფ მძღოლს სჭირდება.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="https://wa.me/995511493394?text=Truck%20Stop" target="_blank" rel="noopener">შეკვეთა WhatsApp-ით</a>
-          <a class="btn btn-ghost" href="#catalog">კატალოგი</a>
-        </div>
-      </div>
-      <div class="hero-person-panel">
-        <div class="hero-person"><img src="../truckstop-images/brand/maks-new.webp" alt="Max — Truck Stop brand character" width="480" height="640"></div>
-        <div class="hero-kicker">TRUCK ACCESSORIES</div>
-      </div>
-    </div>
+<main id="main">
+<section class="hero">
+  <div class="hero-plate" aria-hidden="true"><picture><source srcset="../truckstop-images/brand/hero-plate.webp" type="image/webp"><img src="../truckstop-images/brand/hero-plate.jpg" alt="" width="822" height="682" fetchpriority="high"></picture></div>
+  <div class="hero-in">
+    <h1><span>ყველაფერი</span><span>თქვენი <em>კაბინისთვის</em></span></h1>
+    <p class="sub">პრაქტიკული აქსესუარები და აუცილებელი ნივთები მძღოლებისთვის, რომლებიც გზაზე ცხოვრობენ.</p>
+    <div class="hero-actions"><a class="btn btn-wa lg" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთა WhatsApp-ით</span><svg class="arr" aria-hidden="true"><use href="#i-arr"/></svg></a><a class="btn btn-outline lg" href="#catalog"><svg class="" aria-hidden="true"><use href="#i-grid"/></svg><span>კატალოგის ნახვა</span><svg class="arr" aria-hidden="true"><use href="#i-arr"/></svg></a></div>
+    <div class="ribbon" aria-hidden="true"><span class="sl"><i></i><i></i></span><span class="t">სატვირთო აქსესუარები</span></div>
   </div>
 </section>
-<div class="catalog-nav">
-  <div class="fitment-row" aria-label="სატვირთოს მარკა">
-    <span class="filter-caption">სატვირთოს მარკა</span>
-    <button class="fitment-chip" type="button" data-brand-filter="DAF">DAF</button>
-    <button class="fitment-chip" type="button" data-brand-filter="MAN">MAN</button>
-    <button class="fitment-chip" type="button" data-brand-filter="Volvo">Volvo</button>
-    <button class="fitment-chip" type="button" data-brand-filter="Scania">Scania</button>
-    <button class="fitment-chip" type="button" data-brand-filter="MB">MB</button>
+<section class="brandbar" aria-label="აირჩიეთ სატვირთოს მარკა"><div class="bb-in"><button class="bb-btn" type="button" data-g="brand" data-v="DAF" aria-pressed="false"><svg class="" aria-hidden="true"><use href="#i-tf"/></svg><span>DAF</span></button><button class="bb-btn" type="button" data-g="brand" data-v="MAN" aria-pressed="false"><svg class="" aria-hidden="true"><use href="#i-tf"/></svg><span>MAN</span></button><button class="bb-btn" type="button" data-g="brand" data-v="Volvo" aria-pressed="false"><svg class="" aria-hidden="true"><use href="#i-tf"/></svg><span>Volvo</span></button><button class="bb-btn" type="button" data-g="brand" data-v="Scania" aria-pressed="false"><svg class="" aria-hidden="true"><use href="#i-tf"/></svg><span>Scania</span></button><button class="bb-btn" type="button" data-g="brand" data-v="Mercedes" aria-pressed="false"><svg class="" aria-hidden="true"><use href="#i-mb"/></svg><span>Mercedes-Benz</span></button><button class="bb-btn volt" type="button" data-g="volt" data-v="1" aria-pressed="false"><svg class="" aria-hidden="true"><use href="#i-bolt"/></svg><span>12V / 24V</span></button></div></section>
+<section class="catbar" aria-label="პროდუქციის კატეგორიები"><div class="cb-in2"><button class="chip" type="button" data-g="cat" data-v="all" aria-pressed="true">ყველა</button><button class="chip" type="button" data-g="cat" data-v="kitchen" aria-pressed="false">24V სამზარეულო</button><button class="chip" type="button" data-g="cat" data-v="holders" aria-pressed="false">დამჭერები</button><button class="chip" type="button" data-g="cat" data-v="light" aria-pressed="false">განათება</button><button class="chip" type="button" data-g="cat" data-v="comfort" aria-pressed="false">კომფორტი</button><button class="chip" type="button" data-g="cat" data-v="safety" aria-pressed="false">დაცვა</button><button class="chip" type="button" data-g="cat" data-v="electronics" aria-pressed="false">ელექტრონიკა</button></div><p class="note" id="brand-note" aria-live="polite"></p></section>
+<section class="contactbar" id="contact">
+  <div class="cb-in">
+    <div class="cb-item"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><div><b>Truck Stop, თბილისი</b><span>41.809034, 44.8683641</span><a class="vm" href="https://maps.app.goo.gl/WGLBk4DBQDrFh29R7" target="_blank" rel="noopener">გახსნა Google Maps-ში →</a></div></div>
+    <div class="cb-item"><svg class="ic" aria-hidden="true"><use href="#i-del"/></svg><div><b>სწრაფი მიწოდება</b><span>მთელ საქართველოში</span></div></div>
+    <div class="cb-item"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><div><b>სანდო ხარისხი</b><span>პროფესიონალი მძღოლებისთვის</span></div></div>
+    <a class="cb-map" href="https://maps.app.goo.gl/WGLBk4DBQDrFh29R7" target="_blank" rel="noopener" aria-label="ადგილმდებარეობის გახსნა Google Maps-ში"><span class="fallback">Google Maps ↗</span><iframe src="https://www.google.com/maps?q=41.809034,44.8683641&z=15&output=embed" title="რუკა: Truck Stop, თბილისი" loading="lazy" referrerpolicy="no-referrer-when-downgrade" tabindex="-1"></iframe></a>
+    <div class="cb-follow"><b>ჩვენ სოციალურ ქსელებში:</b><div class="socs">
+      <a class="soc wa" href="https://wa.me/995511493394" target="_blank" rel="noopener" aria-label="Truck Stop WhatsApp-ზე"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt=""></a>
+      <a class="soc fb" href="https://www.facebook.com/profile.php?id=61596573707524" target="_blank" rel="noopener" aria-label="Truck Stop Facebook-ზე"><img src="../truckstop-images/brand/icons/facebook.svg" alt=""></a>
+      <a class="soc tt" href="https://www.tiktok.com/@truckstop_tbs" target="_blank" rel="noopener" aria-label="Truck Stop TikTok-ზე"><img src="../truckstop-images/brand/icons/tiktok.svg" alt=""></a></div></div>
   </div>
-  <div class="cats"><div class="cats-inner">
-    <button class="cat active" data-f="all">All</button>
-    <button class="cat" data-f="kitchen">24V Kitchen</button>
-    <button class="cat" data-f="holders">Holders</button>
-    <button class="cat" data-f="light">Lighting</button>
-    <button class="cat" data-f="comfort">Comfort</button>
-    <button class="cat" data-f="safety">Safety</button>
-    <button class="cat" data-f="electronics">Electronics</button>
-  </div></div>
-</div>
-
-<section class="section reveal" id="catalog">
-  <div class="section-head"><h2>კატალოგი</h2><p>დაამატეთ რამდენიმე პროდუქტი და ერთიანი შეკვეთა გაგზავნეთ.</p></div><div class="catalog-tools"><input id="product-search" type="search" placeholder="პროდუქტის ძიება…" aria-label="პროდუქტის ძიება…"><select id="brand-filter" aria-label="სატვირთოს მარკა"><option value="all">სატვირთოს მარკა: All</option><option value="DAF">DAF</option><option value="MAN">MAN</option><option value="Volvo">Volvo</option><option value="Scania">Scania</option><option value="MB">MB / Mercedes-Benz</option><option value="unknown">Fitment not confirmed</option></select><select id="voltage-filter" aria-label="ძაბვა"><option value="all">ძაბვა: ყველა</option><option value="12V">12V</option><option value="24V">24V</option><option value="unknown">თავსებადობა დასაზუსტებელია</option></select><button class="btn btn-wa" id="cart-open">კალათა (<span id="cart-count">0</span>)</button></div><div class="product-grid" id="grid"><article class="product-card static-product" data-id="19_multivarka" data-cat="kitchen" data-voltage="24V" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/19_multivarka.jpg" alt="24V მულტივარკა" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-001</div><h3>24V მულტივარკა</h3><p class="product-note">კომპაქტური 24V მულტივარკა კაბინისთვის.</p><div class="product-tags"><span>24V</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%2024V%20%E1%83%9B%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%98%E1%83%95%E1%83%90%E1%83%A0%E1%83%99%E1%83%90%20(TS-001)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="27_chainik500" data-cat="kitchen" data-voltage="24V" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/27_chainik500.jpg" alt="24V ქვაბი 0.5ლ" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-002</div><h3>24V ქვაბი 0.5ლ</h3><p class="product-note">პატარა 24V ქვაბი. სწრაფი ადუღება.</p><div class="product-tags"><span>24V</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%2024V%20%E1%83%A5%E1%83%95%E1%83%90%E1%83%91%E1%83%98%200.5%E1%83%9A%20(TS-002)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="26_chainik12" data-cat="kitchen" data-voltage="24V" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/26_chainik12.jpg" alt="24V ქვაბი 1.2ლ" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-003</div><h3>24V ქვაბი 1.2ლ</h3><p class="product-note">დიდი 24V ქვაბი გრძელი მარშრუტებისთვის.</p><div class="product-tags"><span>24V</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%2024V%20%E1%83%A5%E1%83%95%E1%83%90%E1%83%91%E1%83%98%201.2%E1%83%9A%20(TS-003)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="11_duyka" data-cat="kitchen" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/34_pneumatic_blow_gun.jpg" alt="24V გამათბობელი" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-004</div><h3>პნევმატური პისტოლეტი სპირალური შლანგით</h3><p class="product-note">პნევმატური პისტოლეტი სპირალური შლანგით გასაწმენდად.</p><div class="product-tags"><span>12V / 24V — დასაზუსტებელია</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%9E%E1%83%9C%E1%83%94%E1%83%95%E1%83%9B%E1%83%90%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%98%20%E1%83%9E%E1%83%98%E1%83%A1%E1%83%A2%E1%83%9D%E1%83%9A%E1%83%94%E1%83%A2%E1%83%98%20%E1%83%A1%E1%83%9E%E1%83%98%E1%83%A0%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98%20%E1%83%A8%E1%83%9A%E1%83%90%E1%83%9C%E1%83%92%E1%83%98%E1%83%97%20(TS-004)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="07_derzhatel" data-cat="holders" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/07_derzhatel.jpg" alt="ტელეფონის სამაგრი" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-005</div><h3>ტელეფონის სამაგრი</h3><p class="product-note">საიმედო ტელეფონის სამაგრი.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%A2%E1%83%94%E1%83%9A%E1%83%94%E1%83%A4%E1%83%9D%E1%83%9C%E1%83%98%E1%83%A1%20%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%92%E1%83%A0%E1%83%98%20(TS-005)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="08_derzhatel2" data-cat="holders" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/08_derzhatel2.jpg" alt="ტაბლეტის სამაგრი" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-006</div><h3>ტაბლეტის სამაგრი</h3><p class="product-note">სამაგრი ტელეფონის ან ტაბლეტისთვის.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%A2%E1%83%90%E1%83%91%E1%83%9A%E1%83%94%E1%83%A2%E1%83%98%E1%83%A1%20%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%92%E1%83%A0%E1%83%98%20(TS-006)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="15_klipsy" data-cat="holders" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/15_klipsy.jpg" alt="კაბელის კლიპსები" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-007</div><h3>კაბელის კლიპსები</h3><p class="product-note">კლიპსები კაბელების დასალაგებლად.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%99%E1%83%90%E1%83%91%E1%83%94%E1%83%9A%E1%83%98%E1%83%A1%20%E1%83%99%E1%83%9A%E1%83%98%E1%83%9E%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%20(TS-007)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="12_zaryadka" data-cat="electronics" data-voltage="24V" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/12_zaryadka.jpg" alt="24V დამტენი" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-008</div><h3>24V დამტენი</h3><p class="product-note">მრავალპორტიანი დამტენი 24V როზეტისთვის.</p><div class="product-tags"><span>24V</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%2024V%20%E1%83%93%E1%83%90%E1%83%9B%E1%83%A2%E1%83%94%E1%83%9C%E1%83%98%20(TS-008)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="29_charger" data-cat="electronics" data-voltage="24V" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/29_charger.jpg" alt="USB დამტენი 24V" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-009</div><h3>USB დამტენი 24V</h3><p class="product-note">USB დამტენი სატვირთოსთვის.</p><div class="product-tags"><span>24V</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20USB%20%E1%83%93%E1%83%90%E1%83%9B%E1%83%A2%E1%83%94%E1%83%9C%E1%83%98%2024V%20(TS-009)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="13_kabel" data-cat="electronics" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/13_kabel.jpg" alt="დამტენის კაბელი" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-010</div><h3>დამტენის კაბელი</h3><p class="product-note">მტკიცე დამტენის კაბელი.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%93%E1%83%90%E1%83%9B%E1%83%A2%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1%20%E1%83%99%E1%83%90%E1%83%91%E1%83%94%E1%83%9A%E1%83%98%20(TS-010)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="05_gabarity" data-cat="light" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/05_gabarity.jpg" alt="მისაბმელის განათება" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-011</div><h3>მისაბმელის განათება</h3><p class="product-note">მისაბმელის განათების ნათურები.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%9B%E1%83%98%E1%83%A1%E1%83%90%E1%83%91%E1%83%9B%E1%83%94%E1%83%9A%E1%83%98%E1%83%A1%20%E1%83%92%E1%83%90%E1%83%9C%E1%83%90%E1%83%97%E1%83%94%E1%83%91%E1%83%90%20(TS-011)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="20_podsvetka" data-cat="light" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/20_podsvetka.jpg" alt="კაბინის LED" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-012</div><h3>კაბინის LED</h3><p class="product-note">დამატებითი LED განათება კაბინაში.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%99%E1%83%90%E1%83%91%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1%20LED%20(TS-012)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="25_fonar" data-cat="light" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/25_fonar.jpg" alt="თავის ფანარი" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-013</div><h3>თავის ფანარი</h3><p class="product-note">თავზე დასამაგრებელი ფანარი.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%97%E1%83%90%E1%83%95%E1%83%98%E1%83%A1%20%E1%83%A4%E1%83%90%E1%83%9C%E1%83%90%E1%83%A0%E1%83%98%20(TS-013)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="24_termokruzhka" data-cat="comfort" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/24_termokruzhka.jpg" alt="თერმოჭიქა" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-014</div><h3>თერმოჭიქა</h3><p class="product-note">სასმელს ინარჩუნებს ცხელს ან ცივს.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%97%E1%83%94%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%AD%E1%83%98%E1%83%A5%E1%83%90%20(TS-014)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="23_termo610" data-cat="comfort" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/23_termo610.jpg" alt="თერმოსი 610 მლ" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-015</div><h3>თერმოსი 610 მლ</h3><p class="product-note">თერმოსი გრძელი მარშრუტებისთვის.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%97%E1%83%94%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%A1%E1%83%98%20610%20%E1%83%9B%E1%83%9A%20(TS-015)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="14_kanistra" data-cat="comfort" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/14_kanistra.jpg" alt="კანისტრა 10ლ" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-016</div><h3>კანისტრა 10ლ</h3><p class="product-note">წყლის კანისტრა 10 ლიტრი.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%99%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%90%2010%E1%83%9A%20(TS-016)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="16_kovrik" data-cat="comfort" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/16_kovrik.jpg" alt="იატაკის ხალიჩა" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-017</div><h3>იატაკის ხალიჩა</h3><p class="product-note">მტკიცე ხალიჩა კაბინისთვის.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%98%E1%83%90%E1%83%A2%E1%83%90%E1%83%99%E1%83%98%E1%83%A1%20%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98%E1%83%A9%E1%83%90%20(TS-017)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="31_schetka" data-cat="comfort" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/31_schetka.jpg" alt="თოვლის ჯაგრისი" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-018</div><h3>თოვლის ჯაგრისი</h3><p class="product-note">ჯაგრისი თოვლისა და ყინულისთვის.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%97%E1%83%9D%E1%83%95%E1%83%9A%E1%83%98%E1%83%A1%20%E1%83%AF%E1%83%90%E1%83%92%E1%83%A0%E1%83%98%E1%83%A1%E1%83%98%20(TS-018)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="21_pylesos" data-cat="comfort" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/21_pylesos.jpg" alt="მანქანის მტვერსასრუტი" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-019</div><h3>მანქანის მტვერსასრუტი</h3><p class="product-note">კომპაქტური მტვერსასრუტი კაბინისთვის.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A5%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1%20%E1%83%9B%E1%83%A2%E1%83%95%E1%83%94%E1%83%A0%E1%83%A1%E1%83%90%E1%83%A1%E1%83%A0%E1%83%A3%E1%83%A2%E1%83%98%20(TS-019)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="03_aromatizator" data-cat="comfort" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/03_aromatizator.jpg" alt="არომატიზატორი" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-020</div><h3>არომატიზატორი</h3><p class="product-note">არომატიზატორი კაბინაში.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%90%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%90%E1%83%A2%E1%83%98%E1%83%96%E1%83%90%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%20(TS-020)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="01_cup_450ml" data-cat="comfort" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/01_cup_450ml.jpg" alt="ჭიქა 450 მლ" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-021</div><h3>ჭიქა 450 მლ</h3><p class="product-note">ყოველდღიური ჭიქა კაბინისთვის.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>მარაგი დასაზუსტებელია</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%AD%E1%83%98%E1%83%A5%E1%83%90%20450%20%E1%83%9B%E1%83%9A%20(TS-021)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product clean-crop" data-id="32_daf106_floor_mats" data-cat="comfort" data-voltage="unknown" data-brand="DAF"><div class="product-image"><img src="../truckstop-images/products/32_daf106_floor_mats.jpg" alt="DAF 106-ის ხალიჩები" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-022</div><h3>DAF 106-ის ხალიჩები</h3><p class="product-note">ხალიჩები DAF 106-ისთვის. შეკვეთამდე დააზუსტეთ კაბინის თაობა.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>Наличие уточняйте</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20DAF%20106-%E1%83%98%E1%83%A1%20%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98%E1%83%A9%E1%83%94%E1%83%91%E1%83%98%20(TS-022)" target="_blank" rel="noopener">WhatsApp</a></div></div></article><article class="product-card static-product" data-id="33_trim_clips_38pcs" data-cat="comfort" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/33_trim_clips_38pcs.jpg" alt="სალონის სამაგრები — 38 ცალი" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-023</div><h3>სალონის სამაგრები — 38 ცალი</h3><p class="product-note">38 ცალი სამაგრი სალონის მოპირკეთებისთვის.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>Наличие уточняйте</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%A1%E1%83%90%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%98%E1%83%A1%20%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%92%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%20%E2%80%94%2038%20%E1%83%AA%E1%83%90%E1%83%9A%E1%83%98%20(TS-023)" target="_blank" rel="noopener">WhatsApp</a></div></div></article><article class="product-card static-product" data-id="35_high_visibility_vest" data-cat="safety" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/35_high_visibility_vest.jpg" alt="სიგნალური ჟილეტი" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-024</div><h3>სიგნალური ჟილეტი</h3><p class="product-note">ამრეკლი ჟილეტი გზაზე სამუშაოდ.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>Наличие уточняйте</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%A1%E1%83%98%E1%83%92%E1%83%9C%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98%20%E1%83%9F%E1%83%98%E1%83%9A%E1%83%94%E1%83%A2%E1%83%98%20(TS-024)" target="_blank" rel="noopener">WhatsApp</a></div></div></article><article class="product-card static-product" data-id="36_work_gloves" data-cat="safety" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/36_work_gloves.jpg" alt="სამუშაო ხელთათმანები" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-025</div><h3>სამუშაო ხელთათმანები</h3><p class="product-note">დამცავი სამუშაო ხელთათმანები.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>Наличие уточняйте</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%A1%E1%83%90%E1%83%9B%E1%83%A3%E1%83%A8%E1%83%90%E1%83%9D%20%E1%83%AE%E1%83%94%E1%83%9A%E1%83%97%E1%83%90%E1%83%97%E1%83%9B%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%20(TS-025)" target="_blank" rel="noopener">WhatsApp</a></div></div></article><article class="product-card static-product" data-id="37_marker_lights_dual_color" data-cat="light" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/37_marker_lights_dual_color.jpg" alt="ორფერიანი LED გაბარიტები" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-026</div><h3>ორფერიანი LED გაბარიტები</h3><p class="product-note">ორფერიანი LED გაბარიტები. ძაბვა დააზუსტეთ.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>Наличие уточняйте</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%9D%E1%83%A0%E1%83%A4%E1%83%94%E1%83%A0%E1%83%98%E1%83%90%E1%83%9C%E1%83%98%20LED%20%E1%83%92%E1%83%90%E1%83%91%E1%83%90%E1%83%A0%E1%83%98%E1%83%A2%E1%83%94%E1%83%91%E1%83%98%20(TS-026)" target="_blank" rel="noopener">WhatsApp</a></div></div></article><article class="product-card static-product" data-id="39_wireless_vacuum_usb_c" data-cat="comfort" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/39_wireless_vacuum_usb_c.jpg" alt="უსადენო USB-C მტვერსასრუტი" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-027</div><h3>უსადენო USB-C მტვერსასრუტი</h3><p class="product-note">კომპაქტური დამტენი ხელის მტვერსასრუტი.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>Наличие уточняйте</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%A3%E1%83%A1%E1%83%90%E1%83%93%E1%83%94%E1%83%9C%E1%83%9D%20USB-C%20%E1%83%9B%E1%83%A2%E1%83%95%E1%83%94%E1%83%A0%E1%83%A1%E1%83%90%E1%83%A1%E1%83%A0%E1%83%A3%E1%83%A2%E1%83%98%20(TS-027)" target="_blank" rel="noopener">WhatsApp</a></div></div></article><article class="product-card static-product" data-id="40_usb_charger_voltage_display" data-cat="electronics" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/40_usb_charger_voltage_display.jpg" alt="USB დამტენი ვოლტმეტრით" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-028</div><h3>USB დამტენი ვოლტმეტრით</h3><p class="product-note">USB დამტენი ძაბვის მაჩვენებლით. თავსებადობა დააზუსტეთ.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>Наличие уточняйте</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20USB%20%E1%83%93%E1%83%90%E1%83%9B%E1%83%A2%E1%83%94%E1%83%9C%E1%83%98%20%E1%83%95%E1%83%9D%E1%83%9A%E1%83%A2%E1%83%9B%E1%83%94%E1%83%A2%E1%83%A0%E1%83%98%E1%83%97%20(TS-028)" target="_blank" rel="noopener">WhatsApp</a></div></div></article><article class="product-card static-product" data-id="41_compact_dual_usb_charger" data-cat="electronics" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/41_compact_dual_usb_charger.jpg" alt="კომპაქტური ორმაგი USB დამტენი" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-029</div><h3>კომპაქტური ორმაგი USB დამტენი</h3><p class="product-note">კომპაქტური ორპორტიანი USB დამტენი. ძაბვა დააზუსტეთ.</p><div class="product-tags"><span>12V / 24V уточнить</span><span>Наличие уточняйте</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%99%E1%83%9D%E1%83%9B%E1%83%9E%E1%83%90%E1%83%A5%E1%83%A2%E1%83%A3%E1%83%A0%E1%83%98%20%E1%83%9D%E1%83%A0%E1%83%9B%E1%83%90%E1%83%92%E1%83%98%20USB%20%E1%83%93%E1%83%90%E1%83%9B%E1%83%A2%E1%83%94%E1%83%9C%E1%83%98%20(TS-029)" target="_blank" rel="noopener">WhatsApp</a></div></div></article><article class="product-card static-product clean-crop" data-id="02_man" data-cat="comfort" data-voltage="unknown" data-brand="MAN"><div class="product-image"><img src="../truckstop-images/products/02_man.jpg" alt="MAN-ის ხალიჩები" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-030</div><h3>MAN-ის ხალიჩები</h3><p class="product-note">ხალიჩები MAN-ის სატვირთოებისთვის. შეკვეთამდე დააზუსტეთ კაბინის თაობა.</p><div class="product-tags"><span>ძაბვა დააზუსტეთ</span><span>მარაგი დააზუსტეთ</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20MAN-%E1%83%98%E1%83%A1%20%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98%E1%83%A9%E1%83%94%E1%83%91%E1%83%98%20(TS-030)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="04_aromatizator2" data-cat="comfort" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/04_aromatizator2.jpg" alt="არომატიზატორი — მოდელი 02" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-031</div><h3>არომატიზატორი — მოდელი 02</h3><p class="product-note">არომატიზატორის მეორე მოდელი.</p><div class="product-tags"><span>ძაბვა დააზუსტეთ</span><span>მარაგი დააზუსტეთ</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%90%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%90%E1%83%A2%E1%83%98%E1%83%96%E1%83%90%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%20%E2%80%94%20%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%98%2002%20(TS-031)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="06_gabarity2" data-cat="light" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/06_gabarity2.jpg" alt="LED გაბარიტები — მოდელი 02" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-032</div><h3>LED გაბარიტები — მოდელი 02</h3><p class="product-note">LED გაბარიტების განსხვავებული მოდელი. ძაბვა და შეერთება დააზუსტეთ.</p><div class="product-tags"><span>ძაბვა დააზუსტეთ</span><span>მარაგი დააზუსტეთ</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20LED%20%E1%83%92%E1%83%90%E1%83%91%E1%83%90%E1%83%A0%E1%83%98%E1%83%A2%E1%83%94%E1%83%91%E1%83%98%20%E2%80%94%20%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%98%2002%20(TS-032)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="09_derzhatel3" data-cat="holders" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/09_derzhatel3.jpg" alt="ტელეფონის სამაგრი — მოდელი 03" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-033</div><h3>ტელეფონის სამაგრი — მოდელი 03</h3><p class="product-note">სამაგრის ცალკე მოდელი. დააზუსტეთ დამაგრების ტიპი.</p><div class="product-tags"><span>ძაბვა დააზუსტეთ</span><span>მარაგი დააზუსტეთ</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%A2%E1%83%94%E1%83%9A%E1%83%94%E1%83%A4%E1%83%9D%E1%83%9C%E1%83%98%E1%83%A1%20%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%92%E1%83%A0%E1%83%98%20%E2%80%94%20%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%98%2003%20(TS-033)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="10_derzhatel4" data-cat="holders" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/10_derzhatel4.jpg" alt="ტელეფონის სამაგრი — მოდელი 04" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-034</div><h3>ტელეფონის სამაგრი — მოდელი 04</h3><p class="product-note">სამაგრის ცალკე მოდელი. დააზუსტეთ დამაგრების ტიპი.</p><div class="product-tags"><span>ძაბვა დააზუსტეთ</span><span>მარაგი დააზუსტეთ</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%A2%E1%83%94%E1%83%9A%E1%83%94%E1%83%A4%E1%83%9D%E1%83%9C%E1%83%98%E1%83%A1%20%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%92%E1%83%A0%E1%83%98%20%E2%80%94%20%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%98%2004%20(TS-034)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="17_krepezh" data-cat="comfort" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/17_krepezh.jpg" alt="კაბინის სამაგრი აქსესუარები" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-035</div><h3>კაბინის სამაგრი აქსესუარები</h3><p class="product-note">სამაგრი აქსესუარების ნაკრები. შეკვეთამდე დანიშნულება დააზუსტეთ.</p><div class="product-tags"><span>ძაბვა დააზუსტეთ</span><span>მარაგი დააზუსტეთ</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%99%E1%83%90%E1%83%91%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1%20%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%92%E1%83%A0%E1%83%98%20%E1%83%90%E1%83%A5%E1%83%A1%E1%83%94%E1%83%A1%E1%83%A3%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%20(TS-035)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="18_multivarka2" data-cat="kitchen" data-voltage="24V" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/18_multivarka2.jpg" alt="24V მულტივარკა — მოდელი 02" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-036</div><h3>24V მულტივარკა — მოდელი 02</h3><p class="product-note">მულტივარკის მეორე მოდელი. მოცულობა და სიმძლავრე დააზუსტეთ.</p><div class="product-tags"><span>24V</span><span>მარაგი დააზუსტეთ</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%2024V%20%E1%83%9B%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%98%E1%83%95%E1%83%90%E1%83%A0%E1%83%99%E1%83%90%20%E2%80%94%20%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%98%2002%20(TS-036)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="22_pylesos2" data-cat="comfort" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/22_pylesos2.jpg" alt="მანქანის მტვერსასრუტი — მოდელი 02" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-037</div><h3>მანქანის მტვერსასრუტი — მოდელი 02</h3><p class="product-note">მტვერსასრუტის ცალკე მოდელი. შეერთება და სიმძლავრე დააზუსტეთ.</p><div class="product-tags"><span>ძაბვა დააზუსტეთ</span><span>მარაგი დააზუსტეთ</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A5%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1%20%E1%83%9B%E1%83%A2%E1%83%95%E1%83%94%E1%83%A0%E1%83%A1%E1%83%90%E1%83%A1%E1%83%A0%E1%83%A3%E1%83%A2%E1%83%98%20%E2%80%94%20%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%98%2002%20(TS-037)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="28_chainik501" data-cat="kitchen" data-voltage="24V" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/28_chainik501.jpg" alt="24V ქვაბი — მოდელი 02" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-038</div><h3>24V ქვაბი — მოდელი 02</h3><p class="product-note">24V ქვაბის ცალკე მოდელი. მოცულობა დააზუსტეთ.</p><div class="product-tags"><span>24V</span><span>მარაგი დააზუსტეთ</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%2024V%20%E1%83%A5%E1%83%95%E1%83%90%E1%83%91%E1%83%98%20%E2%80%94%20%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%98%2002%20(TS-038)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article><article class="product-card static-product" data-id="30_charger2" data-cat="electronics" data-voltage="unknown" data-brand="unknown"><div class="product-image"><img src="../truckstop-images/products/30_charger2.jpg" alt="USB დამტენი — მოდელი 02" loading="lazy" width="400" height="400"></div><div class="product-info"><div class="sku">TS-039</div><h3>USB დამტენი — მოდელი 02</h3><p class="product-note">დამტენის ცალკე მოდელი. ძაბვა და პორტების რაოდენობა დააზუსტეთ.</p><div class="product-tags"><span>ძაბვა დააზუსტეთ</span><span>მარაგი დააზუსტეთ</span></div><div class="product-actions"><a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90!%20%E1%83%9B%E1%83%90%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%A1%20%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A3%E1%83%A5%E1%83%A2%E1%83%98%3A%20USB%20%E1%83%93%E1%83%90%E1%83%9B%E1%83%A2%E1%83%94%E1%83%9C%E1%83%98%20%E2%80%94%20%E1%83%9B%E1%83%9D%E1%83%93%E1%83%94%E1%83%9A%E1%83%98%2002%20(TS-039)" target="_blank" rel="noopener">შეკვეთა</a></div></div></article></div><aside class="cart-panel" id="cart-panel"><strong>კალათა</strong><div class="cart-lines" id="cart-items"><p class="cart-empty">კალათა ცარიელია</p></div><div class="cart-actions"><button class="btn btn-ghost" id="cart-clear">კალათის გასუფთავება</button><button class="btn btn-wa" id="cart-send">შეკვეთის გაგზავნა WhatsApp-ში</button></div></aside>
 </section>
-<section class="section reveal" id="delivery">
+<section class="section" id="catalog">
+  <div class="section-head"><h2>კატალოგი</h2><p>დაამატეთ პროდუქტები შეკვეთაში და გამოგზავნეთ სია WhatsApp-ით</p></div>
+  <div class="tools"><input class="search" id="q" type="search" placeholder="პროდუქტის ძიება…" aria-label="პროდუქტის ძიება…"><select class="sort" id="sort" hidden aria-label="დალაგება"><option value="default">ნაგულისხმევი</option><option value="asc">ფასი: ზრდადობით</option><option value="desc">ფასი: კლებადობით</option></select></div>
+  <div class="grid" id="grid">
+    <article class="card" data-id="19_multivarka" data-cat="kitchen" data-brands="all" data-name="24V მულტივარკა" data-code="TS-MV-24" data-desc="კომპაქტური 24V მულტივარკა კაბინისთვის." data-img="../truckstop-images/products/clean/19_multivarka.jpg" data-stock="order" data-volt="24V" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/19_multivarka.webp" type="image/webp"><img src="../truckstop-images/products/clean/19_multivarka.jpg" alt="24V მულტივარკა" width="400" height="300" loading="eager" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span><span class="tag tag-volt">24V</span></div>
+      <div class="card-body"><div class="sku">TS-MV-24</div><h3>24V მულტივარკა</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%2024V%20%E1%83%9B%E1%83%A3%E1%83%9A%E1%83%A2%E1%83%98%E1%83%95%E1%83%90%E1%83%A0%E1%83%99%E1%83%90" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="27_chainik500" data-cat="kitchen" data-brands="all" data-name="24V ქვაბი 0.5ლ" data-code="TS-KET-05" data-desc="პატარა 24V ქვაბი. სწრაფი ადუღება." data-img="../truckstop-images/products/clean/27_chainik500.jpg" data-stock="order" data-volt="24V" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/27_chainik500.webp" type="image/webp"><img src="../truckstop-images/products/clean/27_chainik500.jpg" alt="24V ქვაბი 0.5ლ" width="400" height="300" loading="eager" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span><span class="tag tag-volt">24V</span></div>
+      <div class="card-body"><div class="sku">TS-KET-05</div><h3>24V ქვაბი 0.5ლ</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%2024V%20%E1%83%A5%E1%83%95%E1%83%90%E1%83%91%E1%83%98%200.5%E1%83%9A" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="26_chainik12" data-cat="kitchen" data-brands="all" data-name="24V ქვაბი 1.2ლ" data-code="TS-KET-12" data-desc="დიდი 24V ქვაბი გრძელი მარშრუტებისთვის." data-img="../truckstop-images/products/clean/26_chainik12.jpg" data-stock="order" data-volt="24V" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/26_chainik12.webp" type="image/webp"><img src="../truckstop-images/products/clean/26_chainik12.jpg" alt="24V ქვაბი 1.2ლ" width="400" height="300" loading="eager" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span><span class="tag tag-volt">24V</span></div>
+      <div class="card-body"><div class="sku">TS-KET-12</div><h3>24V ქვაბი 1.2ლ</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%2024V%20%E1%83%A5%E1%83%95%E1%83%90%E1%83%91%E1%83%98%201.2%E1%83%9A" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="34_pneumatic_blow_gun" data-cat="comfort" data-brands="all" data-name="ჰაერის საბერტყი პისტოლეტი" data-code="TS-GUN-01" data-desc="საბერტყი პისტოლეტი სპირალური შლანგითა და სწრაფი ჩამრთველებით გასაწმენდად." data-img="../truckstop-images/products/clean/34_pneumatic_blow_gun.jpg" data-stock="order" data-volt="24V" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/34_pneumatic_blow_gun.webp" type="image/webp"><img src="../truckstop-images/products/clean/34_pneumatic_blow_gun.jpg" alt="ჰაერის საბერტყი პისტოლეტი" width="400" height="300" loading="eager" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span><span class="tag tag-volt">24V</span></div>
+      <div class="card-body"><div class="sku">TS-GUN-01</div><h3>ჰაერის საბერტყი პისტოლეტი</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%B0%E1%83%90%E1%83%94%E1%83%A0%E1%83%98%E1%83%A1%20%E1%83%A1%E1%83%90%E1%83%91%E1%83%94%E1%83%A0%E1%83%A2%E1%83%A7%E1%83%98%20%E1%83%9E%E1%83%98%E1%83%A1%E1%83%A2%E1%83%9D%E1%83%9A%E1%83%94%E1%83%A2%E1%83%98" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="07_derzhatel" data-cat="holders" data-brands="all" data-name="ტელეფონის სამაგრი" data-code="TS-HOLD-01" data-desc="საიმედო ტელეფონის სამაგრი." data-img="../truckstop-images/products/clean/07_derzhatel.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/07_derzhatel.webp" type="image/webp"><img src="../truckstop-images/products/clean/07_derzhatel.jpg" alt="ტელეფონის სამაგრი" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-HOLD-01</div><h3>ტელეფონის სამაგრი</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%A2%E1%83%94%E1%83%9A%E1%83%94%E1%83%A4%E1%83%9D%E1%83%9C%E1%83%98%E1%83%A1%20%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%92%E1%83%A0%E1%83%98" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="08_derzhatel2" data-cat="holders" data-brands="all" data-name="ტაბლეტის სამაგრი" data-code="TS-HOLD-02" data-desc="სამაგრი ტელეფონის ან ტაბლეტისთვის." data-img="../truckstop-images/products/clean/08_derzhatel2.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/08_derzhatel2.webp" type="image/webp"><img src="../truckstop-images/products/clean/08_derzhatel2.jpg" alt="ტაბლეტის სამაგრი" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-HOLD-02</div><h3>ტაბლეტის სამაგრი</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%A2%E1%83%90%E1%83%91%E1%83%9A%E1%83%94%E1%83%A2%E1%83%98%E1%83%A1%20%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%92%E1%83%A0%E1%83%98" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="15_klipsy" data-cat="comfort" data-brands="all" data-name="კლიპსები (38 ც.)" data-code="TS-CL-01" data-desc="38 პლასტმასის კლიპსის ნაკრები." data-img="../truckstop-images/products/clean/15_klipsy.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/15_klipsy.webp" type="image/webp"><img src="../truckstop-images/products/clean/15_klipsy.jpg" alt="კლიპსები (38 ც.)" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-CL-01</div><h3>კლიპსები (38 ც.)</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%99%E1%83%9A%E1%83%98%E1%83%9E%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%20%2838%20%E1%83%AA.%29" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="12_zaryadka" data-cat="electronics" data-brands="all" data-name="24V დამტენი" data-code="TS-CHG-01" data-desc="მრავალპორტიანი დამტენი 24V როზეტისთვის." data-img="../truckstop-images/products/clean/12_zaryadka.jpg" data-stock="order" data-volt="24V" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/12_zaryadka.webp" type="image/webp"><img src="../truckstop-images/products/clean/12_zaryadka.jpg" alt="24V დამტენი" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span><span class="tag tag-volt">24V</span></div>
+      <div class="card-body"><div class="sku">TS-CHG-01</div><h3>24V დამტენი</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%2024V%20%E1%83%93%E1%83%90%E1%83%9B%E1%83%A2%E1%83%94%E1%83%9C%E1%83%98" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="29_charger" data-cat="electronics" data-brands="all" data-name="USB დამტენი 24V" data-code="TS-CHG-02" data-desc="USB დამტენი სატვირთოსთვის." data-img="../truckstop-images/products/clean/29_charger.jpg" data-stock="order" data-volt="24V" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/29_charger.webp" type="image/webp"><img src="../truckstop-images/products/clean/29_charger.jpg" alt="USB დამტენი 24V" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span><span class="tag tag-volt">24V</span></div>
+      <div class="card-body"><div class="sku">TS-CHG-02</div><h3>USB დამტენი 24V</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20USB%20%E1%83%93%E1%83%90%E1%83%9B%E1%83%A2%E1%83%94%E1%83%9C%E1%83%98%2024V" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="13_kabel" data-cat="electronics" data-brands="all" data-name="დამტენის კაბელი" data-code="TS-CB-01" data-desc="მტკიცე დამტენის კაბელი." data-img="../truckstop-images/products/clean/13_kabel.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/13_kabel.webp" type="image/webp"><img src="../truckstop-images/products/clean/13_kabel.jpg" alt="დამტენის კაბელი" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-CB-01</div><h3>დამტენის კაბელი</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%93%E1%83%90%E1%83%9B%E1%83%A2%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1%20%E1%83%99%E1%83%90%E1%83%91%E1%83%94%E1%83%9A%E1%83%98" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="05_gabarity" data-cat="light" data-brands="all" data-name="მისაბმელის განათება" data-code="TS-LED-01" data-desc="მისაბმელის განათების ნათურები." data-img="../truckstop-images/products/clean/05_gabarity.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/05_gabarity.webp" type="image/webp"><img src="../truckstop-images/products/clean/05_gabarity.jpg" alt="მისაბმელის განათება" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-LED-01</div><h3>მისაბმელის განათება</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%9B%E1%83%98%E1%83%A1%E1%83%90%E1%83%91%E1%83%9B%E1%83%94%E1%83%9A%E1%83%98%E1%83%A1%20%E1%83%92%E1%83%90%E1%83%9C%E1%83%90%E1%83%97%E1%83%94%E1%83%91%E1%83%90" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="20_podsvetka" data-cat="light" data-brands="all" data-name="კაბინის LED" data-code="TS-LED-02" data-desc="დამატებითი LED განათება კაბინაში." data-img="../truckstop-images/products/clean/20_podsvetka.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/20_podsvetka.webp" type="image/webp"><img src="../truckstop-images/products/clean/20_podsvetka.jpg" alt="კაბინის LED" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-LED-02</div><h3>კაბინის LED</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%99%E1%83%90%E1%83%91%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1%20LED" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="25_fonar" data-cat="light" data-brands="all" data-name="თავის ფანარი" data-code="TS-FL-01" data-desc="თავზე დასამაგრებელი ფანარი." data-img="../truckstop-images/products/clean/25_fonar.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/25_fonar.webp" type="image/webp"><img src="../truckstop-images/products/clean/25_fonar.jpg" alt="თავის ფანარი" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-FL-01</div><h3>თავის ფანარი</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%97%E1%83%90%E1%83%95%E1%83%98%E1%83%A1%20%E1%83%A4%E1%83%90%E1%83%9C%E1%83%90%E1%83%A0%E1%83%98" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="24_termokruzhka" data-cat="comfort" data-brands="all" data-name="თერმოჭიქა" data-code="TS-TM-01" data-desc="სასმელს ინარჩუნებს ცხელს ან ცივს." data-img="../truckstop-images/products/clean/24_termokruzhka.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/24_termokruzhka.webp" type="image/webp"><img src="../truckstop-images/products/clean/24_termokruzhka.jpg" alt="თერმოჭიქა" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-TM-01</div><h3>თერმოჭიქა</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%97%E1%83%94%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%AD%E1%83%98%E1%83%A5%E1%83%90" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="23_termo610" data-cat="comfort" data-brands="all" data-name="თერმოსი 610 მლ" data-code="TS-TM-02" data-desc="თერმოსი გრძელი მარშრუტებისთვის." data-img="../truckstop-images/products/clean/23_termo610.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/23_termo610.webp" type="image/webp"><img src="../truckstop-images/products/clean/23_termo610.jpg" alt="თერმოსი 610 მლ" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-TM-02</div><h3>თერმოსი 610 მლ</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%97%E1%83%94%E1%83%A0%E1%83%9B%E1%83%9D%E1%83%A1%E1%83%98%20610%20%E1%83%9B%E1%83%9A" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="14_kanistra" data-cat="comfort" data-brands="all" data-name="კანისტრა 10ლ" data-code="TS-CAN-10" data-desc="წყლის კანისტრა 10 ლიტრი." data-img="../truckstop-images/products/clean/14_kanistra.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/14_kanistra.webp" type="image/webp"><img src="../truckstop-images/products/clean/14_kanistra.jpg" alt="კანისტრა 10ლ" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-CAN-10</div><h3>კანისტრა 10ლ</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%99%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%90%2010%E1%83%9A" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="16_kovrik" data-cat="comfort" data-brands="all" data-name="იატაკის ხალიჩა" data-code="TS-MAT-01" data-desc="მტკიცე ხალიჩა კაბინისთვის." data-img="../truckstop-images/products/clean/16_kovrik.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/16_kovrik.webp" type="image/webp"><img src="../truckstop-images/products/clean/16_kovrik.jpg" alt="იატაკის ხალიჩა" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-MAT-01</div><h3>იატაკის ხალიჩა</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%98%E1%83%90%E1%83%A2%E1%83%90%E1%83%99%E1%83%98%E1%83%A1%20%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98%E1%83%A9%E1%83%90" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="31_schetka" data-cat="comfort" data-brands="all" data-name="თოვლის ჯაგრისი" data-code="TS-BR-01" data-desc="ჯაგრისი თოვლისა და ყინულისთვის." data-img="../truckstop-images/products/clean/31_schetka.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/31_schetka.webp" type="image/webp"><img src="../truckstop-images/products/clean/31_schetka.jpg" alt="თოვლის ჯაგრისი" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-BR-01</div><h3>თოვლის ჯაგრისი</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%97%E1%83%9D%E1%83%95%E1%83%9A%E1%83%98%E1%83%A1%20%E1%83%AF%E1%83%90%E1%83%92%E1%83%A0%E1%83%98%E1%83%A1%E1%83%98" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="21_pylesos" data-cat="comfort" data-brands="all" data-name="მანქანის მტვერსასრუტი" data-code="TS-VAC-01" data-desc="კომპაქტური მტვერსასრუტი კაბინისთვის." data-img="../truckstop-images/products/clean/21_pylesos.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/21_pylesos.webp" type="image/webp"><img src="../truckstop-images/products/clean/21_pylesos.jpg" alt="მანქანის მტვერსასრუტი" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-VAC-01</div><h3>მანქანის მტვერსასრუტი</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%9B%E1%83%90%E1%83%9C%E1%83%A5%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1%20%E1%83%9B%E1%83%A2%E1%83%95%E1%83%94%E1%83%A0%E1%83%A1%E1%83%90%E1%83%A1%E1%83%A0%E1%83%A3%E1%83%A2%E1%83%98" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="03_aromatizator" data-cat="comfort" data-brands="all" data-name="არომატიზატორი" data-code="TS-AIR-01" data-desc="არომატიზატორი კაბინაში." data-img="../truckstop-images/products/clean/03_aromatizator.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/03_aromatizator.webp" type="image/webp"><img src="../truckstop-images/products/clean/03_aromatizator.jpg" alt="არომატიზატორი" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-AIR-01</div><h3>არომატიზატორი</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%90%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%90%E1%83%A2%E1%83%98%E1%83%96%E1%83%90%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="01_cup_450ml" data-cat="comfort" data-brands="all" data-name="ჭიქა 450 მლ" data-code="TS-CUP-01" data-desc="ყოველდღიური ჭიქა კაბინისთვის." data-img="../truckstop-images/products/clean/01_cup_450ml.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/01_cup_450ml.webp" type="image/webp"><img src="../truckstop-images/products/clean/01_cup_450ml.jpg" alt="ჭიქა 450 მლ" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-CUP-01</div><h3>ჭიქა 450 მლ</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%AD%E1%83%98%E1%83%A5%E1%83%90%20450%20%E1%83%9B%E1%83%9A" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="32_zhilet" data-cat="safety" data-brands="all" data-name="სიგნალური ჟილეტი" data-code="TS-VEST-01" data-desc="მაღალი ხილვადობის სიგნალური ჟილეტი." data-img="../truckstop-images/products/clean/35_high_visibility_vest.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/35_high_visibility_vest.webp" type="image/webp"><img src="../truckstop-images/products/clean/35_high_visibility_vest.jpg" alt="სიგნალური ჟილეტი" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-VEST-01</div><h3>სიგნალური ჟილეტი</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%A1%E1%83%98%E1%83%92%E1%83%9C%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98%20%E1%83%9F%E1%83%98%E1%83%9A%E1%83%94%E1%83%A2%E1%83%98" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="33_perchatki" data-cat="safety" data-brands="all" data-name="სამუშაო ხელთათმანები" data-code="TS-GLV-01" data-desc="მტკიცე სამუშაო ხელთათმანები." data-img="../truckstop-images/products/clean/36_work_gloves.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/36_work_gloves.webp" type="image/webp"><img src="../truckstop-images/products/clean/36_work_gloves.jpg" alt="სამუშაო ხელთათმანები" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-GLV-01</div><h3>სამუშაო ხელთათმანები</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%A1%E1%83%90%E1%83%9B%E1%83%A3%E1%83%A8%E1%83%90%E1%83%9D%20%E1%83%AE%E1%83%94%E1%83%9A%E1%83%97%E1%83%90%E1%83%97%E1%83%9B%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="32_daf106_floor_mats" data-cat="comfort" data-brands="DAF" data-name="ხალიჩები კაბინისთვის — DAF 106 (ავტომატი)" data-code="TS-MAT-02" data-desc="DAF 106-ის კაბინის ხალიჩების ნაკრები (ავტომატური გადაცემათა კოლოფი)." data-img="../truckstop-images/products/clean/32_daf106_floor_mats.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/32_daf106_floor_mats.webp" type="image/webp"><img src="../truckstop-images/products/clean/32_daf106_floor_mats.jpg" alt="ხალიჩები კაბინისთვის — DAF 106 (ავტომატი)" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-MAT-02</div><h3>ხალიჩები კაბინისთვის — DAF 106 (ავტომატი)</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98%E1%83%A9%E1%83%94%E1%83%91%E1%83%98%20%E1%83%99%E1%83%90%E1%83%91%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1%E1%83%97%E1%83%95%E1%83%98%E1%83%A1%20%E2%80%94%20DAF%20106%20%28%E1%83%90%E1%83%95%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%90%E1%83%A2%E1%83%98%29" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="42_man_floor_mats" data-cat="comfort" data-brands="MAN" data-name="ხალიჩები კაბინისთვის — MAN" data-code="TS-MAT-03" data-desc="MAN-ის სატვირთოების კაბინის ხალიჩების ნაკრები. მოდელი დააზუსტეთ WhatsApp-ში." data-img="../truckstop-images/products/clean/42_man_floor_mats.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/42_man_floor_mats.webp" type="image/webp"><img src="../truckstop-images/products/clean/42_man_floor_mats.jpg" alt="ხალიჩები კაბინისთვის — MAN" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-MAT-03</div><h3>ხალიჩები კაბინისთვის — MAN</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98%E1%83%A9%E1%83%94%E1%83%91%E1%83%98%20%E1%83%99%E1%83%90%E1%83%91%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1%E1%83%97%E1%83%95%E1%83%98%E1%83%A1%20%E2%80%94%20MAN" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+    <article class="card" data-id="43_actros_floor_mats" data-cat="comfort" data-brands="Mercedes" data-name="ხალიჩები კაბინისთვის — Mercedes Actros" data-code="TS-MAT-04" data-desc="Mercedes Actros-ის კაბინის ხალიჩების ნაკრები. მოდელი დააზუსტეთ WhatsApp-ში." data-img="../truckstop-images/products/clean/43_actros_floor_mats.jpg" data-stock="order" data-volt="" data-price="">
+      <div class="card-img"><picture><source srcset="../truckstop-images/products/clean/43_actros_floor_mats.webp" type="image/webp"><img src="../truckstop-images/products/clean/43_actros_floor_mats.jpg" alt="ხალიჩები კაბინისთვის — Mercedes Actros" width="400" height="300" loading="lazy" decoding="async"></picture><span class="tag tag-stock order">შეკვეთით</span></div>
+      <div class="card-body"><div class="sku">TS-MAT-04</div><h3>ხალიჩები კაბინისთვის — Mercedes Actros</h3><div class="price"></div>
+        <div class="card-actions"><button class="btn btn-ghost" type="button">დეტალები</button><a class="btn btn-wa add" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90%20%E1%83%A8%E1%83%94%E1%83%95%E1%83%A3%E1%83%99%E1%83%95%E1%83%94%E1%83%97%E1%83%9D%3A%20%E1%83%AE%E1%83%90%E1%83%9A%E1%83%98%E1%83%A9%E1%83%94%E1%83%91%E1%83%98%20%E1%83%99%E1%83%90%E1%83%91%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1%E1%83%97%E1%83%95%E1%83%98%E1%83%A1%20%E2%80%94%20Mercedes%20Actros" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></a></div></div>
+    </article>
+  </div>
+  <p class="empty" id="empty" hidden>ვერაფერი მოიძებნა.</p>
+</section>
+<section class="section reveal" id="about">
   <div class="about">
-    <div class="box">
-      <h3>როგორ შევუკვეთოთ</h3>
-      <p>აირჩიეთ პროდუქტი და მოგვწერეთ WhatsApp-ზე. დავადასტურებთ მარაგს და მიწოდებას.</p>
-      <ul>
-        <li>შეკვეთა 1 წუთში WhatsApp-ით</li>
-        <li>მიწოდება საქართველოში — ვადას და ღირებულებას შეკვეთამდე შევათანხმებთ.</li>
-        <li>საქონელი რეალური საჭიროებებისთვის</li>
-      </ul>
-    </div>
-    <div class="box side">
-      <div class="label">მიწოდება</div>
-      <div class="big">თბილისი და საქართველო</div>
-      <p>სწრაფი პასუხები დღის განმავლობაში.</p>
-      <a class="btn btn-primary" style="margin-top:12px;display:inline-flex" href="https://wa.me/995511493394?text=%E1%83%9B%E1%83%98%E1%83%AC%E1%83%9D%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%A8%E1%83%94%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%91" target="_blank" rel="noopener">მიწოდების შესახებ კითხვა</a>
-    </div>
+    <div class="box"><h3>Truck Stop-ის შესახებ</h3><p>Truck Stop — სატვირთო აქსესუარებისა და მძღოლის ნივთების ონლაინ მაღაზიაა თბილისში, საქართველოში: 24V ტექნიკა, დამჭერები, განათება და დაცვა გზაზე ცხოვრებისთვის.</p><h3 style="margin-top:20px">როგორ შევუკვეთოთ</h3><p>აირჩიეთ პროდუქტი და მოგვწერეთ WhatsApp-ზე. დავადასტურებთ მარაგს და მიწოდებას.</p><ul><li>შეკვეთა 1 წუთში WhatsApp-ით</li><li>მიწოდება ინდივიდუალურად</li><li>საქონელი რეალური საჭიროებებისთვის</li></ul></div>
+    <div class="box side"><div class="label">მიწოდება</div><div class="big">თბილისი და საქართველო</div><p>სწრაფი პასუხები დღის განმავლობაში.</p>
+      <dl><div><dt>მისამართი</dt><dd>თბილისი, სამრეწველო ზონა</dd></div><div><dt>ტელეფონი / WhatsApp</dt><dd><a href="tel:+995511493394">+995 511 493 394</a></dd></div></dl>
+      <a class="btn btn-wa" href="https://wa.me/995511493394?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%20Truck%20Stop%21%20%E1%83%9B%E1%83%98%E1%83%AC%E1%83%9D%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%A8%E1%83%94%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%91%20%E1%83%99%E1%83%98%E1%83%97%E1%83%AE%E1%83%95%E1%83%90" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>მიწოდების შესახებ კითხვა</span></a></div>
   </div>
 </section>
-<footer class="footer" id="contact">
-  <div class="footer-inner footer-inner-balanced">
-    <div class="footer-brand-col">
-      <div class="brand" style="margin-bottom:10px"><img src="../truckstop-images/brand/logo2.webp" width="38" height="38" alt="Truck Stop logo"><span>Truck Stop</span></div>
-      <p>სატვირთო აქსესუარები და მძღოლის საჭიროებები. თბილისი, საქართველო.</p>
-    </div>
-    <div class="footer-contact-col">
-      <div class="footer-label">კონტაქტი</div>
-      <p><a href="tel:+995511493394">+995 511 493 394</a></p>
-      <p><a href="https://wa.me/995511493394" target="_blank" rel="noopener">WhatsApp</a></p>
-      <p class="footer-place">Tbilisi, Georgia</p>
-    </div>
-    <div class="footer-map-col">
-      <div class="footer-label">მდებარეობა</div>
-      <a class="map-preview" href="https://maps.app.goo.gl/WGLBk4DBQDrFh29R7" target="_blank" rel="noopener" aria-label="Open Truck Stop location in Google Maps">
-        <iframe title="Truck Stop location in Tbilisi" src="https://www.google.com/maps?q=41.809034,44.8683641&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" tabindex="-1"></iframe>
-        <span>Google Maps-ზე გახსნა ↗</span>
-      </a>
-    </div>
-    <div class="footer-social-col">
-      <div class="footer-label">გამოგვყევით</div>
-      <div class="socials">
-        <a class="social" href="https://www.facebook.com/profile.php?id=61596573707524" target="_blank" rel="noopener" aria-label="Facebook"><img src="../truckstop-images/brand/icons/facebook.svg" alt=""></a>
-        <a class="social" href="https://www.tiktok.com/@truckstop_tbs" target="_blank" rel="noopener" aria-label="TikTok"><img src="../truckstop-images/brand/icons/tiktok.svg" alt=""></a>
-        <a class="social social-whatsapp" href="https://wa.me/995511493394" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt=""></a>
-      </div>
-    </div>
-  </div>
+</main>
+<footer class="footer">
+  <div class="footer-in"><a class="logo" href="./" aria-label="Truck Stop"><span class="wm"><b>Truck</b> <i>Stop</i></span></a><p>სატვირთო აქსესუარები და მძღოლის საჭიროებები. თბილისი, საქართველო.</p></div>
   <div class="copy"><span>© 2026 Truck Stop</span><span>YOUR CAB. YOUR WORLD.</span></div>
 </footer>
-
-<div class="modal-bg" id="modal">
-  <div class="modal">
-    <button class="modal-close" id="modal-close" aria-label="Close">×</button>
-    <div class="modal-media"><img id="mimg" src="" alt=""></div>
-    <div class="modal-body">
-      <div class="sku" id="msku"></div>
-      <h2 id="mtitle"></h2>
-      <p class="modal-desc" id="mdesc"></p>
-      <a class="btn btn-primary" id="mwa" href="#" target="_blank" rel="noopener" style="margin-top:8px">შეკვეთა WhatsApp-ით</a>
-      <button class="btn btn-ghost" id="modal-close-2" style="border-color:var(--line);margin-top:6px">დახურვა</button>
-    </div>
-  </div>
+<aside aria-label="WhatsApp"><a class="wa-float" href="https://wa.me/995511493394" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>WhatsApp</span></a></aside>
+<div class="overlay" id="ov"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+  <button class="x" type="button" data-close aria-label="დახურვა">×</button>
+  <div class="modal-media"><img id="mimg" alt="" width="400" height="300"></div>
+  <div class="modal-body"><div class="sku" id="msku"></div><h2 id="mtitle"></h2><div class="modal-tags" id="mtags"></div><p class="modal-desc" id="mdesc"></p><ul class="specs" id="mspecs"></ul>
+    <button class="btn btn-wa lg" id="madd" type="button"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთაში დამატება</span></button><button class="btn btn-ghost" type="button" data-close>დახურვა</button></div>
 </div>
-<script>(()=>{const grid=document.getElementById('grid');if(!grid)return;const cards=[...grid.querySelectorAll('.static-product')],search=document.getElementById('product-search'),brand=document.getElementById('brand-filter'),voltage=document.getElementById('voltage-filter'),panel=document.getElementById('cart-panel'),count=document.getElementById('cart-count'),cart=new Map();const L={add:"კალათაში",remove:"წაშლა",empty:"კალათა ცარიელია"};function filter(){const q=(search?.value||'').toLowerCase(),b=brand?.value||'all',v=voltage?.value||'all',cat=document.querySelector('.cat.active')?.dataset.f||'all';cards.forEach(c=>{const okText=c.innerText.toLowerCase().includes(q),okBrand=b==='all'||c.dataset.brand===b,okVoltage=v==='all'||c.dataset.voltage===v,okCat=cat==='all'||c.dataset.cat===cat;c.hidden=!(okText&&okBrand&&okVoltage&&okCat)})}search?.addEventListener('input',filter);brand?.addEventListener('change',filter);voltage?.addEventListener('change',filter);document.querySelectorAll('[data-brand-filter]').forEach(b=>b.addEventListener('click',()=>{if(brand){brand.value=b.dataset.brandFilter;brand.dispatchEvent(new Event('change'))}document.querySelectorAll('[data-brand-filter]').forEach(x=>x.classList.toggle('active',x===b))}));document.querySelectorAll('.cat').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.cat').forEach(x=>x.classList.remove('active'));b.classList.add('active');filter()}));function renderCart(){if(count)count.textContent=[...cart.values()].reduce((a,n)=>a+n,0);const host=document.getElementById('cart-items');if(!host)return;host.replaceChildren();if(!cart.size){const p=document.createElement('p');p.className='cart-empty';p.textContent=L.empty;host.append(p);panel?.classList.remove('open');return}panel?.classList.add('open');cart.forEach((qty,id)=>{const card=cards.find(c=>c.dataset.id===id);if(!card)return;const row=document.createElement('div');row.className='cart-line';const name=document.createElement('span');name.textContent=card.querySelector('h3').textContent+' · '+card.querySelector('.sku').textContent;const q=document.createElement('span');q.className='qty';q.textContent='× '+qty;const rm=document.createElement('button');rm.type='button';rm.textContent=L.remove;rm.addEventListener('click',()=>{cart.delete(id);renderCart()});row.append(name,q,rm);host.append(row)})}cards.forEach(c=>{const actions=c.querySelector('.product-actions');if(!actions||actions.querySelector('[data-cart-add]'))return;const b=document.createElement('button');b.type='button';b.className='btn btn-wa';b.dataset.cartAdd='1';b.textContent=L.add;b.addEventListener('click',()=>{const id=c.dataset.id;cart.set(id,(cart.get(id)||0)+1);panel?.classList.add('open');renderCart()});actions.append(b)});document.getElementById('cart-open')?.addEventListener('click',()=>panel?.classList.toggle('open'));document.getElementById('cart-clear')?.addEventListener('click',()=>{cart.clear();renderCart()});document.getElementById('cart-send')?.addEventListener('click',()=>{if(!cart.size)return;const lines=[...cart].map(([id,n])=>{const card=cards.find(c=>c.dataset.id===id);return card.querySelector('h3').textContent+' ('+card.querySelector('.sku').textContent+') × '+n});location.href='https://wa.me/995511493394?text='+encodeURIComponent("გამარჯობა! მსურს შეკვეთა:"+'\\n'+lines.join('\\n'))});renderCart()})();</script></body>
+<aside class="drawer" id="drawer" aria-label="თქვენი შეკვეთა">
+  <div class="drawer-head"><h2>თქვენი შეკვეთა</h2><button class="x" type="button" data-close aria-label="დახურვა">×</button></div>
+  <div class="drawer-list" id="cart-list"></div>
+  <div class="drawer-foot" id="cart-foot" hidden><div class="total" id="cart-total"><span>ჯამი</span><b></b></div>
+    <a class="btn btn-wa lg" id="cart-send" href="#" target="_blank" rel="noopener"><img src="../truckstop-images/brand/icons/whatsapp.svg" alt="" width="18" height="18"><span>შეკვეთის გაგზავნა WhatsApp-ით</span></a><button class="clear" type="button" id="cart-clear">შეკვეთის გასუფთავება</button></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>window.TS={"lang": "ka", "phone": "995511493394", "dataUrl": "../data/catalog.json", "stockIn": "მარაგშია", "stockOrder": "შეკვეთით", "added": "დაემატა ✓", "cartEmpty": "შეკვეთა ცარიელია. დაამატეთ პროდუქტები კატალოგიდან.", "cartGreeting": "გამარჯობა Truck Stop! მინდა შევუკვეთო:", "totalLine": "ჯამი: {t}", "brandNote": "ნაჩვენებია {b}-ის და უნივერსალური პროდუქტები."};</script>
+<script src="../assets/app.js" defer></script>
+</body>
 </html>
