@@ -70,3 +70,13 @@ This is a first-pass semantic map built from the current product range, language
 - [ ] Verify domain/property in Google Search Console.
 - [ ] Submit sitemap and inspect indexing / page experience.
 - [ ] Revisit keyword priorities after 2–4 weeks of real impressions.
+
+## Public SERP references reviewed
+
+- [Yell.ge — truck parts and accessories directory in Tbilisi](https://www.yell.ge/companies.php?city_id=1&lan=eng&rub=3513) — evidence of local truck-parts competition and directory visibility.
+- [Madloba — truck accessories store category in Tbilisi](https://madloba.info/en/tbilisi/auto-shops/truck/) — local truck-accessory listing/category.
+- [GMTuning Georgia — accessories category](https://shop.gmtuning.ge/ru/25-aksessuary) — adjacent automotive accessories assortment.
+- [Google Search Central — multilingual sites](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites) — guidance for separate language URLs and hreflang.
+- [Google Search Central — localized versions](https://developers.google.com/search/docs/specialty/international/localized-versions) — reciprocal hreflang and x-default guidance.
+- [Google Search Central — title links](https://developers.google.com/search/docs/appearance/title-link) — concise, descriptive, language-matched titles.
+- [Google Search Central — snippets](https://developers.google.com/search/docs/appearance/snippet) — unique, useful meta descriptions and page text.
