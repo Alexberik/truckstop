@@ -4,7 +4,7 @@
   "items": {
     "19_multivarka": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "24V",
       "brands": [
         "all"
@@ -17,7 +17,7 @@
     },
     "27_chainik500": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "24V",
       "brands": [
         "all"
@@ -30,7 +30,7 @@
     },
     "26_chainik12": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "24V",
       "brands": [
         "all"
@@ -43,7 +43,7 @@
     },
     "34_pneumatic_blow_gun": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "24V",
       "brands": [
         "all"
@@ -56,7 +56,7 @@
     },
     "07_derzhatel": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -69,7 +69,7 @@
     },
     "08_derzhatel2": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -82,7 +82,7 @@
     },
     "15_klipsy": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -95,8 +95,8 @@
     },
     "12_zaryadka": {
       "price": null,
-      "stock": "order",
-      "volt": "24V",
+      "stock": "in",
+      "volt": "12/24V",
       "brands": [
         "all"
       ],
@@ -108,8 +108,8 @@
     },
     "29_charger": {
       "price": null,
-      "stock": "order",
-      "volt": "24V",
+      "stock": "in",
+      "volt": "12/24V",
       "brands": [
         "all"
       ],
@@ -121,7 +121,7 @@
     },
     "13_kabel": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -134,7 +134,7 @@
     },
     "05_gabarity": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -147,7 +147,7 @@
     },
     "20_podsvetka": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -160,7 +160,7 @@
     },
     "25_fonar": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -173,7 +173,7 @@
     },
     "24_termokruzhka": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -186,7 +186,7 @@
     },
     "23_termo610": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -199,7 +199,7 @@
     },
     "14_kanistra": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -212,7 +212,7 @@
     },
     "16_kovrik": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -225,7 +225,7 @@
     },
     "31_schetka": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -238,7 +238,7 @@
     },
     "21_pylesos": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -251,7 +251,7 @@
     },
     "03_aromatizator": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -264,7 +264,7 @@
     },
     "01_cup_450ml": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -277,7 +277,7 @@
     },
     "32_zhilet": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -290,7 +290,7 @@
     },
     "33_perchatki": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "all"
@@ -303,7 +303,7 @@
     },
     "32_daf106_floor_mats": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "DAF"
@@ -316,7 +316,7 @@
     },
     "42_man_floor_mats": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "MAN"
@@ -329,10 +329,75 @@
     },
     "43_actros_floor_mats": {
       "price": null,
-      "stock": "order",
+      "stock": "in",
       "volt": "",
       "brands": [
         "Mercedes"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "37_marker_lights_dual_color": {
+      "price": null,
+      "stock": "in",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "38_phone_holder_model03": {
+      "price": null,
+      "stock": "in",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "39_wireless_vacuum_usb_c": {
+      "price": null,
+      "stock": "in",
+      "volt": "USB-C",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "40_usb_charger_voltage_display": {
+      "price": null,
+      "stock": "in",
+      "volt": "12/24V",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "41_compact_dual_usb_charger": {
+      "price": null,
+      "stock": "in",
+      "volt": "12/24V",
+      "brands": [
+        "all"
       ],
       "specs": {
         "en": [],
