@@ -81,7 +81,7 @@
       }
     },
     "15_klipsy": {
-      "price": null,
+      "price": 10,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -133,7 +133,7 @@
       }
     },
     "05_gabarity": {
-      "price": 70,
+      "price": 17,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -172,7 +172,7 @@
       }
     },
     "24_termokruzhka": {
-      "price": null,
+      "price": 42,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -224,7 +224,7 @@
       }
     },
     "21_pylesos": {
-      "price": null,
+      "price": 100,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -328,7 +328,7 @@
       }
     },
     "37_marker_lights_dual_color": {
-      "price": 16,
+      "price": 10,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -354,7 +354,7 @@
       }
     },
     "39_wireless_vacuum_usb_c": {
-      "price": null,
+      "price": 90,
       "stock": "in",
       "volt": "USB-C",
       "brands": [
