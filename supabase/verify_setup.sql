@@ -5,7 +5,7 @@
 select jsonb_pretty(
   jsonb_build_object(
     'core_tables_present',
-      (select count(*) = 31
+      (select count(*) = 30
        from information_schema.tables
        where table_schema = 'public'
          and table_name = any (array[
