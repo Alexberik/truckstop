@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+:root{color-scheme:dark;--bg:#141a20;--panel:#202a33;--line:#34414c;--muted:#9ba8b2;--orange:#e85b2a;--amber:#f0a52b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#f5f6f7;font-family:"DM Sans",sans-serif}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+.shell{max-width:1440px;margin:auto;padding:32px}
+.topbar{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:28px}
+.brand{font-family:"Space Grotesk",sans-serif;font-size:22px;font-weight:700;letter-spacing:.04em}
+.brand span{color:var(--orange)}
+.eyebrow{color:var(--amber);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.metric{font-size:30px;font-weight:700;font-family:"Space Grotesk",sans-serif;margin-top:12px}
+.section-title{font-family:"Space Grotesk",sans-serif;font-size:20px;margin:30px 0 14px}
+.pill{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:6px 10px;font-size:12px;color:var(--muted)}
+.button{background:var(--orange);border:0;color:white;border-radius:9px;padding:11px 16px;font-weight:700;cursor:pointer}
+.input{width:100%;background:#141a20;border:1px solid var(--line);border-radius:9px;padding:12px;color:white}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{text-align:left;padding:13px 10px;border-bottom:1px solid var(--line);font-size:13px}
+.table th{color:var(--muted);font-weight:500}
+.login{max-width:420px;margin:12vh auto;padding:32px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.shell{padding:20px}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.shell{padding:16px}.topbar{align-items:flex-start;gap:14px;flex-direction:column}}
