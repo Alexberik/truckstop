@@ -124,7 +124,7 @@
     $("#cart-send").href = "https://wa.me/" + T.phone + "?text=" + encodeURIComponent(lines.join("
 "));
   }
-  $("#grid .card .add").forEach(function (a) {
+  $$("#grid .card .add").forEach(function (a) {
     a.addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); addItem(a.closest(".card").dataset.id); });
   });
   var clr = $("#cart-clear"); if (clr) clr.onclick = function () { cart = {}; saveCart(); };
