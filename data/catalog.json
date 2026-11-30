@@ -3,7 +3,7 @@
   "currency": "GEL",
   "items": {
     "19_multivarka": {
-      "price": null,
+      "price": 150,
       "stock": "in",
       "volt": "24V",
       "brands": [
@@ -16,7 +16,7 @@
       }
     },
     "27_chainik500": {
-      "price": null,
+      "price": 150,
       "stock": "in",
       "volt": "24V",
       "brands": [
@@ -29,7 +29,7 @@
       }
     },
     "26_chainik12": {
-      "price": null,
+      "price": 150,
       "stock": "in",
       "volt": "24V",
       "brands": [
@@ -68,7 +68,7 @@
       }
     },
     "08_derzhatel2": {
-      "price": null,
+      "price": 22,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -94,7 +94,7 @@
       }
     },
     "12_zaryadka": {
-      "price": null,
+      "price": 35,
       "stock": "in",
       "volt": "12/24V",
       "brands": [
@@ -120,7 +120,7 @@
       }
     },
     "13_kabel": {
-      "price": null,
+      "price": 11,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -133,7 +133,7 @@
       }
     },
     "05_gabarity": {
-      "price": null,
+      "price": 70,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -146,7 +146,7 @@
       }
     },
     "20_podsvetka": {
-      "price": null,
+      "price": 22,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -159,7 +159,7 @@
       }
     },
     "25_fonar": {
-      "price": null,
+      "price": 17,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -198,7 +198,7 @@
       }
     },
     "14_kanistra": {
-      "price": null,
+      "price": 15,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -211,7 +211,7 @@
       }
     },
     "31_schetka": {
-      "price": null,
+      "price": 16,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -237,7 +237,7 @@
       }
     },
     "03_aromatizator": {
-      "price": null,
+      "price": 16,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -250,7 +250,7 @@
       }
     },
     "01_cup_450ml": {
-      "price": null,
+      "price": 76,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -289,7 +289,7 @@
       }
     },
     "32_daf106_floor_mats": {
-      "price": null,
+      "price": 300,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -302,7 +302,7 @@
       }
     },
     "42_man_floor_mats": {
-      "price": null,
+      "price": 300,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -315,7 +315,7 @@
       }
     },
     "43_actros_floor_mats": {
-      "price": null,
+      "price": 300,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -328,7 +328,7 @@
       }
     },
     "37_marker_lights_dual_color": {
-      "price": 16.24,
+      "price": 16,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -341,7 +341,7 @@
       }
     },
     "38_phone_holder_model03": {
-      "price": null,
+      "price": 30,
       "stock": "in",
       "volt": "",
       "brands": [
@@ -393,7 +393,7 @@
       }
     },
     "16_kovrik": {
-      "price": null,
+      "price": 300,
       "stock": "in",
       "volt": "",
       "brands": [
