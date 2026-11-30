@@ -10,6 +10,13 @@ create unique index if not exists inventory_movements_operation_key_uidx
   on public.inventory_movements(operation_key)
   where operation_key is not null;
 
+alter table public.stock_reservations
+  add column if not exists operation_key text;
+
+create unique index if not exists stock_reservations_operation_key_uidx
+  on public.stock_reservations(operation_key)
+  where operation_key is not null;
+
 alter table public.products
   add column if not exists current_unit_cost numeric(14,4)
     check (current_unit_cost is null or current_unit_cost >= 0),
@@ -125,8 +132,7 @@ begin
 
   select id into v_existing
   from public.stock_reservations
-  where order_id = p_order_id and product_id = p_product_id
-    and warehouse_id = p_warehouse_id and status = 'active';
+  where operation_key = p_operation_key;
 
   if v_existing is not null then
     return jsonb_build_object('ok', true, 'duplicate', true, 'reservation_id', v_existing);
@@ -150,9 +156,9 @@ begin
   where product_id = p_product_id and warehouse_id = p_warehouse_id;
 
   insert into public.stock_reservations(
-    order_id, product_id, warehouse_id, quantity, status, expires_at
+    order_id, product_id, warehouse_id, quantity, status, expires_at, operation_key
   ) values (
-    p_order_id, p_product_id, p_warehouse_id, p_quantity, 'active', p_expires_at
+    p_order_id, p_product_id, p_warehouse_id, p_quantity, 'active', p_expires_at, p_operation_key
   ) returning id into v_reservation_id;
 
   insert into public.audit_logs(actor_type, action, entity_type, entity_id, after_data)
