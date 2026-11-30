@@ -253,7 +253,7 @@ details[open]>summary .chev{transform:rotate(180deg)}
 
 
 /* ===== final refinement: compact hero, centered footer ===== */
-@media(min-width:701px){
+@media(min-width:981px){
   .hero{min-height:510px;max-height:570px}
   .hero-in{padding-top:76px;padding-bottom:26px}
   .hero h1{font-size:clamp(34px,4.4vw,64px)}
