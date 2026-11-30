@@ -37,3 +37,17 @@ Phase F: move stock status to a server-calculated availability value. Do not pub
 
 ## Known implementation gap
 This migration defines the initial data model and owner-only access policies. It does not yet implement atomic stock posting, order workflows, public catalog API, dashboard UI, WhatsApp/email/Facebook/Instagram integrations or exchange-rate ingestion. Those are subsequent sprint deliverables.
+
+
+## First-sprint hardening (2026-11-30)
+The initial schema migration is followed by
+`supabase/migrations/202611300002_owner_read_only.sql`. Apply migrations in
+numeric order. The second migration removes the broad `owner_all` policies and
+grants authenticated owner sessions SELECT-only access to operational tables.
+All writes must go through server-side routes after verifying the owner JWT.
+The server may then use the service-role key for validated transactional writes.
+This is deliberate: RLS must not allow browser JavaScript to alter stock,
+prices, orders or audit history directly.
+
+The service-role key bypasses RLS. Never expose it in `NEXT_PUBLIC_*` variables,
+static files, browser bundles, GitHub Actions logs or client-side source maps.
