@@ -391,6 +391,19 @@
         "ru": [],
         "ka": []
       }
+    },
+    "16_kovrik": {
+      "price": null,
+      "stock": "in",
+      "volt": "",
+      "brands": [
+        "MAN"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
     }
   }
 }
