@@ -151,7 +151,7 @@
     show(modal, ".x");
   }
   cards.forEach(function (c) { c.addEventListener("click", function (e) { if (e.target.closest(".add, a")) return; openModal(c); }); });
-  $("#grid .card .details").forEach(function (b) { b.addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); openModal(b.closest(".card")); }); });
+  $$("#grid .card .details").forEach(function (b) { b.addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); openModal(b.closest(".card")); }); });
   var madd = $("#madd"); if (madd) madd.onclick = function () { if (current) addItem(current.dataset.id); };
 
   /* ---------- reveal ---------- */
