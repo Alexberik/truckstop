@@ -15,7 +15,7 @@ This folder documents the first backend boundary. The existing storefront remain
 - Existing `/index.html`, `/ru`, `/ka`, `/assets`, `/data/catalog.json`: current public storefront. Do not replace these in this sprint.
 
 ## First migration
-Apply `supabase/migrations/202611300001_initial_schema.sql` and then `supabase/migrations/202611300002_owner_read_only.sql` to the selected Supabase project only after reviewing them. Apply them in filename order. Test in a disposable project before production. It creates owner-only RLS policies. It does not create an owner user; create the Supabase Auth user first, then insert/update the matching `user_profiles` row with `is_owner = true` using the Supabase SQL editor while signed in as project administrator.
+Apply `supabase/migrations/202611300001_initial_schema.sql` then `supabase/migrations/202611300002_owner_read_only.sql` and finally `supabase/migrations/202611300003_transactional_inventory.sql` to the selected Supabase project only after reviewing them. Apply them in filename order. Test in a disposable project before production. It creates owner-only RLS policies. It does not create an owner user; create the Supabase Auth user first, then insert/update the matching `user_profiles` row with `is_owner = true` using the Supabase SQL editor while signed in as project administrator.
 
 ## Important
 - Never put `SUPABASE_SERVICE_ROLE_KEY`, OpenAI keys, Meta tokens or email OAuth secrets in browser code or Git.
@@ -37,3 +37,19 @@ Apply `supabase/migrations/202611300001_initial_schema.sql` and then `supabase/m
 - Owner read-only RLS hardening migration is present.
 - Admin UI, server API, transactional inventory RPCs and live Supabase connection
   are not yet implemented.
+
+
+## Admin application
+- Next.js owner dashboard: `/admin`
+- Vercel project: `truck-stop-admin`
+- Vercel project ID: `prj_qkLvNEIk2areKjD81widdoqL6Y83`
+- Root directory: `admin`
+- Git repository: `Alexberik/truckstop`
+- Supabase project ref: `gbuenqfizxkqwnzopecp`
+- Vercel project environment has the public Supabase URL. The public anon/publishable key and server-only service-role key still need to be added directly in Vercel Settings. Never paste the service-role key into chat or GitHub.
+- Setup instructions: `supabase/README.md`.
+
+The first dashboard scaffold includes owner sign-in, protected dashboard routing,
+read-only KPI queries and a health endpoint. It is not production-ready until the
+SQL migrations are applied, owner Auth user is bootstrapped, Supabase keys are set,
+and a successful deployment/build is verified.
