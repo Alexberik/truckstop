@@ -45,7 +45,7 @@ export default async function DashboardPage() {
     <h2 className="section-title">Business modules</h2>
     <section className="grid">
       <a className="panel" href="/dashboard/products"><strong>Product catalog ↗</strong><p className="muted" style={{fontSize:13}}>Open the owner-only catalog and review SKU, status, pricing and visibility.</p></a>
-      <a className="panel" href="/dashboard/inventory"><strong>Inventory control ↗</strong><p className="muted" style={{fontSize:13}}>Review physical stock, reservations and warehouse availability.</p></a><div className="panel"><strong>Customer inbox</strong><p className="muted" style={{fontSize:13}}>Next implementation module.</p></div><div className="panel"><strong>Procurement & pricing</strong><p className="muted" style={{fontSize:13}}>Next implementation module.</p></div>
+      <a className="panel" href="/dashboard/inventory"><strong>Inventory control ↗</strong><p className="muted" style={{fontSize:13}}>Review physical stock, reservations and warehouse availability.</p></a><a className="panel" href="/dashboard/orders"><strong>Orders ↗</strong><p className="muted" style={{fontSize:13}}>Review order status, payments and customer totals.</p></a><a className="panel" href="/dashboard/inbox"><strong>Customer inbox ↗</strong><p className="muted" style={{fontSize:13}}>Review conversations from connected customer channels.</p></a><div className="panel"><strong>Procurement & pricing</strong><p className="muted" style={{fontSize:13}}>Next implementation module.</p></div>
     </section>
     <form action="/api/auth/signout" method="post" style={{marginTop:24}}><button className="button" type="submit">Sign out</button></form>
   </main>;
