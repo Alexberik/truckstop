@@ -106,7 +106,14 @@
   $$("[data-featured]").forEach(function(b){
     b.addEventListener("click",function(){
       var c=cards.filter(function(x){return x.dataset.id===b.dataset.featured;})[0];
-      if(c){ goCatalog(); c.scrollIntoView({behavior:"smooth",block:"center"}); c.classList.add("feature-focus"); setTimeout(function(){c.classList.remove("feature-focus");},1200); }
+      if(c){
+        st.cat="all";st.brand="all";st.volt=false;st.q="";
+        var search=$("#q");if(search)search.value="";
+        refresh();goCatalog();
+        c.scrollIntoView({behavior:"smooth",block:"center"});
+        c.classList.add("feature-focus");
+        setTimeout(function(){c.classList.remove("feature-focus");},1400);
+      }
     });
   });
   $$("#grid .card-thumb").forEach(function(b){
