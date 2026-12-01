@@ -279,9 +279,12 @@ details[open]>summary .chev{transform:rotate(180deg)}
 .rail-controls{display:flex;gap:8px;flex-shrink:0}
 .rail-controls button{width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:#111820;color:#fff;font-size:25px;line-height:1;cursor:pointer}
 .rail-controls button:hover{border-color:var(--orange);color:var(--orange)}
-.featured-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 1px 12px;scroll-behavior:smooth}
-.featured-track::-webkit-scrollbar{display:none}
-.featured-item{flex:0 0 176px;min-width:0;scroll-snap-align:start;text-align:left;border:1px solid var(--line);border-radius:13px;background:var(--card);padding:9px;color:#fff;cursor:pointer;transition:.2s}
+.featured-viewport{position:relative;overflow:hidden;width:100%;padding:2px 1px 12px}
+.featured-track{display:flex;gap:0;width:max-content;overflow:visible;animation:featured-marquee 38s linear infinite;will-change:transform}
+.featured-group{display:flex;gap:12px;flex:0 0 auto;padding-right:12px}
+.featured-viewport:hover .featured-track,.featured-viewport:focus-within .featured-track{animation-play-state:paused}
+@keyframes featured-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.featured-item{flex:0 0 176px;min-width:0;text-align:left;border:1px solid var(--line);border-radius:13px;background:var(--card);padding:9px;color:#fff;cursor:pointer;transition:.2s}
 .featured-item:hover{border-color:var(--orange);transform:translateY(-2px)}
 .featured-item img{width:100%;height:112px;object-fit:contain;background:#fff;border-radius:8px;display:block;margin-bottom:9px}
 .featured-item span{display:block;font-size:13px;font-weight:800;line-height:1.25;min-height:33px}
@@ -309,4 +312,4 @@ details[open]>summary .chev{transform:rotate(180deg)}
 
 
 .card.feature-focus{outline:2px solid var(--orange);outline-offset:3px;transition:outline-color .25s ease}
-@media(prefers-reduced-motion:reduce){.featured-track{scroll-behavior:auto}.featured-item{transition:none}}
+@media(prefers-reduced-motion:reduce){.featured-track{animation:none;transform:none}.featured-viewport{overflow-x:auto}.featured-group-clone{display:none}.featured-item{transition:none}}
