@@ -4,14 +4,17 @@ Project: `gbuenqfizxkqwnzopecp`
 
 ## 1. Apply migrations in order
 
-Open the [Supabase SQL Editor](https://supabase.com/dashboard/project/gbuenqfizxkqwnzopecp/sql/new) and run these repository files in order:
+Open the [Supabase SQL Editor](https://supabase.com/dashboard/project/gbuenqfizxkqwnzopecp/sql/new) and run these repository files in this exact order:
 
 1. `supabase/migrations/202611300001_initial_schema.sql`
 2. `supabase/migrations/202611300002_owner_read_only.sql`
-3. `supabase/migrations/202612010003_stage_legacy_catalog.sql`
-4. `supabase/migrations/202612010004_auth_profile_bootstrap.sql`
+3. `supabase/migrations/202611300003_transactional_inventory.sql`
+4. `supabase/migrations/202612010003_stage_legacy_catalog.sql`
+5. `supabase/migrations/202612010004_auth_profile_bootstrap.sql`
 
-The catalog import creates 31 product records as hidden drafts. It does not change the public storefront or infer warehouse quantities.
+Migration 3 adds idempotency fields and service-role-only transactional inventory RPCs. It is required by the inventory workflow foundation. The catalog import creates 31 product records as hidden drafts. It does not change the public storefront or infer warehouse quantities.
+
+Each migration should be run once, in order. If a migration reports an error, stop and resolve it before running later migrations.
 
 ## 2. Grant owner access to the existing account
 
@@ -27,7 +30,7 @@ The trigger only creates profiles with `is_owner = false` for future accounts. I
 
 ## 3. Vercel environment
 
-The Vercel project `truck-stop-admin` now has:
+The Vercel project `truck-stop-admin` has:
 
 - `NEXT_PUBLIC_SUPABASE_URL`
 - `NEXT_PUBLIC_SUPABASE_ANON_KEY` (Supabase publishable key)
@@ -36,4 +39,4 @@ Both are configured for Production, Preview and Development. Never add the Supab
 
 ## 4. Verify
 
-After applying the SQL and granting owner access, open the Vercel preview and sign in. Product catalog, inventory, orders and inbox pages are read-only at this stage. Operational writes and integrations remain approval-gated and are not enabled by these migrations.
+After applying all five migrations and granting owner access, open the Vercel preview and sign in. Product catalog, inventory, orders and inbox pages are read-only at this stage. Transactional inventory RPCs are server-only primitives; this migration does not expose browser write access. Operational writes and integrations remain approval-gated and are not enabled by these migrations.
