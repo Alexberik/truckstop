@@ -95,6 +95,30 @@
   var qi = $("#q"); if (qi) qi.addEventListener("input", function () { st.q = qi.value; refresh(); });
   var so = $("#sort"); if (so) so.addEventListener("change", function () { st.sort = so.value; refresh(); });
 
+
+  /* ---------- featured product rail + extra product photos ---------- */
+  var ft = $("#featured-track");
+  var fp = $("#featured-prev"), fn = $("#featured-next");
+  if (ft && fp && fn) {
+    fp.addEventListener("click", function(){ ft.scrollBy({left:-ft.clientWidth*.8,behavior:"smooth"}); });
+    fn.addEventListener("click", function(){ ft.scrollBy({left:ft.clientWidth*.8,behavior:"smooth"}); });
+  }
+  $("[data-featured]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var c=cards.filter(function(x){return x.dataset.id===b.dataset.featured;})[0];
+      if(c){ goCatalog(); c.scrollIntoView({behavior:"smooth",block:"center"}); c.classList.add("feature-focus"); setTimeout(function(){c.classList.remove("feature-focus");},1200); }
+    });
+  });
+  $("#grid .card-thumb").forEach(function(b){
+    b.addEventListener("click",function(e){
+      e.preventDefault();e.stopPropagation();
+      var c=b.closest(".card"), src=b.dataset.thumb, im=$(".card-img img",c), picture=$(".card-img picture",c);
+      if(picture){var source=$("source",picture);if(source)source.remove();}
+      if(im){im.src=src;c.dataset.img=src;}
+      $(".card-thumb",c).forEach(function(t){t.classList.toggle("selected",t===b);});
+    });
+  });
+
   /* ---------- cart ---------- */
   var cart = {};
   try { cart = JSON.parse(store(CART_KEY) || "{}") || {}; Object.keys(cart).forEach(function (id) { var q = Math.floor(Number(cart[id]) || 0); if (q > 0) cart[id] = q; else delete cart[id]; }); } catch (e) { cart = {}; }
