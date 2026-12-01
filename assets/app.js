@@ -99,23 +99,41 @@
   /* ---------- featured product rail + extra product photos ---------- */
   var ft = $("#featured-track");
   var fp = $("#featured-prev"), fn = $("#featured-next");
-  if (ft && fp && fn) {
-    fp.addEventListener("click", function(){ ft.scrollBy({left:-ft.clientWidth*.8,behavior:"smooth"}); });
-    fn.addEventListener("click", function(){ ft.scrollBy({left:ft.clientWidth*.8,behavior:"smooth"}); });
-  }
-  $$("[data-featured]").forEach(function(b){
-    b.addEventListener("click",function(){
-      var c=cards.filter(function(x){return x.dataset.id===b.dataset.featured;})[0];
-      if(c){
-        st.cat="all";st.brand="all";st.volt=false;st.q="";
-        var search=$("#q");if(search)search.value="";
-        refresh();goCatalog();
-        c.scrollIntoView({behavior:"smooth",block:"center"});
+  if (ft) {
+    var originalFeatured = $$(".featured-item", ft);
+    if (originalFeatured.length) {
+      var featuredGroup = document.createElement("div");
+      featuredGroup.className = "featured-group";
+      originalFeatured.forEach(function (b) { featuredGroup.appendChild(b); });
+      var featuredClone = featuredGroup.cloneNode(true);
+      featuredClone.classList.add("featured-group-clone");
+      featuredClone.setAttribute("aria-hidden", "true");
+      $$(".featured-item", featuredClone).forEach(function (b) { b.tabIndex = -1; });
+      ft.appendChild(featuredGroup);
+      ft.appendChild(featuredClone);
+    }
+    if (fp) fp.addEventListener("click", function () {
+      ft.style.animationDirection = "reverse";
+      ft.style.animationPlayState = "running";
+    });
+    if (fn) fn.addEventListener("click", function () {
+      ft.style.animationDirection = "normal";
+      ft.style.animationPlayState = "running";
+    });
+    ft.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-featured]");
+      if (!b || !ft.contains(b)) return;
+      var c = cards.filter(function (x) { return x.dataset.id === b.dataset.featured; })[0];
+      if (c) {
+        st.cat = "all"; st.brand = "all"; st.volt = false; st.q = "";
+        var search = $("#q"); if (search) search.value = "";
+        refresh(); goCatalog();
+        c.scrollIntoView({ behavior: "smooth", block: "center" });
         c.classList.add("feature-focus");
-        setTimeout(function(){c.classList.remove("feature-focus");},1400);
+        setTimeout(function () { c.classList.remove("feature-focus"); }, 1400);
       }
     });
-  });
+  }
   $$("#grid .card-thumb").forEach(function(b){
     b.addEventListener("click",function(e){
       e.preventDefault();e.stopPropagation();
