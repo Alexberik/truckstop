@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+# Explicit access for ChatGPT Search discovery
+User-agent: OAI-SearchBot
+Allow: /
+
 Sitemap: https://alexberik.github.io/truckstop/sitemap.xml
