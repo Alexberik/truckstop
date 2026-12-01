@@ -42,9 +42,10 @@ export default async function DashboardPage() {
       {(!recentOrders || recentOrders.length===0) && <tr><td colSpan={4} className="muted">No orders yet. Your store data will appear here after the database is connected.</td></tr>}
       </tbody></table>
     </section>
-    <h2 className="section-title">Next modules</h2>
+    <h2 className="section-title">Business modules</h2>
     <section className="grid">
-      {["Product catalog","Inventory control","Customer inbox","Procurement & pricing"].map(x=><div className="panel" key={x}><strong>{x}</strong><p className="muted" style={{fontSize:13}}>Planned for the next implementation sprint.</p></div>)}
+      <a className="panel" href="/dashboard/products"><strong>Product catalog ↗</strong><p className="muted" style={{fontSize:13}}>Open the owner-only catalog and review SKU, status, pricing and visibility.</p></a>
+      <a className="panel" href="/dashboard/inventory"><strong>Inventory control ↗</strong><p className="muted" style={{fontSize:13}}>Review physical stock, reservations and warehouse availability.</p></a><a className="panel" href="/dashboard/orders"><strong>Orders ↗</strong><p className="muted" style={{fontSize:13}}>Review order status, payments and customer totals.</p></a><a className="panel" href="/dashboard/inbox"><strong>Customer inbox ↗</strong><p className="muted" style={{fontSize:13}}>Review conversations from connected customer channels.</p></a><div className="panel"><strong>Procurement & pricing</strong><p className="muted" style={{fontSize:13}}>Next implementation module.</p></div>
     </section>
     <form action="/api/auth/signout" method="post" style={{marginTop:24}}><button className="button" type="submit">Sign out</button></form>
   </main>;
