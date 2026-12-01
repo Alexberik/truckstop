@@ -417,19 +417,6 @@
         "ru": [],
         "ka": []
       }
-    },
-    "46_handheld_flashlight": {
-      "price": null,
-      "stock": "order",
-      "volt": "",
-      "brands": [
-        "all"
-      ],
-      "specs": {
-        "en": [],
-        "ru": [],
-        "ka": []
-      }
     }
   }
 }
