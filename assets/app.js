@@ -100,7 +100,7 @@
   var ft = $("#featured-track");
   var fp = $("#featured-prev"), fn = $("#featured-next");
   if (ft) {
-    var originalFeatured = $(".featured-item", ft);
+    var originalFeatured = $$(".featured-item", ft);
     if (originalFeatured.length) {
       var featuredGroup = document.createElement("div");
       featuredGroup.className = "featured-group";
@@ -108,7 +108,7 @@
       var featuredClone = featuredGroup.cloneNode(true);
       featuredClone.classList.add("featured-group-clone");
       featuredClone.setAttribute("aria-hidden", "true");
-      $(".featured-item", featuredClone).forEach(function (b) { b.tabIndex = -1; });
+      $$(".featured-item", featuredClone).forEach(function (b) { b.tabIndex = -1; });
       ft.appendChild(featuredGroup);
       ft.appendChild(featuredClone);
     }
