@@ -146,7 +146,7 @@
 
   /* ---------- cart ---------- */
   var cart = {};
-  try { cart = JSON.parse(store(CART_KEY) || "{}") || {}; Object.keys(cart).forEach(function (id) { var q = Math.floor(Number(cart[id]) || 0); if (q > 0) cart[id] = q; else delete cart[id]; }); } catch (e) { cart = {}; }
+  try { cart = JSON.parse(store(CART_KEY) || "{}") || {}; Object.keys(cart).forEach(function (id) { var q = Math.floor(Number(cart[id]) || 0); if (q > 0) cart[id] = q; else delete cart[id]; }); if (cart["47_marker_lights_model_02"]) { cart["37_marker_lights_dual_color"] = (cart["37_marker_lights_dual_color"] || 0) + cart["47_marker_lights_model_02"]; delete cart["47_marker_lights_model_02"]; store(CART_KEY, JSON.stringify(cart)); } } catch (e) { cart = {}; }
   function saveCart() { store(CART_KEY, JSON.stringify(cart)); renderCart(); }
   function cardById(id) { return cards.filter(function (c) { return c.dataset.id === id; })[0]; }
   function toast(msg) { var t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toast.h); toast.h = setTimeout(function () { t.classList.remove("show"); }, 1600); }
