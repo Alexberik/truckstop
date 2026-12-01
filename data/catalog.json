@@ -366,19 +366,6 @@
         "ka": []
       }
     },
-    "40_usb_charger_voltage_display": {
-      "price": null,
-      "stock": "in",
-      "volt": "12/24V",
-      "brands": [
-        "all"
-      ],
-      "specs": {
-        "en": [],
-        "ru": [],
-        "ka": []
-      }
-    },
     "41_compact_dual_usb_charger": {
       "price": null,
       "stock": "in",
@@ -398,6 +385,32 @@
       "volt": "",
       "brands": [
         "MAN"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "44_work_gloves_model_02": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
+      ],
+      "specs": {
+        "en": [],
+        "ru": [],
+        "ka": []
+      }
+    },
+    "45_air_diffuser": {
+      "price": null,
+      "stock": "order",
+      "volt": "",
+      "brands": [
+        "all"
       ],
       "specs": {
         "en": [],
