@@ -306,3 +306,7 @@ details[open]>summary .chev{transform:rotate(180deg)}
  .card-thumbs{padding:6px 8px 0}
  .card-thumb{flex-basis:38px;width:38px;height:34px}
 }
+
+
+.card.feature-focus{outline:2px solid var(--orange);outline-offset:3px;transition:outline-color .25s ease}
+@media(prefers-reduced-motion:reduce){.featured-track{scroll-behavior:auto}.featured-item{transition:none}}
