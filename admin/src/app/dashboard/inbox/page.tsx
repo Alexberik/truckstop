@@ -42,7 +42,7 @@ export default async function InboxPage({searchParams}:{searchParams:Promise<{la
     <div className="inbox-list-heading"><h2>{ru?"Диалоги":"Conversations"}</h2><span className="muted">{conversations.length}</span></div>
     {conversations.length===0?<p className="muted inbox-empty">{ru?"Новых обращений пока нет. После подключения WhatsApp входящие сообщения появятся здесь.":"No conversations yet. Once WhatsApp is connected, incoming messages will appear here."}</p>:
      conversations.map((item:any)=><Link key={item.id} href={`/dashboard/inbox?lang=${lang}&conversation=${item.id}`} className={selected?.id===item.id?"conversation-item selected":"conversation-item"}>
-      <div className="conversation-item-top"><strong>{item.customers?.display_name||ru?"Клиент":"Customer"}</strong><span className="pill">{item.status}</span></div>
+      <div className="conversation-item-top"><strong>{item.customers?.display_name||(ru?"Клиент":"Customer")}</strong><span className="pill">{item.status}</span></div>
       <div className="conversation-item-meta"><span>{item.channels?.display_name||item.channels?.channel_type||"—"}</span><span>{fmt(item.last_message_at)}</span></div>
       <div className="conversation-item-language">{(item.language||"—").toUpperCase()}</div>
      </Link>)}
