@@ -14,7 +14,7 @@
     item?.translations?.en?.[field] ||
     item?.[field] || "";
 
-  function makeCard(title, meta, description, imageUrl) {
+  function makeCard(title, meta, description, imageUrl, imageSourceUrl, imageCredit) {
     const article = document.createElement("article");
     article.className = "listing-card";
     article.dataset.search = [title, meta, description].filter(Boolean).join(" ").toLowerCase();
@@ -133,7 +133,7 @@
         const specs = Object.entries(item.specs || {}).slice(0, 4)
           .map(([key, value]) => key + ": " + String(value)).join(" · ");
         const meta = [item.vehicle_type, years, item.generation, specs].filter(Boolean).join(" · ");
-        target.appendChild(makeCard(title, meta, translated(item, "description"), item.image_urls?.[0]));
+        const card = makeCard(title, meta, translated(item, "description"), item.image_urls?.[0], item.image_source_url, item.image_credit);\n        card.dataset.vehicleType = item.vehicle_type || "truck";\n        target.appendChild(card);
       });
     } catch (error) {
       console.warn("Vehicle model catalogue unavailable.", error);
