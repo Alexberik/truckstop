@@ -58,7 +58,7 @@ export default async function DashboardPage() {
       </tbody></table>
     </section>
     <h2 className="section-title">Next modules</h2>
-    <section className="grid">{["Product catalog","Inventory control","Customer inbox","Procurement & pricing"].map(x=><div className="panel" key={x}><strong>{x}</strong><p className="muted" style={{fontSize:13}}>Planned for the next implementation sprint.</p></div>)}</section>
+    <section className="grid"><a className="panel" href="/dashboard/products"><strong>Products catalog</strong><p style={{fontSize:13,color:"#8bd6a8"}}>Available now · Search, filter and edit product fields</p></a>{["Inventory control","Customer inbox","Procurement & pricing"].map(x=><div className="panel" key={x}><strong>{x}</strong><p className="muted" style={{fontSize:13}}>Not deployed yet · Next module</p></div>)}</section>
     <form action="/api/auth/signout" method="post" style={{marginTop:24}}><button className="button" type="submit">Sign out</button></form>
   </main>;
 }
