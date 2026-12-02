@@ -4,13 +4,34 @@ on:
   pull_request:
     paths:
       - "admin/**"
+      - "assets/**"
+      - "trucks/**"
+      - "jobs/**"
+      - "hub/**"
+      - "ru/**"
+      - "ka/**"
+      - "data/**"
+      - "scripts/**"
+      - "supabase/migrations/**"
+      - "sitemap.xml"
       - ".github/workflows/admin-security.yml"
   push:
     branches:
       - "feature/security-product-images-procurement"
       - "feature/inbox-whatsapp-integration"
+      - "feature/truckstop-platform-v2"
     paths:
       - "admin/**"
+      - "assets/**"
+      - "trucks/**"
+      - "jobs/**"
+      - "hub/**"
+      - "ru/**"
+      - "ka/**"
+      - "data/**"
+      - "scripts/**"
+      - "supabase/migrations/**"
+      - "sitemap.xml"
       - ".github/workflows/admin-security.yml"
 
 permissions:
@@ -21,7 +42,20 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  validate-public:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Validate public JavaScript
+        run: node --check assets/platform.js
+      - name: Validate localized public routes
+        run: node scripts/validate-platform-routes.mjs
+
   audit-and-build:
+    if: contains(join(github.event.commits.*.modified, ' '), 'admin/') || github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     defaults:
       run:

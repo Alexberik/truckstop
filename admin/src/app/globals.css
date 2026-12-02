@@ -97,3 +97,8 @@
 .composer-footer .muted{font-size:11px;line-height:1.5;max-width:65%}
 @media(max-width:900px){.inbox-layout{grid-template-columns:1fr}.conversation-list{min-height:0;max-height:380px;overflow-y:auto}}
 @media(max-width:680px){.whatsapp-setup-form{grid-template-columns:1fr}.whatsapp-setup-heading,.conversation-header{flex-direction:column}.conversation-status-control{width:100%}.message-bubble{max-width:94%}.composer-footer{align-items:stretch;flex-direction:column}.composer-footer .muted{max-width:none}}
+
+/* Platform content managers */
+.content-workspace{display:grid;grid-template-columns:minmax(320px,.85fr) minmax(0,1.4fr);gap:16px;margin-top:20px;align-items:start}.content-form{display:grid;gap:12px}.content-form label{display:grid;gap:6px;color:var(--muted);font-size:12px}.content-form h2{font:600 20px "Space Grotesk";margin:0 0 6px}.form-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.form-actions{display:flex;gap:10px;align-items:center}.inline-check{display:flex!important;align-items:center;gap:9px!important}.inline-check input{accent-color:var(--orange)}@media(max-width:980px){.content-workspace{grid-template-columns:1fr}}@media(max-width:560px){.form-row{grid-template-columns:1fr}}
+
+.media-uploader{display:grid;gap:7px;padding:12px;border:1px dashed var(--line);border-radius:9px;color:var(--muted);font-size:12px}.media-uploader input{max-width:100%;font-size:12px}.media-uploader small{color:var(--amber)}
