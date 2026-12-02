@@ -1,7 +1,7 @@
 "use client";import MediaUploader from "./media-uploader";
 import {useEffect,useState} from "react";
 type Kind="vehicles"|"jobs";
-export default function ContentManager({kind,lang}:{kind:Kind;lang:"en"|"ru"}){const ru=lang==="ru",vehicle=kind==="vehicles";const [items,setItems]=useState<any[]>([]),[form,setForm]=useState<any>({vehicle_type:"truck",make_name:"",model_name:"",title:"",price_currency:"GEL",status:"draft",country:"Georgia",salary_currency:"EUR",pay_period:"month",translations:"{}"}),[busy,setBusy]=useState(false),[message,setMessage]=useState("");const endpoint="/api/admin/"+kind;
+export default function ContentManager({kind,lang}:{kind:Kind;lang:"en"|"ru"}){const ru=lang==="ru",vehicle=kind==="vehicles";const [items,setItems]=useState<any[]>([]),[form,setForm]=useState<any>({vehicle_type:"truck",make_name:"",model_name:"",title:"",price_currency:"GEL",status:"draft",country:"Georgia",salary_currency:"EUR",pay_period:"month",translations:"{}"}),[busy,setBusy]=useState(false),[publishing,setPublishing]=useState(false),[message,setMessage]=useState("");const endpoint="/api/admin/"+kind;
 async function load(){const r=await fetch(endpoint,{cache:"no-store"});const j=await r.json();if(!r.ok)throw new Error(j.error||"Could not load records");setItems(j.items||[]);}
 useEffect(()=>{load().catch(e=>setMessage(e.message));},[kind]);
 function field(k:string,v:any){setForm((old:any)=>({...old,[k]:v}));}
