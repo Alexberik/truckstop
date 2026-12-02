@@ -84,3 +84,26 @@ create policy "owner manage hub resources" on public.hub_resources for all using
 comment on table public.vehicle_listings is 'Georgia-only owner-published truck and trailer marketplace.';
 comment on table public.jobs is 'Owner-published transport, logistics and warehouse vacancies.';
 comment on table public.hub_articles is 'Multilingual driver education and resource content.';
+
+-- Public image buckets with owner-only uploads.
+insert into storage.buckets(id,name,public,file_size_limit,allowed_mime_types)
+values
+ ('vehicle-media','vehicle-media',true,8388608,array['image/jpeg','image/png','image/webp']),
+ ('hub-media','hub-media',true,8388608,array['image/jpeg','image/png','image/webp'])
+on conflict(id) do update set public=excluded.public,file_size_limit=excluded.file_size_limit,allowed_mime_types=excluded.allowed_mime_types;
+drop policy if exists "public read vehicle media" on storage.objects;
+create policy "public read vehicle media" on storage.objects for select using(bucket_id='vehicle-media');
+drop policy if exists "owner upload vehicle media" on storage.objects;
+create policy "owner upload vehicle media" on storage.objects for insert with check(bucket_id='vehicle-media' and public.is_truckstop_owner());
+drop policy if exists "owner update vehicle media" on storage.objects;
+create policy "owner update vehicle media" on storage.objects for update using(bucket_id='vehicle-media' and public.is_truckstop_owner()) with check(bucket_id='vehicle-media' and public.is_truckstop_owner());
+drop policy if exists "owner delete vehicle media" on storage.objects;
+create policy "owner delete vehicle media" on storage.objects for delete using(bucket_id='vehicle-media' and public.is_truckstop_owner());
+drop policy if exists "public read hub media" on storage.objects;
+create policy "public read hub media" on storage.objects for select using(bucket_id='hub-media');
+drop policy if exists "owner upload hub media" on storage.objects;
+create policy "owner upload hub media" on storage.objects for insert with check(bucket_id='hub-media' and public.is_truckstop_owner());
+drop policy if exists "owner update hub media" on storage.objects;
+create policy "owner update hub media" on storage.objects for update using(bucket_id='hub-media' and public.is_truckstop_owner()) with check(bucket_id='hub-media' and public.is_truckstop_owner());
+drop policy if exists "owner delete hub media" on storage.objects;
+create policy "owner delete hub media" on storage.objects for delete using(bucket_id='hub-media' and public.is_truckstop_owner());
