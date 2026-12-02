@@ -18,7 +18,7 @@ button,input,select{font:inherit}
 .pill{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:6px 10px;font-size:12px;color:var(--muted);background:rgba(10,15,20,.2)}
 .button{background:var(--orange);border:0;color:white;border-radius:9px;padding:11px 16px;font-weight:700;cursor:pointer}
 .button:disabled{opacity:.6;cursor:wait}
-.input{width:100%;background:#141a20;border:1px solid var(--line);border-radius:9px;padding:12px;color:white}
+.input{width:100%;background:#141a20;border:1px solid var(--line);border-radius:9px;padding:12px;color:white}\n.compact-input{min-width:76px;padding:8px 9px;font-size:12px}
 .table{width:100%;border-collapse:collapse}
 .table th,.table td{text-align:left;padding:13px 10px;border-bottom:1px solid var(--line);font-size:13px}
 .table th{color:var(--muted);font-weight:500}
