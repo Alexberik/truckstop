@@ -20,7 +20,7 @@ begin
   if p_name is null or length(trim(p_name)) < 2 or length(p_name) > 160 then
     raise exception 'supplier_name_required';
   end if;
-  if p_email is not null and trim(p_email) <> '' and trim(p_email) !~* '^[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}$' then
+  if p_email is not null and trim(p_email) <> '' and trim(p_email) !~* '^[A-Z0-9._%+-]+@[A-Z0-9.-]+[.][A-Z]{2,}$' then
     raise exception 'invalid_supplier_email';
   end if;
 
