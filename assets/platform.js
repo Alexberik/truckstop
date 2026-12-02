@@ -134,12 +134,13 @@
     try {
       const data = await fetchFeed("vehicles");
       (data.models || []).filter((item) => item.is_published).forEach((item) => {
-        const make = item.vehicle_makes?.name || "";
+        const make = item.vehicle_makes?.name || item.make_name || "";
         const title = [make, translated(item, "name") || item.name].filter(Boolean).join(" ");
         const years = [item.model_year_from, item.model_year_to].filter(Boolean).join("–");
         const specs = Object.entries(item.specs || {}).slice(0, 4)
           .map(([key, value]) => key + ": " + String(value)).join(" · ");
-        const meta = [item.vehicle_type, years, item.generation, specs].filter(Boolean).join(" · ");
+        const typeLabel = item.vehicle_type === "trailer" ? (language === "ru" ? "Прицеп / полуприцеп" : language === "ka" ? "მისაბმელი" : "Trailer") : (language === "ru" ? "Грузовик" : language === "ka" ? "სატვირთო" : "Truck");
+        const meta = [typeLabel, years, item.generation, specs].filter(Boolean).join(" · ");
         const card = makeCard(title, meta, translated(item, "description"), item.image_urls?.[0], item.image_source_url, item.image_credit);
         card.dataset.vehicleType = item.vehicle_type || "truck";
         target.appendChild(card);
