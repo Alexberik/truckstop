@@ -1,0 +1,44 @@
+name: Admin security audit
+
+on:
+  pull_request:
+    paths:
+      - "admin/**"
+      - ".github/workflows/admin-security.yml"
+  push:
+    branches:
+      - "feature/security-product-images-procurement"
+    paths:
+      - "admin/**"
+      - ".github/workflows/admin-security.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: admin-security-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  audit-and-build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: admin
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm install --no-audit
+      - name: Report dependency audit
+        run: |
+          npm audit --json > npm-audit.json || true
+          node -e "const a=require('./npm-audit.json'); console.log(JSON.stringify({metadata:a.metadata?.vulnerabilities, advisories:Object.entries(a.vulnerabilities||{}).map(([name,v])=>({name,severity:v.severity,range:v.range,fixAvailable:v.fixAvailable,via:v.via.map(x=>typeof x==='string'?x:{title:x.title,url:x.url})}))},null,2))"
+      - name: Enforce dependency audit
+        run: npm audit --audit-level=moderate
+      - name: Type check
+        run: npm run typecheck
+      - name: Production build
+        run: npm run build
