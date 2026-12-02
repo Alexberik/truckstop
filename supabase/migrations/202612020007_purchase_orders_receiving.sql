@@ -237,10 +237,9 @@ begin
     values (v_po_item.product_id, p_warehouse_id, 0, 0)
     on conflict (product_id, warehouse_id) do nothing;
 
-    select on_hand into v_old_on_hand
+    select coalesce(sum(on_hand), 0)::integer into v_old_on_hand
       from public.inventory_balances
-     where product_id = v_po_item.product_id and warehouse_id = p_warehouse_id
-     for update;
+     where product_id = v_po_item.product_id;
 
     update public.inventory_balances
        set on_hand = on_hand + v_quantity, updated_at = now()
