@@ -19,7 +19,8 @@ for (const [file, language, section] of pages) {
   if (!html.includes('<html lang="' + language + '">')) errors.push("Wrong/missing language: " + file);
   if (!html.includes('rel="canonical"')) errors.push("Missing canonical: " + file);
   for (const match of html.matchAll(/(?:href|src)="(\.\.?\/[^"]+)"/g)) {
-    const target = resolve(dirname(file), match[1]);
+    const localPath = match[1].split(/[?#]/)[0] || ".";
+    const target = resolve(dirname(file), localPath);
     if (!existsSync(target)) errors.push(file + " has broken local asset/link: " + match[1]);
   }
   if (!html.includes("platform.js") || !html.includes("platform.css")) errors.push("Missing platform assets: " + file);
