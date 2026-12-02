@@ -61,7 +61,9 @@ export default async function DashboardPage({ searchParams }: Props) {
     ["/dashboard/products", ru ? "Каталог товаров" : "Product catalog", ru ? "67 карточек, цены, статусы и видимость на витрине" : "Products, prices, status and storefront visibility"],
     ["/dashboard/inventory", ru ? "Склад и остатки" : "Inventory control", ru ? "Остатки, резервы и движения" : "Stock balances, reservations and movements"],
     ["/dashboard/inbox", ru ? "Сообщения клиентов" : "Customer inbox", ru ? "Входящие диалоги и история сообщений" : "Customer conversations and message history"],
-    ["/dashboard/procurement", ru ? "Закупки и цены" : "Procurement & pricing", ru ? "Поставщики, закупки и себестоимость" : "Suppliers, purchase orders and unit costs"]
+    ["/dashboard/procurement", ru ? "Закупки и цены" : "Procurement & pricing", ru ? "Поставщики, закупки и себестоимость" : "Suppliers, purchase orders and unit costs"],
+    ["/dashboard/vehicles", ru ? "Грузовики и трейлеры" : "Trucks & trailers", ru ? "Каталог и объявления о продаже в Грузии" : "Model directory and Georgia vehicle listings"],
+    ["/dashboard/jobs", ru ? "Вакансии" : "Jobs", ru ? "Вакансии по транспорту, складу и логистике" : "Transport, warehouse and logistics vacancies"]
   ];
 
   return <main className="shell">
