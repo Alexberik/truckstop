@@ -1,58 +1,30 @@
 "use client";
-
 import { useMemo, useState } from "react";
-
-type Product = {
-  id: string;
-  sku: string;
-  status: string | null;
-  sale_price: number | string | null;
-  sale_currency: string | null;
-  min_stock: number | null;
-  voltage: string | null;
-  public_visible: boolean | null;
-  product_translations: { language: string; name: string | null }[] | null;
-};
-
-export default function ProductsTable({ products }: { products: Product[] }) {
-  const [query, setQuery] = useState("");
-  const [status, setStatus] = useState("all");
-  const [visibility, setVisibility] = useState("all");
-  const filtered = useMemo(() => products.filter((p) => {
-    const title = (p.product_translations || []).map((t) => t.name || "").join(" ");
-    const matchesQuery = [p.sku, title, p.voltage || ""].join(" ").toLowerCase().includes(query.trim().toLowerCase());
-    const matchesStatus = status === "all" || (p.status || "unknown") === status;
-    const matchesVisibility = visibility === "all" || (visibility === "visible" ? p.public_visible : !p.public_visible);
-    return matchesQuery && matchesStatus && matchesVisibility;
-  }), [products, query, status, visibility]);
-  const statuses = Array.from(new Set(products.map((p) => p.status || "unknown"))).sort();
-
-  return <>
-    <div className="filters">
-      <input className="input search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search SKU, product name or voltage…" aria-label="Search products" />
-      <select className="input filter-select" value={status} onChange={(e) => setStatus(e.target.value)} aria-label="Filter by status">
-        <option value="all">All statuses</option>
-        {statuses.map((s) => <option key={s} value={s}>{s}</option>)}
-      </select>
-      <select className="input filter-select" value={visibility} onChange={(e) => setVisibility(e.target.value)} aria-label="Filter by storefront visibility">
-        <option value="all">All storefront states</option><option value="visible">Visible</option><option value="hidden">Hidden</option>
-      </select>
-      <span className="pill">{filtered.length} / {products.length} products</span>
-    </div>
-    <div style={{overflowX:"auto"}}>
-      <table className="table"><thead><tr><th>SKU</th><th>Product</th><th>Status</th><th>Price</th><th>Voltage</th><th>Min. stock</th><th>Storefront</th></tr></thead><tbody>
-        {filtered.map((p) => {
-          const names = p.product_translations || [];
-          const title = names.find((x) => x.language === "en")?.name || names.find((x) => x.language === "ru")?.name || names[0]?.name || "Name not translated";
-          return <tr key={p.id}>
-            <td style={{fontWeight:700,whiteSpace:"nowrap"}}>{p.sku}</td><td>{title}<div className="muted" style={{fontSize:11}}>{names.map((x) => x.language.toUpperCase()).join(" · ")}</div></td>
-            <td><span className="pill">{p.status || "—"}</span></td>
-            <td style={{whiteSpace:"nowrap"}}>{p.sale_price == null ? "—" : Number(p.sale_price).toFixed(2)} {p.sale_currency || "GEL"}</td>
-            <td>{p.voltage || "—"}</td><td>{p.min_stock ?? "—"}</td><td>{p.public_visible ? <span style={{color:"#8bd6a8"}}>Visible</span> : <span className="muted">Hidden</span>}</td>
-          </tr>;
-        })}
-        {filtered.length === 0 && <tr><td colSpan={7} className="muted">No products match these filters.</td></tr>}
-      </tbody></table>
-    </div>
-  </>;
+import { useRouter } from "next/navigation";
+type Product={id:string;sku:string;status:string|null;sale_price:number|string|null;sale_currency:string|null;min_stock:number|null;voltage:string|null;public_visible:boolean|null;product_translations:{language:string;name:string|null}[]|null};
+type Draft={sale_price:string;sale_currency:string;status:string;voltage:string;min_stock:string;public_visible:boolean};
+export default function ProductsTable({products}:{products:Product[]}) {
+ const router=useRouter(); const [query,setQuery]=useState(""); const [status,setStatus]=useState("all"); const [visibility,setVisibility]=useState("all");
+ const [editing,setEditing]=useState<string|null>(null); const [draft,setDraft]=useState<Draft|null>(null); const [saving,setSaving]=useState(false); const [message,setMessage]=useState("");
+ const filtered=useMemo(()=>products.filter(p=>{const title=(p.product_translations||[]).map(t=>t.name||"").join(" ");return [p.sku,title,p.voltage||""].join(" ").toLowerCase().includes(query.trim().toLowerCase())&&(status==="all"||(p.status||"unknown")===status)&&(visibility==="all"||(visibility==="visible"?p.public_visible:!p.public_visible));}),[products,query,status,visibility]);
+ const statuses=Array.from(new Set(products.map(p=>p.status||"unknown"))).sort();
+ function begin(p:Product){setMessage("");setEditing(p.id);setDraft({sale_price:p.sale_price==null?"":String(p.sale_price),sale_currency:p.sale_currency||"GEL",status:p.status||"",voltage:p.voltage||"",min_stock:p.min_stock==null?"":String(p.min_stock),public_visible:Boolean(p.public_visible)});}
+ async function save(id:string){if(!draft)return;setSaving(true);setMessage("");try{
+  const response=await fetch("/api/admin/products/"+encodeURIComponent(id),{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify({sale_price:draft.sale_price.trim()===""?null:Number(draft.sale_price),sale_currency:draft.sale_currency.trim().toUpperCase(),status:draft.status,voltage:draft.voltage.trim()||null,min_stock:draft.min_stock.trim()===""?null:Number(draft.min_stock),public_visible:draft.public_visible})});
+  const result=await response.json();if(!response.ok)throw new Error(result.error||"Product update failed.");setEditing(null);setDraft(null);setMessage("Product saved.");router.refresh();
+ }catch(e){setMessage(e instanceof Error?e.message:"Product update failed.");}finally{setSaving(false);}}
+ const field=(value:string,onChange:(v:string)=>void,aria:string,type="text",style:React.CSSProperties={})=><input className="input compact-input" style={style} type={type} aria-label={aria} value={value} onChange={e=>onChange(e.target.value)}/>;
+ return <>
+ <div className="filters"><input className="input search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search SKU, product name or voltage…" aria-label="Search products"/>
+ <select className="input filter-select" value={status} onChange={e=>setStatus(e.target.value)} aria-label="Filter by status"><option value="all">All statuses</option>{statuses.map(s=><option key={s} value={s}>{s}</option>)}</select>
+ <select className="input filter-select" value={visibility} onChange={e=>setVisibility(e.target.value)} aria-label="Filter by storefront visibility"><option value="all">All storefront states</option><option value="visible">Visible</option><option value="hidden">Hidden</option></select><span className="pill">{filtered.length} / {products.length} products</span></div>
+ {message&&<p role="status" className="muted" style={{fontSize:13,marginBottom:12}}>{message}</p>}
+ <div style={{overflowX:"auto"}}><table className="table"><thead><tr><th>SKU</th><th>Product</th><th>Status</th><th>Price</th><th>Voltage</th><th>Min. stock</th><th>Storefront</th><th>Action</th></tr></thead><tbody>
+ {filtered.map(p=>{const names=p.product_translations||[];const title=names.find(x=>x.language==="en")?.name||names.find(x=>x.language==="ru")?.name||names[0]?.name||"Name not translated";const active=editing===p.id&&draft!==null;
+ return <tr key={p.id}><td style={{fontWeight:700,whiteSpace:"nowrap"}}>{p.sku}</td><td>{title}<div className="muted" style={{fontSize:11}}>{names.map(x=>x.language.toUpperCase()).join(" · ")}</div></td>
+ {active?<><td>{field(draft.status,v=>setDraft({...draft,status:v}),"Status")}</td><td><div style={{display:"flex",gap:4}}>{field(draft.sale_price,v=>setDraft({...draft,sale_price:v}),"Sale price","number",{minWidth:82})}{field(draft.sale_currency,v=>setDraft({...draft,sale_currency:v.toUpperCase()}),"Currency","text",{width:64})}</div></td><td>{field(draft.voltage,v=>setDraft({...draft,voltage:v}),"Voltage")}</td><td>{field(draft.min_stock,v=>setDraft({...draft,min_stock:v}),"Minimum stock","number",{width:80})}</td><td><label style={{display:"flex",gap:6,alignItems:"center"}}><input type="checkbox" checked={draft.public_visible} onChange={e=>setDraft({...draft,public_visible:e.target.checked})}/> Visible</label></td><td style={{whiteSpace:"nowrap"}}><button className="button" disabled={saving} onClick={()=>save(p.id)}>{saving?"Saving…":"Save"}</button> <button className="pill" disabled={saving} onClick={()=>{setEditing(null);setDraft(null)}}>Cancel</button></td></>
+ :<><td><span className="pill">{p.status||"—"}</span></td><td style={{whiteSpace:"nowrap"}}>{p.sale_price==null?"—":Number(p.sale_price).toFixed(2)} {p.sale_currency||"GEL"}</td><td>{p.voltage||"—"}</td><td>{p.min_stock??"—"}</td><td>{p.public_visible?<span style={{color:"#8bd6a8"}}>Visible</span>:<span className="muted">Hidden</span>}</td><td><button className="pill" disabled={editing!==null} onClick={()=>begin(p)}>Edit</button></td></>}
+ </tr>;})}
+ {filtered.length===0&&<tr><td colSpan={8} className="muted">No products match these filters.</td></tr>}
+ </tbody></table></div></>;
 }
