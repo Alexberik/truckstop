@@ -39,7 +39,7 @@ export default async function DashboardPage() {
   ].filter(Boolean) as string[];
 
   return <main className="shell">
-    <header className="topbar"><div><div className="eyebrow">Owner control center</div><div className="brand">TRUCK <span>STOP</span> <small className="muted" style={{fontSize:13,fontWeight:400}}>AI BUSINESS OS</small></div></div><div><span className="pill">{profile.display_name || "Owner"}</span></div></header>
+    <header className="topbar"><div><div className="eyebrow">Owner control center</div><div className="brand">TRUCK <span>STOP</span> <small className="muted" style={{fontSize:13,fontWeight:400}}>AI BUSINESS OS</small></div></div><div style={{display:"flex",gap:10,alignItems:"center",flexWrap:"wrap"}}><a className="pill" href="/dashboard/products">Products catalog</a><span className="pill">{profile.display_name || "Owner"}</span></div></header>
     <h1 style={{fontFamily:"Space Grotesk",fontSize:30}}>Business overview</h1>
     <p className="muted">Your operations, inventory and customer activity in one place.</p>
     {dataErrors.length > 0 && <section className="panel" style={{marginTop:20,borderColor:"#b7791f"}}><strong>Some database queries failed</strong><p className="muted">Numbers below are not treated as zero when the database query fails. Apply the owner read-access migration in Supabase, then refresh this page.</p><ul>{dataErrors.map((e,i)=><li key={i} style={{fontSize:13,marginTop:6}}>{e}</li>)}</ul></section>}
@@ -58,7 +58,7 @@ export default async function DashboardPage() {
       </tbody></table>
     </section>
     <h2 className="section-title">Next modules</h2>
-    <section className="grid">{["Product catalog","Inventory control","Customer inbox","Procurement & pricing"].map(x=><div className="panel" key={x}><strong>{x}</strong><p className="muted" style={{fontSize:13}}>Planned for the next implementation sprint.</p></div>)}</section>
+    <section className="grid"><a className="panel" href="/dashboard/products"><strong>Products catalog</strong><p style={{fontSize:13,color:"#8bd6a8"}}>Available now · Search, filter and edit product fields</p></a>{["Inventory control","Customer inbox","Procurement & pricing"].map(x=><div className="panel" key={x}><strong>{x}</strong><p className="muted" style={{fontSize:13}}>Not deployed yet · Next module</p></div>)}</section>
     <form action="/api/auth/signout" method="post" style={{marginTop:24}}><button className="button" type="submit">Sign out</button></form>
   </main>;
 }
