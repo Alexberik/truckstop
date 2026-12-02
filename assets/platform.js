@@ -23,6 +23,13 @@
       const img = document.createElement("img");
       img.src = image; img.alt = title || "TRUCK STOP"; img.loading = "lazy";
       article.appendChild(img);
+      const source = safeExternalUrl(imageSourceUrl);
+      if (source && imageCredit) {
+        const credit = document.createElement("a");
+        credit.className = "image-credit"; credit.href = source; credit.target = "_blank";
+        credit.rel = "noopener noreferrer"; credit.textContent = "Photo: " + imageCredit;
+        article.appendChild(credit);
+      }
     }
     const heading = document.createElement("h3");
     heading.textContent = title || "TRUCK STOP";
@@ -133,8 +140,16 @@
         const specs = Object.entries(item.specs || {}).slice(0, 4)
           .map(([key, value]) => key + ": " + String(value)).join(" · ");
         const meta = [item.vehicle_type, years, item.generation, specs].filter(Boolean).join(" · ");
-        const card = makeCard(title, meta, translated(item, "description"), item.image_urls?.[0], item.image_source_url, item.image_credit);\n        card.dataset.vehicleType = item.vehicle_type || "truck";\n        target.appendChild(card);
+        const card = makeCard(title, meta, translated(item, "description"), item.image_urls?.[0], item.image_source_url, item.image_credit);
+        card.dataset.vehicleType = item.vehicle_type || "truck";
+        target.appendChild(card);
       });
+      const type = document.querySelector("[data-model-type]");
+      const filter = () => target.querySelectorAll(".listing-card").forEach((card) => {
+        card.hidden = !!(type?.value && card.dataset.vehicleType !== type.value);
+      });
+      type?.addEventListener("change", filter);
+      filter();
     } catch (error) {
       console.warn("Vehicle model catalogue unavailable.", error);
     }
