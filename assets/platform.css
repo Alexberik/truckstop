@@ -2,3 +2,39 @@
 .listing-card details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px;color:var(--muted);font-size:13px}.listing-card summary{cursor:pointer;color:var(--accent);font-weight:800}.listing-card details p{white-space:pre-wrap}
 
 .image-credit{display:block;margin:-5px 0 10px;color:#8493a0;font-size:10px;text-decoration:underline;text-underline-offset:2px}.image-credit:hover{color:var(--accent)}.listing-card[hidden]{display:none!important}.catalog-intro{color:var(--muted);max-width:760px}.catalog-tools{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0}.catalog-tools select{background:#0a1016;color:var(--text);border:1px solid var(--line);padding:12px;border-radius:8px;min-width:180px}.catalog-note{border-left:3px solid var(--accent);padding:10px 14px;background:#0c1218;color:var(--muted);font-size:12px;margin-top:20px}
+
+
+/* TRUCK STOP shop identity — shared header and typography */
+@font-face{font-family:"Anton";src:url("fonts/anton-latin.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Mont";src:url("fonts/mont-700-latin.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Mont";src:url("fonts/mont-800i-latin.woff2") format("woff2");font-weight:800;font-style:italic;font-display:swap}
+@font-face{font-family:"Mont";src:url("fonts/mont-700-cyr.woff2") format("woff2");font-weight:700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Mont";src:url("fonts/mont-800i-cyr.woff2") format("woff2");font-weight:800;font-style:italic;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"GeoBold";src:url("fonts/geo-800.woff2") format("woff2");font-weight:800;font-display:swap;unicode-range:U+10A0-10FF,U+1C90-1CBF,U+2D00-2D2F}
+@font-face{font-family:"GeoBold";src:url("fonts/geo-700.woff2") format("woff2");font-weight:700;font-display:swap;unicode-range:U+10A0-10FF,U+1C90-1CBF,U+2D00-2D2F}
+:root{--head:"Mont","GeoBold","Segoe UI",system-ui,sans-serif;--wm:"Anton",Impact,"Arial Narrow",sans-serif}
+body{font-family:"Mont","GeoBold",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:700}
+.platform-header{position:sticky;top:0;z-index:120;background:rgba(7,9,12,.96);border-bottom:1px solid #26303a;box-shadow:0 8px 28px rgba(0,0,0,.22);backdrop-filter:blur(12px)}
+.platform-header .hdr{max-width:1560px;margin:0 auto;padding:8px 28px;display:flex;align-items:center;gap:clamp(18px,3vw,48px)}
+.platform-header .logo{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.platform-header .logo img{width:clamp(54px,5.4vw,78px);height:auto;filter:drop-shadow(0 4px 14px rgba(255,90,20,.35))}
+.platform-header .wm{font-family:var(--wm);font-size:clamp(29px,3vw,42px);line-height:1;letter-spacing:.01em;white-space:nowrap}
+.platform-header .wm b{font-weight:400;background:linear-gradient(180deg,#fff 15%,#b7bec6 55%,#8b939b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.platform-header .wm i{font-style:normal;background:linear-gradient(180deg,#ffb15a 10%,#ff7a1a 55%,#e8501a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.platform-header .main-nav{display:flex;align-items:center;gap:clamp(16px,2vw,32px);font-size:clamp(14px,1vw,17px);flex-wrap:nowrap}
+.platform-header .main-nav a{color:#e6ebef;white-space:nowrap;position:relative;padding:10px 0}
+.platform-header .main-nav a:hover,.platform-header .main-nav a[aria-current]{color:#ff7a1a}
+.platform-header .main-nav a:hover:after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:#ff7a1a}
+.platform-header .hdr-right{margin-left:auto;display:flex;align-items:center;gap:12px;flex-shrink:0}
+.platform-header .lang-dd summary{display:flex;align-items:center;gap:8px;padding:9px 11px;border:1px solid #303b46;border-radius:9px;color:#f2f4f6;font-size:14px}
+.platform-header .platform-chevron{color:#ff7a1a;font-size:18px;line-height:1}
+.platform-header .menu-dd{display:none}
+.platform-header .menu-dd summary{width:42px;height:42px;display:grid;place-items:center;border:1px solid #303b46;border-radius:9px}
+.platform-header .platform-menu-icon{font-size:24px;line-height:1}
+.platform-header .dd{position:relative}
+.platform-header .dd-menu{position:absolute;top:calc(100% + 9px);right:0;min-width:160px;background:#10161c;border:1px solid #293642;border-radius:12px;padding:6px;box-shadow:0 18px 40px rgba(0,0,0,.6);display:grid;gap:2px;z-index:130}
+.platform-header .dd-menu a{display:block;padding:10px 12px;border-radius:8px;color:#dfe5ea;font-size:14px;white-space:nowrap}
+.platform-header .dd-menu a:hover{background:#1b252e;color:#ff7a1a}
+body{padding-top:0}
+@media(max-width:900px){.platform-header .hdr{padding:7px 14px;gap:10px}.platform-header .logo{gap:8px}.platform-header .logo img{width:46px}.platform-header .wm{font-size:27px}.platform-header .main-nav{display:none}.platform-header .menu-dd{display:block}.platform-header .hdr-right{gap:8px}}
+@media(max-width:420px){.platform-header .logo img{width:40px}.platform-header .wm{font-size:24px}.platform-header .lang-dd summary{padding:8px;font-size:12px}}
