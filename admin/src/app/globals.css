@@ -30,3 +30,25 @@
 .product-photo{display:block;width:100%;height:100%;object-fit:contain;padding:6px}
 .product-photo-empty{width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:12px;text-align:center;color:var(--muted);font-size:12px;background:linear-gradient(145deg,#1a232b,#11171d)}
 .product-name-cell{min-width:190px;max-width:260px;white-space:normal;line-height:1.4}
+
+.procurement-workflow{margin-top:20px}
+.procurement-lines{grid-column:1/-1;border:1px solid var(--line);border-radius:10px;padding:14px;background:#151c22}
+.procurement-lines-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.procurement-line{display:grid;grid-template-columns:minmax(240px,2fr) minmax(100px,.7fr) minmax(140px,1fr) auto;gap:10px;align-items:end;padding:10px 0;border-top:1px solid var(--line)}
+.procurement-line label,.receipt-fields label,.receipt-quantities label{display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:12px}
+.remove-line{align-self:end}
+.procurement-notes{grid-column:1/-1}
+.procurement-notes textarea{resize:vertical}
+.procurement-order-list{display:grid;gap:14px}
+.procurement-order{display:grid;gap:14px}
+.procurement-order-heading{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.procurement-order-heading h3{font:600 18px "Space Grotesk";margin:5px 0}
+.procurement-order-heading p{font-size:12px;margin:0}
+.receipt-form{border-top:1px solid var(--line);padding-top:14px;display:grid;gap:12px}
+.receipt-form h4{font:600 15px "Space Grotesk";margin:0}
+.receipt-fields{display:grid;grid-template-columns:1fr 2fr;gap:12px}
+.receipt-quantities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.receipt-quantities label{padding:10px;border:1px solid var(--line);border-radius:9px}
+.receipt-quantities small{display:block;color:var(--muted);margin-top:3px}
+@media(max-width:900px){.procurement-line{grid-template-columns:1fr 1fr}.procurement-line label:first-child{grid-column:1/-1}}
+@media(max-width:680px){.procurement-line,.receipt-fields,.receipt-quantities{grid-template-columns:1fr}.procurement-order-heading{flex-direction:column}}
