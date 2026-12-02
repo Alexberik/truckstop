@@ -80,8 +80,10 @@ begin
   if p_currency is null or p_currency not in ('GEL','USD','EUR') then
     raise exception 'invalid_currency';
   end if;
-  if p_items is null or jsonb_typeof(p_items) is distinct from 'array' or jsonb_array_length(p_items) < 1
-     or jsonb_array_length(p_items) > 100 then
+  if p_items is null or jsonb_typeof(p_items) is distinct from 'array' then
+    raise exception 'purchase_order_items_must_be_array';
+  end if;
+  if jsonb_array_length(p_items) < 1 or jsonb_array_length(p_items) > 100 then
     raise exception 'purchase_order_requires_1_to_100_items';
   end if;
   if p_supplier_reference is not null and length(p_supplier_reference) > 160 then
@@ -164,8 +166,10 @@ begin
   if p_note is null or length(trim(p_note)) < 3 or length(p_note) > 500 then
     raise exception 'receipt_note_required';
   end if;
-  if p_items is null or jsonb_typeof(p_items) is distinct from 'array' or jsonb_array_length(p_items) < 1
-     or jsonb_array_length(p_items) > 100 then
+  if p_items is null or jsonb_typeof(p_items) is distinct from 'array' then
+    raise exception 'receipt_items_must_be_array';
+  end if;
+  if jsonb_array_length(p_items) < 1 or jsonb_array_length(p_items) > 100 then
     raise exception 'receipt_requires_1_to_100_items';
   end if;
 
