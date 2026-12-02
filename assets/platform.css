@@ -38,3 +38,8 @@ body{font-family:"Mont","GeoBold",system-ui,-apple-system,"Segoe UI",sans-serif;
 body{padding-top:0}
 @media(max-width:900px){.platform-header .hdr{padding:7px 14px;gap:10px}.platform-header .logo{gap:8px}.platform-header .logo img{width:46px}.platform-header .wm{font-size:27px}.platform-header .main-nav{display:none}.platform-header .menu-dd{display:block}.platform-header .hdr-right{gap:8px}}
 @media(max-width:420px){.platform-header .logo img{width:40px}.platform-header .wm{font-size:24px}.platform-header .lang-dd summary{padding:8px;font-size:12px}}
+
+.platform-header summary{list-style:none;cursor:pointer}
+.platform-header summary::-webkit-details-marker{display:none}
+.platform-header .dd-menu{display:none}
+.platform-header .dd[open]>.dd-menu{display:grid}
