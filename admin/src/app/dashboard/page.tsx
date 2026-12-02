@@ -5,15 +5,54 @@ export const dynamic = "force-dynamic";
 
 export default async function DashboardPage() {
   let supabase;
-  try { supabase = await createSupabaseServerClient(); }
-  catch { return <main className="shell"><h1>Truck Stop Admin</h1><p className="muted">Supabase environment variables are not configured in Vercel.</p></main>; }
+  try {
+    supabase = await createSupabaseServerClient();
+  } catch {
+    return <main className="shell"><h1>Truck Stop Admin</h1><p className="muted">Supabase environment variables are not configured in Vercel.</p></main>;
+  }
 
-  const { data: { user } } = await supabase.auth.getUser();
-  if (!user) redirect("/login");
+  const { data: { user }, error: authError } = await supabase.auth.getUser();
+  if (!user) {
+    if (authError) {
+      return <main className="shell"><h1>Session verification failed</h1><p className="muted">Supabase could not verify this session. Please sign in again.</p><p className="muted">Auth error: {authError.code || "unknown"} — {authError.message}</p></main>;
+    }
+    redirect("/login");
+  }
 
-  const { data: profile } = await supabase.from("user_profiles").select("display_name,is_owner").eq("id",user.id).maybeSingle();
-  if (!profile?.is_owner) {
-    return <main className="shell"><div className="topbar"><div className="brand">TRUCK <span>STOP</span></div><span className="pill">Access not enabled</span></div><div className="panel"><h1>Owner profile required</h1><p className="muted">This account is authenticated but has not been granted owner access. Set is_owner=true for this exact Auth user in Supabase SQL Editor.</p></div></main>;
+  const { data: profile, error: profileError } = await supabase
+    .from("user_profiles")
+    .select("display_name,is_owner")
+    .eq("id", user.id)
+    .maybeSingle();
+
+  if (profileError) {
+    return <main className="shell">
+      <div className="topbar"><div className="brand">TRUCK <span>STOP</span></div><span className="pill">Profile check failed</span></div>
+      <div className="panel">
+        <h1>Could not verify owner access</h1>
+        <p className="muted">The account is signed in, but Supabase returned an error while reading its owner profile. This is different from an account without owner access.</p>
+        <p><strong>Error code:</strong> {profileError.code || "not provided"}</p>
+        <p><strong>Message:</strong> {profileError.message}</p>
+        <p className="muted">A safe session diagnostic is available at <a href="/api/auth/diagnostics">/api/auth/diagnostics</a>. It does not return your email, user ID, or access tokens.</p>
+      </div>
+      <form action="/api/auth/signout" method="post" style={{marginTop:24}}><button className="button" type="submit">Sign out</button></form>
+    </main>;
+  }
+
+  if (!profile) {
+    return <main className="shell">
+      <div className="topbar"><div className="brand">TRUCK <span>STOP</span></div><span className="pill">Profile not found</span></div>
+      <div className="panel"><h1>Owner profile not found</h1><p className="muted">The signed-in account has no visible row in public.user_profiles. Check that the profile ID matches the authenticated account and that its SELECT policy allows this user.</p><p className="muted">Session diagnostic: <a href="/api/auth/diagnostics">/api/auth/diagnostics</a></p></div>
+      <form action="/api/auth/signout" method="post" style={{marginTop:24}}><button className="button" type="submit">Sign out</button></form>
+    </main>;
+  }
+
+  if (!profile.is_owner) {
+    return <main className="shell">
+      <div className="topbar"><div className="brand">TRUCK <span>STOP</span></div><span className="pill">Access not enabled</span></div>
+      <div className="panel"><h1>Owner access is disabled</h1><p className="muted">The profile was successfully read, but is_owner is false. Enable owner access for this exact Auth user in Supabase.</p></div>
+      <form action="/api/auth/signout" method="post" style={{marginTop:24}}><button className="button" type="submit">Sign out</button></form>
+    </main>;
   }
 
   const [{count: productCount},{count: activeCount},{count: orderCount},{count: pendingApprovals}] = await Promise.all([
@@ -26,7 +65,7 @@ export default async function DashboardPage() {
   const { data: recentOrders } = await supabase.from("orders").select("order_number,status,total,currency,created_at").order("created_at",{ascending:false}).limit(6);
 
   return <main className="shell">
-    <header className="topbar"><div><div className="eyebrow">Owner control center</div><div className="brand">TRUCK <span>STOP</span> <small className="muted" style={{fontSize:13,fontWeight:400}}>AI BUSINESS OS</small></div></div><div><span className="pill">{profile.display_name || user.email || "Owner"}</span></div></header>
+    <header className="topbar"><div><div className="eyebrow">Owner control center</div><div className="brand">TRUCK <span>STOP</span> <small className="muted" style={{fontSize:13,fontWeight:400}}>AI BUSINESS OS</small></div></div><div><span className="pill">{profile.display_name || "Owner"}</span></div></header>
     <h1 style={{fontFamily:"Space Grotesk",fontSize:30}}>Business overview</h1>
     <p className="muted">Your operations, inventory and customer activity in one place.</p>
     <section className="grid" style={{marginTop:24}}>
