@@ -8,8 +8,497 @@
     "MAN",
     "Mercedes-Benz",
     "Renault Trucks",
-    "Iveco"
+    "Iveco",
+    "Schmitz Cargobull",
+    "Krone",
+    "Kögel",
+    "Wielton",
+    "Benalu",
+    "Goldhofer",
+    "Broshuis",
+    "Feldbinder"
   ],
-  "models": [],
+  "models": [
+    {
+      "slug": "daf-xf-530",
+      "name": "XF 530",
+      "vehicle_type": "truck",
+      "generation": "New Generation XF (2021–)",
+      "model_year_from": 2021,
+      "model_year_to": null,
+      "specs": {
+        "Typical power": "530 hp",
+        "Engine": "PACCAR MX-13, 12.9 L",
+        "Configuration": "4×2 / 6×2",
+        "Use": "Long-haul freight",
+        "Emissions": "Euro VI"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/DAF_XF_530_2021.jpg?width=1200"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:DAF_XF_530_2021.jpg",
+      "image_credit": "Wikimedia Commons · DAF XF 530 2021",
+      "image_license": "Check file page for current license",
+      "description": "A long-haul tractor from DAF’s XF range, designed for high-mileage international transport. The 530 hp configuration is suited to heavy motorway work and demanding routes.",
+      "translations": {
+        "ru": {
+          "name": "XF 530",
+          "description": "Магистральный тягач DAF нового поколения для международных перевозок. Версия мощностью 530 л.с. подходит для тяжёлых маршрутов и больших пробегов."
+        },
+        "ka": {
+          "name": "XF 530",
+          "description": "DAF-ის ახალი თაობის მაგისტრალური тягачი საერთაშორისო გადაზიდვებისთვის. 530 ცხ.ძ. ვერსია განკუთვნილია მძიმე მარშრუტებისა და დიდი გარბენისთვის."
+        },
+        "en": {
+          "name": "XF 530",
+          "description": "A long-haul tractor from DAF’s XF range, designed for high-mileage international transport. The 530 hp configuration is suited to heavy motorway work and demanding routes."
+        }
+      },
+      "make_name": "DAF"
+    },
+    {
+      "slug": "volvo-fh-540",
+      "name": "FH 540",
+      "vehicle_type": "truck",
+      "generation": "FH4",
+      "model_year_from": 2013,
+      "model_year_to": 2024,
+      "specs": {
+        "Typical power": "540 hp",
+        "Engine": "D13, 12.8 L",
+        "Configuration": "4×2 / 6×2 / 6×4",
+        "Use": "Long-haul and heavy transport",
+        "Emissions": "Euro VI"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Volvo_FH_540_Globetrotter_Euro6_6X2_%28FH4%29.jpg?width=1200"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/Category:Green_trucks_in_Denmark",
+      "image_credit": "Wikimedia Commons · Volvo FH 540 Globetrotter",
+      "image_license": "See source category and individual file license",
+      "description": "A widely used European heavy-duty tractor known for driver comfort, strong driveline options and broad service support. Exact engine and axle options depend on year and market.",
+      "translations": {
+        "ru": {
+          "name": "FH 540",
+          "description": "Популярный европейский магистральный тягач с акцентом на комфорт водителя, надёжную трансмиссию и широкую сервисную поддержку. Комплектация зависит от года выпуска."
+        },
+        "ka": {
+          "name": "FH 540",
+          "description": "ევროპაში ფართოდ გამოყენებული მძიმე კლასის тягачი, რომელიც გამოირჩევა მძღოლის კომფორტითა და ძრავის ფართო არჩევანით. ზუსტი კომპლექტაცია გამოშვების წელზეა დამოკიდებული."
+        },
+        "en": {
+          "name": "FH 540",
+          "description": "A widely used European heavy-duty tractor known for driver comfort, strong driveline options and broad service support. Exact engine and axle options depend on year and market."
+        }
+      },
+      "make_name": "Volvo"
+    },
+    {
+      "slug": "scania-r450",
+      "name": "R 450",
+      "vehicle_type": "truck",
+      "generation": "Next Generation R-Series",
+      "model_year_from": 2016,
+      "model_year_to": null,
+      "specs": {
+        "Typical power": "450 hp",
+        "Engine": "13 L inline-six",
+        "Configuration": "4×2 / 6×2",
+        "Use": "Regional and long-haul",
+        "Emissions": "Euro VI"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Scania_Next_Gen_R_450_Topline_Streamline_Euro6_4X2_%28R-Series_7%29R.jpg?width=1200"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/Category:Green_trucks_in_Denmark",
+      "image_credit": "Wikimedia Commons · Scania Next Gen R 450",
+      "image_license": "See source category and individual file license",
+      "description": "Scania’s R-Series is built for demanding regional and international haulage. The 450 hp class is a common balance of performance and operating economy for general freight.",
+      "translations": {
+        "ru": {
+          "name": "R 450",
+          "description": "Серия Scania R создана для региональных и международных перевозок. Версия 450 л.с. сочетает тягу и экономичность для универсальных грузовых задач."
+        },
+        "ka": {
+          "name": "R 450",
+          "description": "Scania R სერია შექმნილია რეგიონული და საერთაშორისო გადაზიდვებისთვის. 450 ცხ.ძ. ვერსია აერთიანებს სიმძლავრესა და ეკონომიურობას."
+        },
+        "en": {
+          "name": "R 450",
+          "description": "Scania’s R-Series is built for demanding regional and international haulage. The 450 hp class is a common balance of performance and operating economy for general freight."
+        }
+      },
+      "make_name": "Scania"
+    },
+    {
+      "slug": "man-tgx-460",
+      "name": "TGX 26.460",
+      "vehicle_type": "truck",
+      "generation": "TGX Euro 6",
+      "model_year_from": 2017,
+      "model_year_to": 2023,
+      "specs": {
+        "Typical power": "460 hp",
+        "Engine": "D26, 12.4 L",
+        "Configuration": "6×2",
+        "Use": "Long-haul freight",
+        "Emissions": "Euro VI"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/MAN_TGX_26.460_Euro6_6X2-2_BLS.jpg?width=1200"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/Category:Green_trucks_in_Denmark",
+      "image_credit": "Wikimedia Commons · MAN TGX 26.460",
+      "image_license": "See source category and individual file license",
+      "description": "A heavy-duty MAN tractor with a 460 hp D26 powertrain in this representative configuration. Commonly used for long-distance freight and fleet operations.",
+      "translations": {
+        "ru": {
+          "name": "TGX 26.460",
+          "description": "Тяжёлый тягач MAN с двигателем D26 мощностью 460 л.с. в представленной конфигурации. Используется для дальних перевозок и работы в автопарках."
+        },
+        "ka": {
+          "name": "TGX 26.460",
+          "description": "MAN-ის მძიმე კლასის тягачი D26 ძრავით, 460 ცხ.ძ. ამ კონფიგურაციაში. გამოიყენება შორ მანძილზე გადაზიდვებსა და ავტოპარკებში."
+        },
+        "en": {
+          "name": "TGX 26.460",
+          "description": "A heavy-duty MAN tractor with a 460 hp D26 powertrain in this representative configuration. Commonly used for long-distance freight and fleet operations."
+        }
+      },
+      "make_name": "MAN"
+    },
+    {
+      "slug": "mercedes-actros-2553",
+      "name": "Actros 2553",
+      "vehicle_type": "truck",
+      "generation": "Actros MP5",
+      "model_year_from": 2019,
+      "model_year_to": null,
+      "specs": {
+        "Typical power": "530 hp",
+        "Engine": "OM 471, 12.8 L",
+        "Configuration": "6×2",
+        "Use": "Heavy long-haul",
+        "Emissions": "Euro VI"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz_Actros_2553_LSDNA_Euro6_6X2_%28BM_963-4%29.jpg?width=1200"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/Category:Green_trucks_in_Denmark",
+      "image_credit": "Wikimedia Commons · Mercedes-Benz Actros 2553",
+      "image_license": "See source category and individual file license",
+      "description": "The Actros is Mercedes-Benz’s flagship heavy truck family. This 2553 example represents a 6×2 long-haul configuration with a high-output OM 471 engine.",
+      "translations": {
+        "ru": {
+          "name": "Actros 2553",
+          "description": "Actros — флагманское семейство тяжёлых грузовиков Mercedes-Benz. Представленная версия 2553 — конфигурация 6×2 с мощным двигателем OM 471."
+        },
+        "ka": {
+          "name": "Actros 2553",
+          "description": "Actros Mercedes-Benz-ის ფლაგმანური მძიმე სატვირთო ოჯახია. 2553 ვერსია წარმოადგენს 6×2 კონფიგურაციას მაღალი სიმძლავრის OM 471 ძრავით."
+        },
+        "en": {
+          "name": "Actros 2553",
+          "description": "The Actros is Mercedes-Benz’s flagship heavy truck family. This 2553 example represents a 6×2 long-haul configuration with a high-output OM 471 engine."
+        }
+      },
+      "make_name": "Mercedes-Benz"
+    },
+    {
+      "slug": "renault-trucks-t",
+      "name": "T 480",
+      "vehicle_type": "truck",
+      "generation": "T High / T Range",
+      "model_year_from": 2013,
+      "model_year_to": null,
+      "specs": {
+        "Typical power": "480 hp",
+        "Engine": "13 L inline-six",
+        "Configuration": "4×2 / 6×2",
+        "Use": "Long-haul freight",
+        "Emissions": "Euro VI"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Renault_Trucks_T.jpg?width=1200"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2020_Renault_Trucks_T.jpg",
+      "image_credit": "Calreyn88 · Wikimedia Commons",
+      "image_license": "CC BY-SA 4.0",
+      "description": "Renault Trucks T is designed for European long-distance operations, with a cab focused on motorway comfort and efficient fleet use. Engine ratings vary by year.",
+      "translations": {
+        "ru": {
+          "name": "T 480",
+          "description": "Renault Trucks T предназначен для европейских дальних перевозок. Кабина ориентирована на комфорт на трассе и эффективную работу автопарка; характеристики зависят от года."
+        },
+        "ka": {
+          "name": "T 480",
+          "description": "Renault Trucks T განკუთვნილია ევროპული შორ მანძილზე გადაზიდვებისთვის. კაბინა შექმნილია გზატკეცილზე კომფორტისა და ეფექტური ექსპლუატაციისთვის."
+        },
+        "en": {
+          "name": "T 480",
+          "description": "Renault Trucks T is designed for European long-distance operations, with a cab focused on motorway comfort and efficient fleet use. Engine ratings vary by year."
+        }
+      },
+      "make_name": "Renault Trucks"
+    },
+    {
+      "slug": "iveco-s-way",
+      "name": "S-Way",
+      "vehicle_type": "truck",
+      "generation": "S-Way",
+      "model_year_from": 2019,
+      "model_year_to": null,
+      "specs": {
+        "Typical power": "Up to 570 hp (range-dependent)",
+        "Engine": "Cursor 11 / 13",
+        "Configuration": "4×2 / 6×2 / 6×4",
+        "Use": "Regional and long-haul",
+        "Emissions": "Euro VI"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/IVECO_S-Way.jpg?width=1200"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:IVECO_S-Way.jpg",
+      "image_credit": "WDHOSS · Wikimedia Commons",
+      "image_license": "CC0 1.0",
+      "description": "Iveco’s S-Way range combines a modern cab with multiple engine and axle options for regional and international haulage. Specification depends on market and model year.",
+      "translations": {
+        "ru": {
+          "name": "S-Way",
+          "description": "Линейка Iveco S-Way сочетает современную кабину с разными двигателями и колёсными формулами для региональных и международных перевозок. Спецификация зависит от рынка и года."
+        },
+        "ka": {
+          "name": "S-Way",
+          "description": "Iveco S-Way აერთიანებს თანამედროვე კაბინას და ძრავისა და ღერძების სხვადასხვა ვარიანტს რეგიონული და საერთაშორისო გადაზიდვებისთვის."
+        },
+        "en": {
+          "name": "S-Way",
+          "description": "Iveco’s S-Way range combines a modern cab with multiple engine and axle options for regional and international haulage. Specification depends on market and model year."
+        }
+      },
+      "make_name": "Iveco"
+    },
+    {
+      "slug": "curtainsider-semi-trailer",
+      "name": "Curtainsider / Tautliner",
+      "vehicle_type": "trailer",
+      "generation": "European 3-axle semi-trailer",
+      "model_year_from": 2010,
+      "model_year_to": null,
+      "specs": {
+        "Typical length": "13.6 m",
+        "Axles": "3",
+        "Body": "Sliding curtains / side access",
+        "Use": "Palletised and general cargo",
+        "Typical payload": "Approx. 24–26 t (configuration-dependent)"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Curtainside_trailers_at_Display_UK%2C_Sandbeck_Lane%2C_Wetherby_%2824th_March_2019%29.jpg?width=1200"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/Category:Semi-trailers",
+      "image_credit": "Wikimedia Commons · Curtainside trailers at Display UK",
+      "image_license": "See individual file page for license",
+      "description": "The everyday workhorse for palletised freight. Sliding curtains provide fast side loading while retaining weather protection; check roof, curtain tensioners, floor and rear doors before purchase.",
+      "translations": {
+        "ru": {
+          "name": "Шторный полуприцеп",
+          "description": "Универсальный вариант для паллетных и генеральных грузов. Сдвижные шторы ускоряют боковую погрузку. При покупке проверяйте тент, натяжители, пол и задние двери."
+        },
+        "ka": {
+          "name": "ტენტიანი ნახევრადმისაბმელი",
+          "description": "უნივერსალური ვარიანტი პალეტებისა და ზოგადი ტვირთისთვის. მოძრავი ტენტი ამარტივებს გვერდით დატვირთვას. შეძენამდე შეამოწმეთ ტენტი, იატაკი და კარები."
+        },
+        "en": {
+          "name": "Curtainsider / Tautliner",
+          "description": "The everyday workhorse for palletised freight. Sliding curtains provide fast side loading while retaining weather protection; check roof, curtain tensioners, floor and rear doors before purchase."
+        }
+      },
+      "make_name": "Krone"
+    },
+    {
+      "slug": "schmitz-refrigerated",
+      "name": "Refrigerated semi-trailer",
+      "vehicle_type": "trailer",
+      "generation": "Schmitz Cargobull Cool / S.KO",
+      "model_year_from": 2010,
+      "model_year_to": null,
+      "specs": {
+        "Typical length": "13.4–13.6 m",
+        "Axles": "3",
+        "Body": "Insulated box",
+        "Cooling unit": "Carrier / Thermo King (varies)",
+        "Use": "Food and temperature-controlled cargo"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Schmitz_Cool_%26_Fresh.jpg?width=1200"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Schmitz_Cool_%26_Fresh.jpg",
+      "image_credit": "Midnight Runner · Wikimedia Commons",
+      "image_license": "CC BY-SA 3.0 / GFDL",
+      "description": "Insulated semi-trailer for chilled and frozen goods. Inspect insulation panels, door seals, floor condition, cooling-unit hours and service history; the refrigeration unit is a separate maintenance cost.",
+      "translations": {
+        "ru": {
+          "name": "Рефрижератор Schmitz",
+          "description": "Изотермический полуприцеп для охлаждённых и замороженных грузов. Проверяйте панели, уплотнения дверей, пол, моточасы холодильной установки и сервисную историю."
+        },
+        "ka": {
+          "name": "Schmitz მაცივარი ნახევრადმისაბმელი",
+          "description": "იზოლირებული ნახევრადმისაბმელი გაცივებული და გაყინული ტვირთისთვის. შეამოწმეთ იზოლაცია, კარის რეზინები, იატაკი და სამაცივრე დანადგარის სერვისის ისტორია."
+        },
+        "en": {
+          "name": "Refrigerated semi-trailer",
+          "description": "Insulated semi-trailer for chilled and frozen goods. Inspect insulation panels, door seals, floor condition, cooling-unit hours and service history; the refrigeration unit is a separate maintenance cost."
+        }
+      },
+      "make_name": "Schmitz Cargobull"
+    },
+    {
+      "slug": "tipper-semi-trailer",
+      "name": "Tipper semi-trailer",
+      "vehicle_type": "trailer",
+      "generation": "Aluminium / steel tipper",
+      "model_year_from": 2010,
+      "model_year_to": null,
+      "specs": {
+        "Typical volume": "25–50 m³",
+        "Axles": "3",
+        "Body": "Tipping body",
+        "Use": "Aggregates, grain, bulk materials",
+        "Body material": "Aluminium or steel"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/TipperTrailer.jpg?width=1200"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:TipperTrailer.jpg",
+      "image_credit": "Wikimedia Commons · TipperTrailer.jpg",
+      "image_license": "See file page for license",
+      "description": "Built for bulk materials such as sand, gravel and grain. Check chassis cracks, hydraulic ram and hoses, tailgate locks, floor wear and corrosion; payload depends on tare weight and local limits.",
+      "translations": {
+        "ru": {
+          "name": "Самосвальный полуприцеп",
+          "description": "Для песка, щебня, зерна и других сыпучих грузов. Проверяйте раму, гидроцилиндр и шланги, замки борта, износ пола и коррозию."
+        },
+        "ka": {
+          "name": "თვითმცლელი ნახევრადმისაბმელი",
+          "description": "ქვიშის, ხრეშის, მარცვლეულისა და სხვა ნაყარი ტვირთისთვის. შეამოწმეთ ჩარჩო, ჰიდრავლიკა, უკანა კარი, იატაკი და კოროზია."
+        },
+        "en": {
+          "name": "Tipper semi-trailer",
+          "description": "Built for bulk materials such as sand, gravel and grain. Check chassis cracks, hydraulic ram and hoses, tailgate locks, floor wear and corrosion; payload depends on tare weight and local limits."
+        }
+      },
+      "make_name": "Wielton"
+    },
+    {
+      "slug": "benalu-aluminium-bulk",
+      "name": "Aluminium bulk tipper",
+      "vehicle_type": "trailer",
+      "generation": "Benalu bulk tipper",
+      "model_year_from": 2010,
+      "model_year_to": null,
+      "specs": {
+        "Typical volume": "35–60 m³",
+        "Axles": "3",
+        "Body": "Aluminium half-pipe / box",
+        "Use": "Grain, fertiliser, light bulk cargo",
+        "Benefit": "Lower tare weight"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Benalu_trailer_at_IAA_2016.jpg?width=1200"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Benalu_trailer_at_IAA_2016.jpg",
+      "image_credit": "Spielvogel · Wikimedia Commons",
+      "image_license": "CC0 1.0",
+      "description": "A lightweight bulk trailer concept aimed at maximising legal payload for suitable cargo. Inspect aluminium body seams, floor abrasion, hydraulic system and chassis condition.",
+      "translations": {
+        "ru": {
+          "name": "Алюминиевый самосвал Benalu",
+          "description": "Лёгкий полуприцеп для сыпучих грузов, позволяющий увеличить полезную нагрузку в пределах закона. Проверяйте швы кузова, износ пола, гидравлику и раму."
+        },
+        "ka": {
+          "name": "Benalu ალუმინის თვითმცლელი",
+          "description": "მსუბუქი ნახევრადმისაბმელი ნაყარი ტვირთისთვის, რომელიც ზრდის სასარგებლო დატვირთვას დასაშვებ ფარგლებში. შეამოწმეთ კორპუსი, იატაკი და ჰიდრავლიკა."
+        },
+        "en": {
+          "name": "Aluminium bulk tipper",
+          "description": "A lightweight bulk trailer concept aimed at maximising legal payload for suitable cargo. Inspect aluminium body seams, floor abrasion, hydraulic system and chassis condition."
+        }
+      },
+      "make_name": "Benalu"
+    },
+    {
+      "slug": "goldhofer-low-loader",
+      "name": "Low-loader / low-bed",
+      "vehicle_type": "trailer",
+      "generation": "Goldhofer / Broshuis heavy transport class",
+      "model_year_from": 2010,
+      "model_year_to": null,
+      "specs": {
+        "Axles": "2–6+ (modular options)",
+        "Deck": "Low loading platform",
+        "Use": "Construction machinery and oversized cargo",
+        "Features": "Ramps / extendable deck (model-dependent)"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/0277_2019-06_Goldhofer_STZ-VP_2.jpg?width=1200"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/Category:Semi-trailers",
+      "image_credit": "Wikimedia Commons · Goldhofer STZ-VP",
+      "image_license": "See individual file page for license",
+      "description": "Specialist trailer for excavators, loaders and other heavy equipment. Confirm deck height, axle load ratings, ramp capacity, steering and permits for the intended route.",
+      "translations": {
+        "ru": {
+          "name": "Низкорамный трал",
+          "description": "Специализированный полуприцеп для экскаваторов, погрузчиков и тяжёлой техники. Проверяйте высоту платформы, нагрузки на оси, аппарели, рулевое управление и разрешения на маршрут."
+        },
+        "ka": {
+          "name": "დაბალპლატფორმიანი ტრალი",
+          "description": "სპეციალიზებული ნახევრადმისაბმელი ექსკავატორებისა და მძიმე ტექნიკისთვის. შეამოწმეთ პლატფორმის სიმაღლე, ღერძების დატვირთვა, პანდუსები და მარშრუტის ნებართვები."
+        },
+        "en": {
+          "name": "Low-loader / low-bed",
+          "description": "Specialist trailer for excavators, loaders and other heavy equipment. Confirm deck height, axle load ratings, ramp capacity, steering and permits for the intended route."
+        }
+      },
+      "make_name": "Goldhofer"
+    },
+    {
+      "slug": "tanker-semi-trailer",
+      "name": "Tank semi-trailer",
+      "vehicle_type": "trailer",
+      "generation": "Road tanker",
+      "model_year_from": 2010,
+      "model_year_to": null,
+      "specs": {
+        "Capacity": "20,000–40,000 L (varies)",
+        "Axles": "3",
+        "Tank": "Stainless steel / aluminium / steel",
+        "Use": "Food-grade liquids or fuels (tank-specific)",
+        "Safety": "ADR equipment where applicable"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Tank_semi-trailer_hauling_crude_oil.jpg?width=1200"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/Category:Tank_semi-trailers",
+      "image_credit": "Wikimedia Commons · Tank semi-trailer",
+      "image_license": "See individual file page for license",
+      "description": "Tanker configuration must match the exact liquid and applicable safety rules. Check tank certification, compartments, valves, pump, hoses, ADR equipment and cleaning records.",
+      "translations": {
+        "ru": {
+          "name": "Цистерна-полуприцеп",
+          "description": "Тип цистерны должен соответствовать перевозимой жидкости и требованиям безопасности. Проверяйте сертификаты, секции, клапаны, насос, шланги, ADR-оборудование и документы мойки."
+        },
+        "ka": {
+          "name": "ცისტერნა-ნახევრადმისაბმელი",
+          "description": "ცისტერნის ტიპი უნდა შეესაბამებოდეს გადასაზიდ სითხესა და უსაფრთხოების წესებს. შეამოწმეთ სერტიფიკატები, სარქველები, ტუმბო და ADR აღჭურვილობა."
+        },
+        "en": {
+          "name": "Tank semi-trailer",
+          "description": "Tanker configuration must match the exact liquid and applicable safety rules. Check tank certification, compartments, valves, pump, hoses, ADR equipment and cleaning records."
+        }
+      },
+      "make_name": "Feldbinder"
+    }
+  ],
   "listings": []
 }
