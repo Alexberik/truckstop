@@ -11,10 +11,10 @@ type PurchaseOrder={id:string;status:string;currency:string;expected_at:string|n
 export default function ProcurementActions({lang,suppliers,products,warehouses,orders}:{lang:string;suppliers:Supplier[];products:Product[];warehouses:Warehouse[];orders:PurchaseOrder[]}) {
  const ru=lang==="ru",t=(en:string,ruText:string)=>ru?ruText:en,router=useRouter();
  const [supplierId,setSupplierId]=useState(suppliers[0]?.id||""),[currency,setCurrency]=useState("GEL"),[expectedAt,setExpectedAt]=useState(""),[reference,setReference]=useState(""),[notes,setNotes]=useState("");
- const [lines,setLines]=useState([{productId:products[0]?.id||"",quantity:"1",unitCost:products[0]?.current_unit_cost==null?"":String(products[0].current_unit_cost)}]);
+ const [lines,setLines]=useState([{productId:products[0]?.id||"",quantity:"1",unitCost:products[0]?.current_unit_cost==null||products[0]?.cost_currency!=="GEL"?"":String(products[0].current_unit_cost)}]);
  const [busy,setBusy]=useState(false),[message,setMessage]=useState(""),[error,setError]=useState(false);
  function updateLine(index:number,patch:Partial<(typeof lines)[number]>) { setLines(current=>current.map((line,i)=>i===index?{...line,...patch}:line)); }
- function addLine(){setLines(current=>[...current,{productId:products[0]?.id||"",quantity:"1",unitCost:""}]);}
+ function addLine(){const p=products[0];setLines(current=>[...current,{productId:p?.id||"",quantity:"1",unitCost:p?.current_unit_cost!=null&&p.cost_currency===currency?String(p.current_unit_cost):""}]);}
  async function createOrder(event:React.FormEvent<HTMLFormElement>){
   event.preventDefault();setBusy(true);setMessage("");setError(false);
   try{
@@ -33,13 +33,13 @@ export default function ProcurementActions({lang,suppliers,products,warehouses,o
    {suppliers.length===0||products.length===0?<p className="notice">{t("Add at least one supplier and make sure products are loaded before creating an order.","Сначала добавьте поставщика и убедитесь, что каталог товаров загружен.")}</p>:
    <form className="adjustment-form" onSubmit={createOrder}>
     <label>{t("Supplier","Поставщик")}<select className="input" value={supplierId} onChange={e=>setSupplierId(e.target.value)} required>{suppliers.map(s=><option key={s.id} value={s.id}>{s.name}</option>)}</select></label>
-    <label>{t("Currency","Валюта")}<select className="input" value={currency} onChange={e=>setCurrency(e.target.value)}><option>GEL</option><option>USD</option><option>EUR</option></select></label>
+    <label>{t("Currency","Валюта")}<select className="input" value={currency} onChange={e=>{const next=e.target.value;setCurrency(next);setLines(current=>current.map(line=>{const p=products.find(x=>x.id===line.productId);return {...line,unitCost:p?.current_unit_cost!=null&&p.cost_currency===next?String(p.current_unit_cost):""};}));}}><option>GEL</option><option>USD</option><option>EUR</option></select></label>
     <label>{t("Expected delivery","Ожидаемая поставка")}<input className="input" type="date" value={expectedAt} onChange={e=>setExpectedAt(e.target.value)}/></label>
     <label>{t("Supplier reference","Номер заказа поставщика")}<input className="input" value={reference} onChange={e=>setReference(e.target.value)} maxLength={160}/></label>
     <div className="procurement-lines">
      <div className="procurement-lines-heading"><strong>{t("Order items","Позиции заказа")}</strong><button className="pill" type="button" onClick={addLine}>{t("+ Add line","+ Добавить позицию")}</button></div>
      {lines.map((line,index)=><div className="procurement-line" key={index}>
-      <label>{t("Product","Товар")}<select className="input" value={line.productId} onChange={e=>{const p=products.find(x=>x.id===e.target.value);updateLine(index,{productId:e.target.value,unitCost:p?.current_unit_cost==null?"":String(p.current_unit_cost)});}} required>{products.map(p=><option key={p.id} value={p.id}>{p.sku} — {p.name}</option>)}</select></label>
+      <label>{t("Product","Товар")}<select className="input" value={line.productId} onChange={e=>{const p=products.find(x=>x.id===e.target.value);updateLine(index,{productId:e.target.value,unitCost:p?.current_unit_cost!=null&&p.cost_currency===currency?String(p.current_unit_cost):""});}} required>{products.map(p=><option key={p.id} value={p.id}>{p.sku} — {p.name}</option>)}</select></label>
       <label>{t("Quantity","Количество")}<input className="input" type="number" min="1" max="100000" step="1" value={line.quantity} onChange={e=>updateLine(index,{quantity:e.target.value})} required/></label>
       <label>{t("Unit cost","Закупочная цена")}<input className="input" type="number" min="0" step="0.0001" value={line.unitCost} onChange={e=>updateLine(index,{unitCost:e.target.value})} required/></label>
       <button className="pill remove-line" type="button" disabled={lines.length===1} onClick={()=>setLines(current=>current.filter((_,i)=>i!==index))}>{t("Remove","Удалить")}</button>
