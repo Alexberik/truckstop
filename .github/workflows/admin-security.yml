@@ -9,6 +9,7 @@ on:
     branches:
       - "feature/security-product-images-procurement"
       - "feature/inbox-whatsapp-integration"
+      - "feature/truckstop-platform-v2"
     paths:
       - "admin/**"
       - ".github/workflows/admin-security.yml"
