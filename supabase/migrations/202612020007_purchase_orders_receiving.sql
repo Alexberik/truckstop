@@ -77,10 +77,10 @@ begin
   if not exists (select 1 from public.suppliers where id = p_supplier_id) then
     raise exception 'supplier_not_found';
   end if;
-  if p_currency not in ('GEL','USD','EUR') then
+  if p_currency is null or p_currency not in ('GEL','USD','EUR') then
     raise exception 'invalid_currency';
   end if;
-  if jsonb_typeof(p_items) <> 'array' or jsonb_array_length(p_items) < 1
+  if p_items is null or jsonb_typeof(p_items) is distinct from 'array' or jsonb_array_length(p_items) < 1
      or jsonb_array_length(p_items) > 100 then
     raise exception 'purchase_order_requires_1_to_100_items';
   end if;
@@ -215,8 +215,7 @@ begin
       raise exception 'received_quantity_exceeds_remaining';
     end if;
     if v_po_item.current_unit_cost is not null
-       and v_po_item.cost_currency is not null
-       and v_po_item.cost_currency <> v_po.currency then
+       and v_po_item.cost_currency is distinct from v_po.currency then
       raise exception 'product_cost_currency_mismatch';
     end if;
 
