@@ -1,1 +1,173 @@
-(function(){const canonical=document.querySelector('link[rel="canonical"]');const path=canonical?new URL(canonical.href).pathname:"/truckstop/";const bits=path.split("/").filter(Boolean);const prefix="/"+(bits[0]||"truckstop");const lang=bits.includes("ru")?"ru":bits.includes("ka")?"ka":"en";const url=name=>location.origin+prefix+"/data/"+name+".json";function card(title,meta,description,image){const a=document.createElement("article");a.className="listing-card";a.dataset.search=[title,meta,description].filter(Boolean).join(" ").toLowerCase();if(image&&/^https:\/\//i.test(image)){const img=document.createElement("img");img.src=image;img.alt=title;img.loading="lazy";a.appendChild(img);}const h=document.createElement("h3");h.textContent=title||"TRUCK STOP";a.appendChild(h);const m=document.createElement("p");m.className="muted";m.textContent=meta||"";a.appendChild(m);if(description){const p=document.createElement("p");p.textContent=description;a.appendChild(p);}return a;}function val(x,k){return x?.translations?.[lang]?.[k]||x?.translations?.en?.[k]||x?.[k]||"";}async function load(name,selector,kind){const target=document.querySelector(selector);if(!target)return;try{const r=await fetch(url(name),{cache:"no-store"});if(!r.ok)throw 0;const data=await r.json();const rows=(data[kind]||[]).filter(x=>x.status==="published"&&(!x.expires_at||new Date(x.expires_at)>new Date()));if(!rows.length)return;target.innerHTML="";const empty=target.parentElement.querySelector(".empty");if(empty)empty.hidden=true;rows.forEach(x=>{let title=val(x,"title")||[x.make_name,x.model_name].filter(Boolean).join(" ");let meta=kind==="listings"?[x.year,x.city,x.price_amount?x.price_amount+" "+x.price_currency:null].filter(Boolean).join(" · "):[x.country,x.city,x.salary_min||x.salary_max?[x.salary_min,x.salary_max].filter(Boolean).join("–")+" "+(x.salary_currency||"")+"/"+(x.pay_period||"month"):"Salary on request"].filter(Boolean).join(" · ");const item=card(title,meta,val(x,"description"),x.image_urls?.[0]||"");if(kind==="listings"){item.dataset.vehicleType=x.vehicle_type||"";item.dataset.make=x.make_name||"";item.dataset.city=x.city||"";}else{item.dataset.country=x.country||"";}target.appendChild(item);});if(kind==="jobs"){const search=document.querySelector("[data-job-search]"),country=document.querySelector("[data-job-country]");const filter=()=>{target.querySelectorAll(".listing-card").forEach(card=>{const okText=!search||card.dataset.search.includes(search.value.toLowerCase());const okCountry=!country||!country.value||card.dataset.country===country.value;card.hidden=!(okText&&okCountry);});};search?.addEventListener("input",filter);country?.addEventListener("change",filter);}if(kind==="listings"){const type=document.querySelector("[data-filter-type]"),make=document.querySelector("[data-filter-make]"),city=document.querySelector("[data-filter-city]");const filter=()=>target.querySelectorAll(".listing-card").forEach(card=>{card.hidden=!!((type?.value&&card.dataset.vehicleType!==type.value)||(make?.value&&card.dataset.make!==make.value)||(city?.value&&card.dataset.city!==city.value));});[type,make,city].forEach(x=>x?.addEventListener("change",filter));}}catch(e){console.warn("TRUCK STOP public content feed unavailable.");}}async function loadModels(){const target=document.querySelector("[data-vehicle-models]");if(!target)return;try{const r=await fetch(url("vehicles"),{cache:"no-store"});if(!r.ok)throw 0;const data=await r.json();(data.models||[]).forEach(x=>{const make=x.vehicle_makes?.name||"";const title=[make,x.name].filter(Boolean).join(" ");const years=[x.model_year_from,x.model_year_to].filter(Boolean).join("–");const spec=Object.entries(x.specs||{}).slice(0,4).map(([k,v])=>k+": "+String(v)).join(" · ");const meta=[x.vehicle_type,years,x.generation,spec].filter(Boolean).join(" · ");target.appendChild(card(title,meta,x.description,x.image_urls?.[0]||""));});}catch(e){console.warn("Vehicle model catalogue unavailable.");}}loadModels();async function loadArticles(){const target=document.querySelector("[data-hub-articles]");if(!target)return;try{const r=await fetch(url("hub"),{cache:"no-store"});if(!r.ok)throw 0;const data=await r.json();(data.articles||[]).filter(x=>x.status==="published").forEach(x=>target.appendChild(card(x.translations?.[lang]?.title||x.title,x.category,x.translations?.[lang]?.excerpt||x.excerpt,x.cover_image_url||"")));}catch(e){console.warn("Hub articles unavailable.");}}loadArticles();load("vehicles","[data-vehicle-listings]","listings");load("jobs","[data-job-listings]","jobs");})();
+(function () {
+  const canonical = document.querySelector('link[rel="canonical"]');
+  const pagePath = canonical ? new URL(canonical.href).pathname : "/truckstop/";
+  const pathParts = pagePath.split("/").filter(Boolean);
+  const basePath = "/" + (pathParts[0] || "truckstop");
+  const language = pathParts.includes("ru") ? "ru" : pathParts.includes("ka") ? "ka" : "en";
+  const feedUrl = (name) => location.origin + basePath + "/data/" + name + ".json";
+  const safeExternalUrl = (value) => {
+    try { const u = new URL(value); return u.protocol === "https:" ? u.href : ""; }
+    catch { return ""; }
+  };
+  const translated = (item, field) =>
+    item?.translations?.[language]?.[field] ||
+    item?.translations?.en?.[field] ||
+    item?.[field] || "";
+
+  function makeCard(title, meta, description, imageUrl) {
+    const article = document.createElement("article");
+    article.className = "listing-card";
+    article.dataset.search = [title, meta, description].filter(Boolean).join(" ").toLowerCase();
+    const image = safeExternalUrl(imageUrl);
+    if (image) {
+      const img = document.createElement("img");
+      img.src = image; img.alt = title || "TRUCK STOP"; img.loading = "lazy";
+      article.appendChild(img);
+    }
+    const heading = document.createElement("h3");
+    heading.textContent = title || "TRUCK STOP";
+    article.appendChild(heading);
+    const metadata = document.createElement("p");
+    metadata.className = "muted"; metadata.textContent = meta || "";
+    article.appendChild(metadata);
+    if (description) {
+      const paragraph = document.createElement("p");
+      paragraph.textContent = description;
+      article.appendChild(paragraph);
+    }
+    return article;
+  }
+
+  function addAction(card, url, label) {
+    const safeUrl = safeExternalUrl(url);
+    if (!safeUrl) return;
+    const link = document.createElement("a");
+    link.className = "btn ghost"; link.href = safeUrl;
+    link.target = "_blank"; link.rel = "noopener noreferrer";
+    link.textContent = label;
+    card.appendChild(link);
+  }
+
+  async function fetchFeed(name) {
+    const response = await fetch(feedUrl(name), { cache: "no-store" });
+    if (!response.ok) throw new Error("Feed unavailable: " + name);
+    return response.json();
+  }
+
+  async function loadListings(name, selector, collection) {
+    const target = document.querySelector(selector);
+    if (!target) return;
+    try {
+      const data = await fetchFeed(name);
+      const rows = (data[collection] || []).filter((item) =>
+        item.status === "published" &&
+        (!item.expires_at || new Date(item.expires_at).getTime() > Date.now())
+      );
+      if (!rows.length) return;
+      target.replaceChildren();
+      const empty = target.parentElement.querySelector(".empty");
+      if (empty) empty.hidden = true;
+
+      rows.forEach((item) => {
+        const title = translated(item, "title") ||
+          [item.make_name, item.model_name].filter(Boolean).join(" ");
+        const salary = item.salary_min || item.salary_max
+          ? [item.salary_min, item.salary_max].filter(Boolean).join("–") +
+            " " + (item.salary_currency || "") + "/" + (item.pay_period || "month")
+          : "Salary on request";
+        const meta = collection === "listings"
+          ? [item.year, item.city, item.price_amount ? item.price_amount + " " + item.price_currency : null].filter(Boolean).join(" · ")
+          : [item.country, item.city, salary].filter(Boolean).join(" · ");
+        const card = makeCard(title, meta, translated(item, "description"), item.image_urls?.[0]);
+        if (collection === "listings") {
+          card.dataset.vehicleType = item.vehicle_type || "";
+          card.dataset.make = item.make_name || "";
+          card.dataset.city = item.city || "";
+          addAction(card, "https://wa.me/995511493394?text=" + encodeURIComponent("Hello TRUCK STOP, I am interested in " + title), "Contact TRUCK STOP");
+        } else {
+          card.dataset.country = item.country || "";
+          addAction(card, item.source_url, "View vacancy");
+        }
+        target.appendChild(card);
+      });
+
+      if (collection === "jobs") {
+        const search = document.querySelector("[data-job-search]");
+        const country = document.querySelector("[data-job-country]");
+        const filter = () => target.querySelectorAll(".listing-card").forEach((card) => {
+          const matchesText = !search || card.dataset.search.includes(search.value.toLowerCase());
+          const matchesCountry = !country || !country.value || card.dataset.country === country.value;
+          card.hidden = !(matchesText && matchesCountry);
+        });
+        search?.addEventListener("input", filter);
+        country?.addEventListener("change", filter);
+      }
+
+      if (collection === "listings") {
+        const type = document.querySelector("[data-filter-type]");
+        const make = document.querySelector("[data-filter-make]");
+        const city = document.querySelector("[data-filter-city]");
+        const filter = () => target.querySelectorAll(".listing-card").forEach((card) => {
+          card.hidden = !!(
+            (type?.value && card.dataset.vehicleType !== type.value) ||
+            (make?.value && card.dataset.make !== make.value) ||
+            (city?.value && card.dataset.city !== city.value)
+          );
+        });
+        [type, make, city].forEach((control) => control?.addEventListener("change", filter));
+      }
+    } catch (error) {
+      console.warn("TRUCK STOP public content feed unavailable.", error);
+    }
+  }
+
+  async function loadModels() {
+    const target = document.querySelector("[data-vehicle-models]");
+    if (!target) return;
+    try {
+      const data = await fetchFeed("vehicles");
+      (data.models || []).filter((item) => item.is_published).forEach((item) => {
+        const make = item.vehicle_makes?.name || "";
+        const title = [make, translated(item, "name") || item.name].filter(Boolean).join(" ");
+        const years = [item.model_year_from, item.model_year_to].filter(Boolean).join("–");
+        const specs = Object.entries(item.specs || {}).slice(0, 4)
+          .map(([key, value]) => key + ": " + String(value)).join(" · ");
+        const meta = [item.vehicle_type, years, item.generation, specs].filter(Boolean).join(" · ");
+        target.appendChild(makeCard(title, meta, translated(item, "description"), item.image_urls?.[0]));
+      });
+    } catch (error) {
+      console.warn("Vehicle model catalogue unavailable.", error);
+    }
+  }
+
+  async function loadArticles() {
+    const target = document.querySelector("[data-hub-articles]");
+    if (!target) return;
+    try {
+      const data = await fetchFeed("hub");
+      (data.articles || []).filter((item) => item.status === "published").forEach((item) => {
+        const title = translated(item, "title") || item.title;
+        const card = makeCard(title, item.category, translated(item, "excerpt") || item.excerpt, item.cover_image_url);
+        const body = translated(item, "body") || item.body;
+        if (body) {
+          const details = document.createElement("details");
+          const summary = document.createElement("summary");
+          summary.textContent = language === "ru" ? "Читать материал" : language === "ka" ? "მასალის წაკითხვა" : "Read guide";
+          const content = document.createElement("p");
+          content.textContent = body;
+          details.append(summary, content);
+          card.appendChild(details);
+        }
+        (item.source_urls || []).forEach((source, index) => addAction(card, source, "Source " + (index + 1)));
+        target.appendChild(card);
+      });
+    } catch (error) {
+      console.warn("Hub articles unavailable.", error);
+    }
+  }
+
+  loadModels();
+  loadArticles();
+  loadListings("vehicles", "[data-vehicle-listings]", "listings");
+  loadListings("jobs", "[data-job-listings]", "jobs");
+})();
