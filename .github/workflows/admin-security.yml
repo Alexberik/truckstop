@@ -8,6 +8,7 @@ on:
   push:
     branches:
       - "feature/security-product-images-procurement"
+      - "feature/inbox-whatsapp-integration"
     paths:
       - "admin/**"
       - ".github/workflows/admin-security.yml"
