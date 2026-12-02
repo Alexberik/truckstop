@@ -39,7 +39,8 @@ export async function POST(request: NextRequest, { params }: { params: Promise<{
     .select("created_at").eq("conversation_id", id).eq("direction", "inbound")
     .order("created_at", { ascending: false }).limit(1).maybeSingle();
   if (inboundError) return NextResponse.json({ error: inboundError.message }, { status: 409 });
-  if (!lastInbound || Date.now() - new Date(lastInbound.created_at).getTime() > 24 * 60 * 60 * 1000)
+  const inboundAge = lastInbound ? Date.now() - new Date(lastInbound.created_at).getTime() : Number.POSITIVE_INFINITY;
+  if (!lastInbound || inboundAge < 0 || inboundAge > 24 * 60 * 60 * 1000)
     return NextResponse.json({ error: "The 24-hour customer-service window has expired. Send an approved WhatsApp template instead; template sending is not enabled yet." }, { status: 409 });
 
   const pending = await supabase.from("messages").insert({
