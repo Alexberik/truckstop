@@ -13,6 +13,7 @@ type Product = {
   sale_currency: string | null;
   min_stock: number | null;
   voltage: string | null;
+  storefront_stock_status: string | null;
   public_visible: boolean | null;
   product_translations: { language: string; name: string | null }[] | null;
 };
@@ -32,7 +33,7 @@ export default async function ProductsPage() {
   }
 
   const { data, error } = await supabase.from("products")
-    .select("id,sku,status,sale_price,sale_currency,min_stock,voltage,public_visible,product_translations(language,name)")
+    .select("id,sku,status,sale_price,sale_currency,min_stock,voltage,storefront_stock_status,public_visible,product_translations(language,name)")
     .order("sku", { ascending: true }).limit(500);
   const products = (data || []) as Product[];
 
