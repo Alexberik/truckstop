@@ -1,68 +1,121 @@
 import { redirect } from "next/navigation";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
+import AdminNav from "@/components/admin-nav";
 
 export const dynamic = "force-dynamic";
 
-export default async function DashboardPage() {
-  let supabase;
-  try {
-    supabase = await createSupabaseServerClient();
-  } catch {
-    return <main className="shell"><h1>Truck Stop Admin</h1><p className="muted">Supabase environment variables are not configured in Vercel.</p></main>;
-  }
+type Props = { searchParams: Promise<{ lang?: string }> };
 
-  const { data: { user }, error: authError } = await supabase.auth.getUser();
-  if (!user) {
-    if (authError) return <main className="shell"><h1>Session verification failed</h1><p className="muted">Supabase could not verify this session. Please sign in again.</p><p className="muted">Auth error: {authError.code || "unknown"} — {authError.message}</p></main>;
-    redirect("/login");
-  }
+export default async function DashboardPage({ searchParams }: Props) {
+  const { lang: requestedLang } = await searchParams;
+  const lang = requestedLang === "ru" ? "ru" : "en";
+  const ru = lang === "ru";
+  const supabase = await createSupabaseServerClient();
+  const { data: { user } } = await supabase.auth.getUser();
+  if (!user) redirect("/login");
 
-  const { data: profile, error: profileError } = await supabase.from("user_profiles").select("display_name,is_owner").eq("id", user.id).maybeSingle();
+  const { data: profile, error: profileError } = await supabase
+    .from("user_profiles").select("display_name,is_owner").eq("id", user.id).maybeSingle();
+
   if (profileError || !profile?.is_owner) {
-    return <main className="shell"><div className="topbar"><div className="brand">TRUCK <span>STOP</span></div><span className="pill">Owner check failed</span></div><div className="panel"><h1>Could not verify owner access</h1><p className="muted">{profileError ? `Supabase profile query error (${profileError.code || "unknown"}): ${profileError.message}` : "No owner profile was found for this signed-in account."}</p><p className="muted">Diagnostic: <a href="/api/auth/diagnostics">/api/auth/diagnostics</a></p></div></main>;
+    return <main className="shell">
+      <AdminNav lang={lang} active="overview" />
+      <section className="panel">
+        <h1>{ru ? "Не удалось подтвердить доступ владельца" : "Could not verify owner access"}</h1>
+        <p className="muted">{profileError?.message || (ru ? "Для этой учётной записи не найден профиль владельца." : "No owner profile was found for this account.")}</p>
+        <a className="pill" href="/api/auth/diagnostics">Diagnostics</a>
+      </section>
+    </main>;
   }
 
-  const [productsResult, activeResult, ordersResult, approvalsResult, recentResult] = await Promise.all([
-    supabase.from("products").select("*", { count: "exact", head: true }),
-    supabase.from("products").select("*", { count: "exact", head: true }).eq("status", "active"),
-    supabase.from("orders").select("*", { count: "exact", head: true }),
-    supabase.from("ai_action_proposals").select("*", { count: "exact", head: true }).eq("status", "pending"),
+  const [products, activeProducts, orders, approvals, conversations, suppliers, recentOrders] = await Promise.all([
+    supabase.from("products").select("id", { count: "exact", head: true }),
+    supabase.from("products").select("id", { count: "exact", head: true }).eq("status", "active"),
+    supabase.from("orders").select("id", { count: "exact", head: true }),
+    supabase.from("ai_action_proposals").select("id", { count: "exact", head: true }).eq("status", "pending"),
+    supabase.from("conversations").select("id", { count: "exact", head: true }).neq("status", "closed"),
+    supabase.from("suppliers").select("id", { count: "exact", head: true }),
     supabase.from("orders").select("order_number,status,total,currency,created_at").order("created_at", { ascending: false }).limit(6)
   ]);
 
-  const dataErrors = [
-    productsResult.error && `Products: ${productsResult.error.code || "error"} — ${productsResult.error.message}`,
-    activeResult.error && `Active products: ${activeResult.error.code || "error"} — ${activeResult.error.message}`,
-    ordersResult.error && `Orders: ${ordersResult.error.code || "error"} — ${ordersResult.error.message}`,
-    approvalsResult.error && `AI approvals: ${approvalsResult.error.code || "error"} — ${approvalsResult.error.message}`,
-    recentResult.error && `Recent orders: ${recentResult.error.code || "error"} — ${recentResult.error.message}`
+  const errors = [
+    products.error && `Products: ${products.error.message}`,
+    activeProducts.error && `Active products: ${activeProducts.error.message}`,
+    orders.error && `Orders: ${orders.error.message}`,
+    approvals.error && `AI approvals: ${approvals.error.message}`,
+    conversations.error && `Conversations: ${conversations.error.message}`,
+    suppliers.error && `Suppliers: ${suppliers.error.message}`,
+    recentOrders.error && `Recent orders: ${recentOrders.error.message}`
   ].filter(Boolean) as string[];
 
+  const metrics = [
+    [ru ? "Всего товаров" : "Products in catalog", products],
+    [ru ? "Активных товаров" : "Active products", activeProducts],
+    [ru ? "Заказов" : "Orders recorded", orders],
+    [ru ? "Ожидают подтверждения AI" : "AI approvals pending", approvals],
+    [ru ? "Открытых диалогов" : "Open conversations", conversations],
+    [ru ? "Поставщиков" : "Suppliers", suppliers]
+  ] as const;
+
+  const modules = [
+    ["/dashboard/products", ru ? "Каталог товаров" : "Product catalog", ru ? "67 карточек, цены, статусы и видимость на витрине" : "Products, prices, status and storefront visibility"],
+    ["/dashboard/inventory", ru ? "Склад и остатки" : "Inventory control", ru ? "Остатки, резервы и движения" : "Stock balances, reservations and movements"],
+    ["/dashboard/inbox", ru ? "Сообщения клиентов" : "Customer inbox", ru ? "Входящие диалоги и история сообщений" : "Customer conversations and message history"],
+    ["/dashboard/procurement", ru ? "Закупки и цены" : "Procurement & pricing", ru ? "Поставщики, закупки и себестоимость" : "Suppliers, purchase orders and unit costs"]
+  ];
+
   return <main className="shell">
-    <header className="topbar"><div><div className="eyebrow">Owner control center</div><div className="brand">TRUCK <span>STOP</span> <small className="muted" style={{fontSize:13,fontWeight:400}}>AI BUSINESS OS</small></div></div><div style={{display:"flex",gap:10,alignItems:"center",flexWrap:"wrap"}}><a className="pill" href="/dashboard/products">Products catalog</a><span className="pill">{profile.display_name || "Owner"}</span></div></header>
-    <h1 style={{fontFamily:"Space Grotesk",fontSize:30}}>Business overview</h1>
-    <p className="muted">Your operations, inventory and customer activity in one place.</p>
-    {dataErrors.length > 0 && <section className="panel" style={{marginTop:20,borderColor:"#b7791f"}}><strong>Some database queries failed</strong><p className="muted">Numbers below are not treated as zero when the database query fails. Apply the owner read-access migration in Supabase, then refresh this page.</p><ul>{dataErrors.map((e,i)=><li key={i} style={{fontSize:13,marginTop:6}}>{e}</li>)}</ul></section>}
-    <section className="grid" style={{marginTop:24}}>
-      <Metric label="Products in catalog" value={productsResult.error ? "Error" : productsResult.count ?? 0}/>
-      <Metric label="Active products" value={activeResult.error ? "Error" : activeResult.count ?? 0}/>
-      <Metric label="Orders recorded" value={ordersResult.error ? "Error" : ordersResult.count ?? 0}/>
-      <Metric label="AI approvals pending" value={approvalsResult.error ? "Error" : approvalsResult.count ?? 0}/>
+    <AdminNav lang={lang} active="overview" />
+    <div className="page-heading">
+      <div>
+        <div className="eyebrow">{ru ? "ПАНЕЛЬ ВЛАДЕЛЬЦА" : "OWNER CONTROL CENTER"}</div>
+        <h1>{ru ? "Обзор бизнеса" : "Business overview"}</h1>
+        <p className="muted">{ru ? `Добро пожаловать, ${profile.display_name || "владелец"}. Основные показатели и рабочие разделы магазина.` : `Welcome, ${profile.display_name || "Owner"}. Store performance and operational workspaces.`}</p>
+      </div>
+      <span className="pill">{ru ? "Доступ владельца" : "Owner access"}</span>
+    </div>
+
+    {errors.length > 0 && <section className="panel data-warning" style={{ marginTop: 20 }}>
+      <strong>{ru ? "Некоторые данные не удалось загрузить" : "Some dashboard data could not be loaded"}</strong>
+      <p className="muted">{ru ? "Ошибка запроса не маскируется нулевым значением. Проверьте доступы Supabase." : "Query errors are shown instead of being silently treated as zero. Check Supabase access."}</p>
+      <ul>{errors.map((error, index) => <li key={index}>{error}</li>)}</ul>
+    </section>}
+
+    <h2 className="section-title">{ru ? "Ключевые показатели" : "Key metrics"}</h2>
+    <section className="grid">
+      {metrics.map(([label, result]) => <Metric key={label} label={label} value={result.error ? (ru ? "Ошибка" : "Error") : result.count ?? 0} />)}
     </section>
-    <h2 className="section-title">Recent orders</h2>
-    <section className="panel" style={{overflowX:"auto"}}>
-      <table className="table"><thead><tr><th>Order</th><th>Status</th><th>Total</th><th>Created</th></tr></thead><tbody>
-      {(recentResult.data ?? []).map((order:any)=><tr key={order.order_number}><td>#{order.order_number}</td><td><span className="pill">{order.status}</span></td><td>{Number(order.total).toFixed(2)} {order.currency}</td><td>{new Date(order.created_at).toLocaleString()}</td></tr>)}
-      {recentResult.error && <tr><td colSpan={4} className="muted">Could not load orders: {recentResult.error.message}</td></tr>}
-      {!recentResult.error && (recentResult.data ?? []).length===0 && <tr><td colSpan={4} className="muted">No orders have been recorded yet.</td></tr>}
+
+    <h2 className="section-title">{ru ? "Рабочие разделы" : "Operations"}</h2>
+    <section className="grid module-grid">
+      {modules.map(([href, title, description]) => <a className="panel module-card" href={href + "?lang=" + lang} key={href}>
+        <strong>{title}</strong><p className="muted">{description}</p>
+        <span className="module-link">{ru ? "Открыть раздел" : "Open module"} →</span>
+      </a>)}
+    </section>
+
+    <h2 className="section-title">{ru ? "Последние заказы" : "Recent orders"}</h2>
+    <section className="panel table-wrap">
+      <table className="table"><thead><tr>
+        <th>{ru ? "Заказ" : "Order"}</th><th>{ru ? "Статус" : "Status"}</th>
+        <th>{ru ? "Сумма" : "Total"}</th><th>{ru ? "Создан" : "Created"}</th>
+      </tr></thead><tbody>
+        {(recentOrders.data ?? []).map((order: any) => <tr key={order.order_number}>
+          <td>#{order.order_number}</td><td><span className="pill">{order.status}</span></td>
+          <td>{Number(order.total).toFixed(2)} {order.currency}</td>
+          <td>{new Date(order.created_at).toLocaleString(ru ? "ru-RU" : "en-GB")}</td>
+        </tr>)}
+        {recentOrders.error && <tr><td colSpan={4} className="muted">{ru ? "Ошибка загрузки заказов" : "Could not load orders"}: {recentOrders.error.message}</td></tr>}
+        {!recentOrders.error && (recentOrders.data ?? []).length === 0 && <tr><td colSpan={4} className="muted">{ru ? "Заказов пока нет." : "No orders have been recorded yet."}</td></tr>}
       </tbody></table>
     </section>
-    <h2 className="section-title">Next modules</h2>
-    <section className="grid"><a className="panel" href="/dashboard/products"><strong>Products catalog</strong><p style={{fontSize:13,color:"#8bd6a8"}}>Available now · Search, filter and edit product fields</p></a>{["Inventory control","Customer inbox","Procurement & pricing"].map(x=><div className="panel" key={x}><strong>{x}</strong><p className="muted" style={{fontSize:13}}>Not deployed yet · Next module</p></div>)}</section>
-    <form action="/api/auth/signout" method="post" style={{marginTop:24}}><button className="button" type="submit">Sign out</button></form>
+
+    <form action="/api/auth/signout" method="post" style={{ marginTop: 24 }}>
+      <button className="button" type="submit">{ru ? "Выйти из аккаунта" : "Sign out"}</button>
+    </form>
   </main>;
 }
 
-function Metric({label,value}:{label:string,value:number|string}) {
-  return <div className="panel"><div className="muted" style={{fontSize:13}}>{label}</div><div className="metric">{typeof value === "number" ? value.toLocaleString() : value}</div></div>;
+function Metric({ label, value }: { label: string; value: number | string }) {
+  return <div className="panel"><div className="muted metric-label">{label}</div><div className="metric">{typeof value === "number" ? value.toLocaleString() : value}</div></div>;
 }
