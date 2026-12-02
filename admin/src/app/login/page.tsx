@@ -1,6 +1,6 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { createSupabaseBrowserClient } from "@/lib/supabase/browser";
 
@@ -8,12 +8,16 @@ const EMAIL_KEY = "truck-stop-admin-email";
 
 export default function LoginPage() {
   const router = useRouter();
-  const [email,setEmail] = useState(() => typeof window === "undefined" ? "" : window.localStorage.getItem(EMAIL_KEY) || "");
+  const [email,setEmail] = useState("");
   const [password,setPassword] = useState("");
   const [remember,setRemember] = useState(true);
   const [showPassword,setShowPassword] = useState(false);
   const [error,setError] = useState("");
   const [busy,setBusy] = useState(false);
+
+  useEffect(() => {
+    setEmail(window.localStorage.getItem(EMAIL_KEY) || "");
+  }, []);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -43,6 +47,6 @@ export default function LoginPage() {
       {error && <p role="alert" style={{color:"#ff9b83",fontSize:13}}>{error}</p>}
       <button className="button" disabled={busy}>{busy ? "Signing in…" : "Sign in"}</button>
     </form>
-    <p className="muted" style={{fontSize:12,marginTop:22}}>Your password is never saved by this form. Supabase keeps the authenticated session in secure browser cookies so you stay signed in until the session expires or you sign out. Public registration is disabled.</p>
+    <p className="muted" style={{fontSize:12,marginTop:22}}>The email can be remembered on this device; your password is never stored by the app. Supabase persists the signed-in session in browser cookies, so you normally stay signed in until the session expires or you sign out. Public registration is disabled.</p>
   </main>;
 }
