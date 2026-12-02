@@ -1,5 +1,5 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useMemo, useState, type CSSProperties } from "react";
 import { useRouter } from "next/navigation";
 type Product={id:string;sku:string;status:string|null;sale_price:number|string|null;sale_currency:string|null;min_stock:number|null;voltage:string|null;public_visible:boolean|null;product_translations:{language:string;name:string|null}[]|null};
 type Draft={sale_price:string;sale_currency:string;status:string;voltage:string;min_stock:string;public_visible:boolean};
@@ -13,7 +13,7 @@ export default function ProductsTable({products}:{products:Product[]}) {
   const response=await fetch("/api/admin/products/"+encodeURIComponent(id),{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify({sale_price:draft.sale_price.trim()===""?null:Number(draft.sale_price),sale_currency:draft.sale_currency.trim().toUpperCase(),status:draft.status,voltage:draft.voltage.trim()||null,min_stock:draft.min_stock.trim()===""?null:Number(draft.min_stock),public_visible:draft.public_visible})});
   const result=await response.json();if(!response.ok)throw new Error(result.error||"Product update failed.");setEditing(null);setDraft(null);setMessage("Product saved.");router.refresh();
  }catch(e){setMessage(e instanceof Error?e.message:"Product update failed.");}finally{setSaving(false);}}
- const field=(value:string,onChange:(v:string)=>void,aria:string,type="text",style:React.CSSProperties={})=><input className="input compact-input" style={style} type={type} aria-label={aria} value={value} onChange={e=>onChange(e.target.value)}/>;
+ const field=(value:string,onChange:(v:string)=>void,aria:string,type: "text" | "number" = "text",style:CSSProperties={})=><input className="input compact-input" style={style} type={type} aria-label={aria} value={value} onChange={e=>onChange(e.target.value)}/>;
  return <>
  <div className="filters"><input className="input search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search SKU, product name or voltage…" aria-label="Search products"/>
  <select className="input filter-select" value={status} onChange={e=>setStatus(e.target.value)} aria-label="Filter by status"><option value="all">All statuses</option>{statuses.map(s=><option key={s} value={s}>{s}</option>)}</select>
