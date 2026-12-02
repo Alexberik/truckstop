@@ -47,6 +47,8 @@ create unique index if not exists inventory_movements_idempotency_key_uidx
 create unique index if not exists inventory_balances_product_warehouse_uidx
   on public.inventory_balances(product_id, warehouse_id);
 
+create unique index if not exists warehouses_name_uidx on public.warehouses(name);
+
 insert into public.warehouses(name)
 values ('Main warehouse')
 on conflict (name) do nothing;
