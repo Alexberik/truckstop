@@ -292,7 +292,7 @@ insert into public.product_translations (product_id, language, name, description
 on conflict (product_id, language) do nothing;
 
 insert into public.product_compatibility (product_id, brand_id, model)
-select p.id, b.id, null from public.products p join (values
+select p.id, b.id, '*' from public.products p join (values
 ('32_daf106_floor_mats', 'DAF'),
 ('16_kovrik', 'MAN'),
 ('42_man_floor_mats', 'MAN'),
