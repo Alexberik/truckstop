@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "scope": "Georgia",
+  "makes": [
+    "DAF",
+    "Volvo",
+    "Scania",
+    "MAN",
+    "Mercedes-Benz",
+    "Renault Trucks",
+    "Iveco"
+  ],
+  "models": [],
+  "listings": []
+}
