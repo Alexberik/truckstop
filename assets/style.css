@@ -313,3 +313,15 @@ details[open]>summary .chev{transform:rotate(180deg)}
 
 .card.feature-focus{outline:2px solid var(--orange);outline-offset:3px;transition:outline-color .25s ease}
 @media(prefers-reduced-motion:reduce){.featured-track{animation:none;transform:none}.featured-viewport{overflow-x:auto}.featured-group-clone{display:none}.featured-item{transition:none}}
+
+
+/* Platform tabs: centered shop navigation and clear active section */
+.site-header.platform-page .hdr{display:flex;align-items:center;gap:clamp(14px,2vw,32px)}
+.site-header.platform-page .main-nav{flex:1 1 auto;min-width:0;justify-content:center;align-items:center;gap:clamp(14px,1.7vw,28px);text-align:center}
+.site-header.platform-page .main-nav>a,.site-header.platform-page .main-nav .catalog-link{display:inline-flex;align-items:center;justify-content:center;text-align:center;white-space:nowrap}
+.site-header.platform-page .main-nav>a:not(.home){color:#dfe5ea}
+.site-header.platform-page .main-nav>a[aria-current="page"]{color:#fff!important;font-weight:800;text-shadow:0 0 12px rgba(255,255,255,.16)}
+.site-header.platform-page .main-nav .home{color:#dfe5ea}
+.site-header.platform-page .main-nav .home::after{display:none}
+.site-header.platform-page .main-nav>a:hover{color:#fff}
+@media(max-width:980px){.site-header.platform-page .main-nav{display:none}}
