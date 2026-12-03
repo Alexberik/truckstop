@@ -59,6 +59,8 @@ export default async function DashboardPage({ searchParams }: Props) {
 
   const modules = [
     ["/dashboard/orders", ru ? "Заказы клиентов" : "Customer orders", ru ? "Обработка заказов и статусы оплаты" : "Order fulfilment and payment status"],
+    ["/dashboard/customers", ru ? "CRM клиентов" : "Customer CRM", ru ? "Контакты, история заказов и согласия" : "Contacts, order history and consent records"],
+    ["/dashboard/audit", ru ? "Журнал действий" : "Audit log", ru ? "Контроль изменений и действий системы" : "Traceable changes and system activity"],
     ["/dashboard/products", ru ? "Каталог товаров" : "Product catalog", ru ? "67 карточек, цены, статусы и видимость на витрине" : "Products, prices, status and storefront visibility"],
     ["/dashboard/inventory", ru ? "Склад и остатки" : "Inventory control", ru ? "Остатки, резервы и движения" : "Stock balances, reservations and movements"],
     ["/dashboard/inbox", ru ? "Сообщения клиентов" : "Customer inbox", ru ? "Входящие диалоги и история сообщений" : "Customer conversations and message history"],
