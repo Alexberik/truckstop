@@ -56,9 +56,11 @@
 
   /* ---------- search / truck brand / category / voltage / sort ---------- */
   var st = { q: "", cat: "all", brand: "all", volt: false, sort: "default" };
+  var expandedCatalog = false;
+  var catalogPageSize = 16;
   var order = cards.slice();
   function refresh() {
-    var shown = 0, list = cards.slice();
+    var shown = 0, matched = [], list = cards.slice();
     if (st.sort !== "default") {
       list.sort(function (a, b) {
         var pa = a.dataset.price === "" ? Infinity : +a.dataset.price, pb = b.dataset.price === "" ? Infinity : +b.dataset.price;
@@ -67,7 +69,7 @@
     } else list = order.slice();
     var grid = $("#grid"); list.forEach(function (c) { grid.appendChild(c); });
     var q = st.q.trim().toLowerCase();
-    cards.forEach(function (c) {
+    list.forEach(function (c) {
       var okC = st.cat === "all" || c.dataset.cat === st.cat;
       var br = (c.dataset.brands || "all").toLowerCase().split(",").map(function(x){return x.trim().replace(/[^a-z]/g, "");});
       var selectedBrand = st.brand.toLowerCase().replace(/[^a-z]/g, "");
@@ -75,9 +77,11 @@
       var okB = st.brand === "all" || br.indexOf("all") > -1 || br.indexOf(selectedBrand) > -1;
       var okV = !st.volt || /(12|24)[ ]*(\/[ ]*(12|24))?[ ]*[vв]/i.test((c.dataset.volt || "").trim());
       var okQ = !q || (c.dataset.name + " " + c.dataset.code + " " + c.dataset.desc).toLowerCase().indexOf(q) > -1;
-      var ok = okC && okB && okV && okQ; c.hidden = !ok; if (ok) shown++;
+      var ok = okC && okB && okV && okQ; c.hidden = !ok; if (ok) matched.push(c);
     });
-    var e = $("#empty"); if (e) e.hidden = shown !== 0;
+    matched.forEach(function (c, i) { c.hidden = !expandedCatalog && i >= catalogPageSize; if (!c.hidden) shown++; });
+    var more = $("#catalog-show-all"); if (more) more.hidden = expandedCatalog || matched.length <= catalogPageSize;
+    var e = $("#empty"); if (e) e.hidden = matched.length !== 0;
     var n = $("#brand-note"); if (n) n.textContent = st.brand === "all" ? "" : T.brandNote.replace("{b}", st.brand);
     $$("[data-g=cat]").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.v === st.cat ? "true" : "false"); });
     $$("[data-g=brand]").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.v === st.brand ? "true" : "false"); });
@@ -86,14 +90,17 @@
   function goCatalog() { var c = $("#catalog"); if (c) c.scrollIntoView({ behavior: "smooth", block: "start" }); }
   $$("[data-g]").forEach(function (b) {
     b.addEventListener("click", function () {
+      expandedCatalog = false;
       var g = b.dataset.g, v = b.dataset.v;
       if (g === "volt") st.volt = !st.volt; else if (g === "brand") st.brand = (st.brand === v && v !== "all") ? "all" : v; else st[g] = v;
       dds.forEach(function (d) { d.open = false; });
       refresh(); goCatalog();
     });
   });
-  var qi = $("#q"); if (qi) qi.addEventListener("input", function () { st.q = qi.value; refresh(); });
+  var qi = $("#q"); if (qi) qi.addEventListener("input", function () { expandedCatalog = false; st.q = qi.value; refresh(); });
   var so = $("#sort"); if (so) so.addEventListener("change", function () { st.sort = so.value; refresh(); });
+  var showAllCatalog = $("#catalog-show-all");
+  if (showAllCatalog) showAllCatalog.addEventListener("click", function () { expandedCatalog = true; refresh(); });
 
 
   /* ---------- featured product rail + extra product photos ---------- */
