@@ -341,3 +341,7 @@ details[open]>summary .chev{transform:rotate(180deg)}
 .site-header.platform-page .main-nav>a,.site-header.platform-page .main-nav summary{justify-content:flex-start;text-align:left;padding:6px 0}
 .site-header.platform-page .main-nav .home{color:var(--orange)}
 .site-header.platform-page .main-nav .home::after{display:block}
+
+/* Progressive catalogue reveal: show 16 products initially without changing card design. */
+.catalog-show-all{display:block;margin:20px auto 0;min-width:220px}
+.catalog-show-all[hidden]{display:none!important}
