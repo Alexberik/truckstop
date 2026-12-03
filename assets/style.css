@@ -334,3 +334,10 @@ details[open]>summary .chev{transform:rotate(180deg)}
 .site-header.platform-page .dd-menu a[aria-current="page"]{color:#fff;font-weight:900;background:#1b252e}
 .site-header.platform-page .cart-btn{text-decoration:none;color:inherit;display:grid;place-items:center}
 .site-header.platform-page .dd-menu a{text-decoration:none}
+
+/* Final alignment reset: keep the platform header geometry identical to the shop. */
+.site-header.platform-page .hdr{gap:clamp(18px,3vw,48px)}
+.site-header.platform-page .main-nav{flex:0 1 auto;min-width:0;justify-content:flex-start;align-items:center;gap:clamp(16px,2.2vw,36px);text-align:left}
+.site-header.platform-page .main-nav>a,.site-header.platform-page .main-nav summary{justify-content:flex-start;text-align:left;padding:6px 0}
+.site-header.platform-page .main-nav .home{color:var(--orange)}
+.site-header.platform-page .main-nav .home::after{display:block}
