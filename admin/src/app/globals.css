@@ -102,3 +102,17 @@
 .content-workspace{display:grid;grid-template-columns:minmax(320px,.85fr) minmax(0,1.4fr);gap:16px;margin-top:20px;align-items:start}.content-form{display:grid;gap:12px}.content-form label{display:grid;gap:6px;color:var(--muted);font-size:12px}.content-form h2{font:600 20px "Space Grotesk";margin:0 0 6px}.form-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.form-actions{display:flex;gap:10px;align-items:center}.inline-check{display:flex!important;align-items:center;gap:9px!important}.inline-check input{accent-color:var(--orange)}@media(max-width:980px){.content-workspace{grid-template-columns:1fr}}@media(max-width:560px){.form-row{grid-template-columns:1fr}}
 
 .media-uploader{display:grid;gap:7px;padding:12px;border:1px dashed var(--line);border-radius:9px;color:var(--muted);font-size:12px}.media-uploader input{max-width:100%;font-size:12px}.media-uploader small{color:var(--amber)}
+
+/* Order management module */
+.order-list{display:grid;gap:14px;margin-top:16px}
+.order-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.order-card-head h3{margin:7px 0 3px}
+.order-card-total{display:grid;justify-items:end;gap:8px;white-space:nowrap}
+.order-card-total strong{font-size:20px}
+.order-details{margin-top:14px;border-top:1px solid var(--line,#333);padding-top:12px}
+.order-details summary{cursor:pointer;font-weight:650}
+.order-summary{display:flex;flex-wrap:wrap;gap:14px 22px;padding:12px 0}
+.order-update-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:end;margin-top:14px}
+.order-update-form label{display:grid;gap:6px;font-size:13px}
+.order-update-form .order-note{grid-column:1/-1}
+@media(max-width:700px){.order-card-head{flex-direction:column}.order-card-total{justify-items:start}.order-update-form{grid-template-columns:1fr}}
