@@ -116,3 +116,18 @@
 .order-update-form label{display:grid;gap:6px;font-size:13px}
 .order-update-form .order-note{grid-column:1/-1}
 @media(max-width:700px){.order-card-head{flex-direction:column}.order-card-total{justify-items:start}.order-update-form{grid-template-columns:1fr}}
+
+
+/* AI proposal review */
+.ai-proposal-list{display:grid;gap:14px}
+.ai-proposal{display:grid;gap:12px}
+.ai-proposal-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.ai-proposal-head h3{font:600 17px "Space Grotesk";margin:6px 0}
+.ai-proposal-head p{font-size:12px;overflow-wrap:anywhere}
+.ai-proposal details summary{cursor:pointer;font-size:12px;font-weight:650}
+.ai-payload{white-space:pre-wrap;overflow-wrap:anywhere;max-height:360px;overflow:auto;padding:12px;border:1px solid var(--line);border-radius:9px;background:#10161b;font-size:11px;line-height:1.5}
+.ai-proposal-actions{display:flex;gap:10px;flex-wrap:wrap}
+.ai-proposal-actions .button{min-width:120px;cursor:pointer}
+.ai-proposal-actions .button:disabled{opacity:.55;cursor:not-allowed}
+.button.secondary{background:#242d35;border:1px solid var(--line);color:var(--text)}
+@media(max-width:560px){.ai-proposal-head{flex-direction:column}.ai-proposal-actions{display:grid;grid-template-columns:1fr 1fr}}
