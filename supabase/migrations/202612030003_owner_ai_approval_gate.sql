@@ -29,7 +29,7 @@ begin
   end if;
   if v_proposal.expires_at is not null and v_proposal.expires_at <= now() then
     update public.ai_action_proposals set status='expired' where id=p_proposal_id;
-    raise exception 'proposal_expired';
+    return jsonb_build_object('ok',false,'proposal_id',p_proposal_id,'status','expired','executed',false);
   end if;
 
   update public.ai_action_proposals
