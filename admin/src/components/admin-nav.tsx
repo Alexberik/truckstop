@@ -9,6 +9,7 @@ export default function AdminNav({lang="en",active}:{lang?:"en"|"ru";active:stri
     ["/dashboard/inventory",ru?"Склад":"Inventory","inventory"],
     ["/dashboard/inbox",ru?"Сообщения":"Inbox","inbox"],
     ["/dashboard/audit",ru?"Журнал действий":"Audit log","audit"],
+    ["/dashboard/ai",ru?"AI-подтверждения":"AI approvals","ai"],
     ["/dashboard/procurement",ru?"Закупки и цены":"Procurement & pricing","procurement"],
     ["/dashboard/vehicles",ru?"Техника":"Vehicles","vehicles"],
     ["/dashboard/jobs",ru?"Вакансии":"Jobs","jobs"],
