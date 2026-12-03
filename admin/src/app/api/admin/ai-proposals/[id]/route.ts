@@ -15,5 +15,6 @@ export async function PATCH(request:NextRequest,{params}:{params:Promise<{id:str
  if(body.decision!=="approved"&&body.decision!=="rejected")return NextResponse.json({error:"Decision must be approved or rejected"},{status:400});
  const {data,error}=await supabase.rpc("owner_decide_ai_proposal",{p_proposal_id:id,p_decision:body.decision});
  if(error)return NextResponse.json({error:error.message,code:error.code},{status:409});
+ if(data?.ok===false)return NextResponse.json({error:"Proposal expired and was marked as expired."},{status:409});
  return NextResponse.json({result:data},{headers:{"Cache-Control":"private, no-store"}});
 }
