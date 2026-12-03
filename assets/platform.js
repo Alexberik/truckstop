@@ -1,4 +1,18 @@
 (function () {
+  /* Match the shop header behavior on every platform page. */
+  const header = document.querySelector(".site-header");
+  if (header) {
+    const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 40);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+    const dropdowns = Array.from(document.querySelectorAll("details.dd"));
+    dropdowns.forEach((dropdown) => dropdown.addEventListener("toggle", () => {
+      if (dropdown.open) dropdowns.forEach((other) => { if (other !== dropdown) other.open = false; });
+    }));
+    document.addEventListener("click", (event) => {
+      dropdowns.forEach((dropdown) => { if (dropdown.open && !dropdown.contains(event.target)) dropdown.open = false; });
+    });
+  }
   const canonical = document.querySelector('link[rel="canonical"]');
   const pagePath = canonical ? new URL(canonical.href).pathname : "/truckstop/";
   const pathParts = pagePath.split("/").filter(Boolean);
