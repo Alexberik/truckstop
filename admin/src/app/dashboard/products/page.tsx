@@ -10,7 +10,7 @@ type ProductRow = {
   sale_currency: string | null; min_stock: number | null; voltage: string | null;
   storefront_stock_status: string | null; public_visible: boolean | null;
   product_translations: { language: string; name: string | null }[] | null;
-  product_images: { storage_path: string; sort_order: number; is_primary: boolean }[] | null;
+  product_images: { id: string; storage_path: string; sort_order: number; is_primary: boolean }[] | null;
 };
 
 export default async function Page({searchParams}:{searchParams:Promise<{lang?:string}>}) {
@@ -21,18 +21,15 @@ export default async function Page({searchParams}:{searchParams:Promise<{lang?:s
   if(!profile?.is_owner) return <main className="shell"><AdminNav lang={lang} active="products"/>Owner only</main>;
 
   const {data,error}=await s.from("products")
-    .select("id,sku,status,sale_price,sale_currency,min_stock,voltage,storefront_stock_status,public_visible,product_translations(language,name),product_images(storage_path,sort_order,is_primary)")
+    .select("id,sku,status,sale_price,sale_currency,min_stock,voltage,storefront_stock_status,public_visible,product_translations(language,name),product_images(id,storage_path,sort_order,is_primary)")
     .order("sku").limit(500);
 
   const products=(data||[] as unknown as ProductRow[]).map((raw:any)=>{
     const p=raw as ProductRow;
-    const image=[...(p.product_images||[])].sort((a,b)=>Number(b.is_primary)-Number(a.is_primary)||a.sort_order-b.sort_order)[0];
-    let imageUrl:string|null=null;
-    if(image?.storage_path){
-      if(/^https?:\/\//i.test(image.storage_path)) imageUrl=image.storage_path;
-      else imageUrl=s.storage.from("product-images").getPublicUrl(image.storage_path).data.publicUrl;
-    }
-    return {...p,imageUrl};
+    const images=[...(p.product_images||[])]
+      .sort((a,b)=>Number(b.is_primary)-Number(a.is_primary)||a.sort_order-b.sort_order)
+      .map(image=>({id:image.id,storagePath:image.storage_path,url:/^https?:\/\//i.test(image.storage_path)?image.storage_path:s.storage.from("product-images").getPublicUrl(image.storage_path).data.publicUrl,isPrimary:image.is_primary,sortOrder:image.sort_order}));
+    return {...p,images};
   });
 
   return <main className="shell">
