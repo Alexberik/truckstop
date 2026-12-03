@@ -325,3 +325,12 @@ details[open]>summary .chev{transform:rotate(180deg)}
 .site-header.platform-page .main-nav .home::after{display:none}
 .site-header.platform-page .main-nav>a:hover{color:#fff}
 @media(max-width:980px){.site-header.platform-page .main-nav{display:none}}
+
+/* ===== Platform pages: exact shop header with clear active location ===== */
+.site-header.platform-page .main-nav>a:not(.home){color:var(--muted);transition:color .2s,font-weight .2s}
+.site-header.platform-page .main-nav>a[aria-current="page"]{color:#fff;font-weight:900}
+.site-header.platform-page .main-nav>a:not(.home):hover{color:#fff}
+.site-header.platform-page .main-nav .cat-dd>summary{color:var(--muted)}
+.site-header.platform-page .dd-menu a[aria-current="page"]{color:#fff;font-weight:900;background:#1b252e}
+.site-header.platform-page .cart-btn{text-decoration:none;color:inherit;display:grid;place-items:center}
+.site-header.platform-page .dd-menu a{text-decoration:none}
