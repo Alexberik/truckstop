@@ -4,9 +4,11 @@ export default function AdminNav({lang="en",active}:{lang?:"en"|"ru";active:stri
   const links=[
     ["/dashboard",ru?"Обзор":"Overview","overview"],
     ["/dashboard/orders",ru?"Заказы":"Orders","orders"],
+    ["/dashboard/customers",ru?"Клиенты":"Customers","customers"],
     ["/dashboard/products",ru?"Товары":"Products","products"],
     ["/dashboard/inventory",ru?"Склад":"Inventory","inventory"],
     ["/dashboard/inbox",ru?"Сообщения":"Inbox","inbox"],
+    ["/dashboard/audit",ru?"Журнал действий":"Audit log","audit"],
     ["/dashboard/procurement",ru?"Закупки и цены":"Procurement & pricing","procurement"],
     ["/dashboard/vehicles",ru?"Техника":"Vehicles","vehicles"],
     ["/dashboard/jobs",ru?"Вакансии":"Jobs","jobs"],
