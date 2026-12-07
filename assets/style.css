@@ -174,7 +174,7 @@ details[open]>summary .chev{transform:rotate(180deg)}
 .socs{display:flex;gap:10px}
 .soc{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;transition:.2s}
 .soc img{width:22px;height:22px}
-.soc.wa{background:var(--wa)}.soc.fb{background:#1877F2}.soc.tt{background:#000;border:1px solid #333}
+.soc.wa{background:var(--wa)}.soc.fb{background:#1877F2}.soc.tt{background:#000;border:1px solid #333}.soc.ig{background:linear-gradient(135deg,#833ab4 0%,#fd1d1d 55%,#fcb045 100%)}
 .soc:hover{transform:translateY(-2px)}
 @media(max-width:1180px){.cb-in{grid-template-columns:1fr 1fr;gap:16px 0}.cb-item,.cb-follow{padding:6px 14px}.cb-item:first-child{padding-left:14px}.cb-item+.cb-item::before,.cb-map::before,.cb-follow::before{display:none}.cb-map{grid-column:1/-1;margin:0 14px;height:120px}.cb-follow{grid-column:1/-1}}
 @media(max-width:560px){.cb-in{grid-template-columns:1fr;padding:16px 12px}.cb-item b{font-size:16px}}
