@@ -383,3 +383,14 @@ details[open]>summary .chev{transform:rotate(180deg)}
 @media(max-width:900px){.platform-content .make-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.platform-content .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.platform-content>.hero{min-height:570px;padding:122px 20px 48px;background-position:62% center}.platform-content>.hero-platform-trucks{background-position:60% center}.platform-content>.hero-hub{background-position:61% center}.platform-content>.hero h1{font-size:clamp(38px,10vw,54px);max-width:95%}.platform-content>.hero p{font-size:16px;max-width:94%;line-height:1.55}.platform-content>.panel{width:calc(100% - 28px);margin:16px auto;padding:22px 18px;border-radius:14px}.platform-content .listing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.platform-content>.hero{min-height:550px;padding:116px 18px 40px}.platform-content>.hero .actions{width:100%;align-items:stretch}.platform-content>.hero .actions .btn{flex:1 1 100%;width:100%}.platform-content .make-grid,.platform-content .category-grid,.platform-content .listing-grid,.platform-content .calc-grid{grid-template-columns:1fr}.platform-content .make{min-height:62px}.platform-content .listing-card img{height:190px}}
+
+
+/* ===== JOBS: restore the shared TRUCK STOP platform design ===== */
+.platform-content>.hero-jobs{background-image:linear-gradient(90deg,rgba(5,9,13,.94) 0%,rgba(5,9,13,.78) 34%,rgba(5,9,13,.30) 70%,rgba(5,9,13,.12) 100%),linear-gradient(0deg,rgba(5,9,13,.58),transparent 58%),url('../truckstop-images/brand/hero-plate.webp');background-position:center 54%}
+.platform-content>.hero-jobs::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(5,9,13,.14),transparent 72%)}
+.platform-content>.hero-jobs>*{position:relative;z-index:1}
+.platform-content>.hero-jobs .actions .btn:first-child{background:linear-gradient(180deg,#ff9b3d,#f07826);border:1px solid #ff9b3d;color:#17100a}
+.platform-content>.hero-jobs .actions .btn.ghost{color:#f4f6f8}
+.platform-content>.panel .filters input{min-height:46px;flex:1 1 240px;border:1px solid #344451;border-radius:9px;background:#0a1118;color:#f4f6f8;padding:11px 14px}
+.platform-content>.panel .filters input::placeholder{color:#8e9ba6}
+@media(max-width:760px){.platform-content>.hero-jobs{background-position:60% center}}
