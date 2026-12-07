@@ -394,3 +394,9 @@ details[open]>summary .chev{transform:rotate(180deg)}
 .platform-content>.panel .filters input{min-height:46px;flex:1 1 240px;border:1px solid #344451;border-radius:9px;background:#0a1118;color:#f4f6f8;padding:11px 14px}
 .platform-content>.panel .filters input::placeholder{color:#8e9ba6}
 @media(max-width:760px){.platform-content>.hero-jobs{background-position:60% center}}
+
+
+/* ===== JOBS: lock identical Hero dimensions across EN / RU / KA ===== */
+.platform-content>.hero-jobs{height:clamp(520px,72svh,700px);min-height:clamp(520px,72svh,700px);max-height:none}
+@media(max-width:760px){.platform-content>.hero-jobs{height:570px;min-height:570px}}
+@media(max-width:520px){.platform-content>.hero-jobs{height:550px;min-height:550px}}
