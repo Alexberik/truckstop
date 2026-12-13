@@ -28,7 +28,7 @@
     item?.translations?.en?.[field] ||
     item?.[field] || "";
 
-  function makeCard(title, meta, description, imageUrl, imageSourceUrl, imageCredit) {
+  function makeCard(title, meta, description, imageUrl, imageSourceUrl, imageCredit, imageLicenseUrl, imageLicense) {
     const article = document.createElement("article");
     article.className = "listing-card";
     article.dataset.search = [title, meta, description].filter(Boolean).join(" ").toLowerCase();
@@ -43,6 +43,17 @@
         credit.className = "image-credit"; credit.href = source; credit.target = "_blank";
         credit.rel = "noopener noreferrer"; credit.textContent = "Photo: " + imageCredit;
         article.appendChild(credit);
+      }
+      const license = safeExternalUrl(imageLicenseUrl);
+      if (license && imageLicense) {
+        const licenseLink = document.createElement("a");
+        licenseLink.className = "image-credit";
+        licenseLink.href = license;
+        licenseLink.target = "_blank";
+        licenseLink.rel = "noopener noreferrer";
+        licenseLink.textContent = imageLicense;
+        licenseLink.style.display = "block";
+        article.appendChild(licenseLink);
       }
     }
     const heading = document.createElement("h3");
@@ -155,7 +166,7 @@
           .map(([key, value]) => key + ": " + String(value)).join(" · ");
         const typeLabel = item.vehicle_type === "trailer" ? (language === "ru" ? "Прицеп / полуприцеп" : language === "ka" ? "მისაბმელი" : "Trailer") : (language === "ru" ? "Грузовик" : language === "ka" ? "სატვირთო" : "Truck");
         const meta = [typeLabel, years, item.generation, specs].filter(Boolean).join(" · ");
-        const card = makeCard(title, meta, translated(item, "description"), item.image_urls?.[0], item.image_source_url, item.image_credit);
+        const card = makeCard(title, meta, translated(item, "description"), item.image_urls?.[0], item.image_source_url, item.image_credit, item.image_license_url, item.image_license);
         card.dataset.vehicleType = item.vehicle_type || "truck";
         if (item.source_url) {
           const label = language === "ru" ? "Информация производителя" : language === "ka" ? "მწარმოებლის ინფორმაცია" : "Manufacturer information";
