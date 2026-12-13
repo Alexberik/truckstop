@@ -199,7 +199,7 @@
           figure.style.margin = "16px 0";
           const img = document.createElement("img");
           img.src = illustration;
-          img.alt = translated(item, "illustration_alt") || item.illustration_alt?.[language] || title;
+          img.alt = item.illustration_alt?.[language] || translated(item, "title") || title;
           img.loading = "lazy";
           img.style.width = "100%";
           img.style.height = "auto";
