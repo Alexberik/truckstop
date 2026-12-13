@@ -511,6 +511,228 @@
       },
       "make_name": "Feldbinder",
       "is_published": true
+    },
+    {
+      "slug": "volvo-fh-aero-2026",
+      "name": "FH Aero / FH Aero Electric",
+      "vehicle_type": "truck",
+      "generation": "FH Aero generation · 2026 model-year reference",
+      "model_year_from": 2026,
+      "model_year_to": 2026,
+      "specs": {
+        "Cab": "Aerodynamic FH Aero cab",
+        "Powertrain": "Diesel / gas / electric variants by market",
+        "Use": "Long-haul and regional transport",
+        "Note": "Exact specification depends on market and configuration"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Volvo_FH_Aero.jpg?width=1200"
+      ],
+      "image_source_url": "https://www.volvotrucks.com/",
+      "image_credit": "Volvo Trucks · official model information",
+      "image_license": "Manufacturer image; reuse subject to source terms",
+      "description": "2026 model-year reference for Volvo FH Aero. The aerodynamic cab family is designed to reduce energy use; available drivetrains, power and equipment vary by market.",
+      "translations": {
+        "ru": {
+          "name": "FH Aero / FH Aero Electric",
+          "description": "Ориентир модельного 2026 года Volvo FH Aero. Аэродинамическая кабина разработана для снижения энергопотребления; силовые установки, мощность и оснащение зависят от рынка и комплектации."
+        },
+        "ka": {
+          "name": "FH Aero / FH Aero Electric",
+          "description": "Volvo FH Aero-ს 2026 სამოდელო წლის მაგალითი. აეროდინამიკური კაბინა ენერგიის მოხმარების შემცირებაზეა ორიენტირებული; ძრავა და აღჭურვილობა ბაზრის მიხედვით განსხვავდება."
+        },
+        "en": {
+          "name": "FH Aero / FH Aero Electric",
+          "description": "2026 model-year reference for Volvo FH Aero. The aerodynamic cab family is designed to reduce energy use; available drivetrains, power and equipment vary by market."
+        }
+      },
+      "make_name": "Volvo",
+      "is_published": true
+    },
+    {
+      "slug": "man-tgx-2026",
+      "name": "TGX",
+      "vehicle_type": "truck",
+      "generation": "MAN TGX · 2026 model-year reference",
+      "model_year_from": 2026,
+      "model_year_to": 2026,
+      "specs": {
+        "Cab": "GX / GM / GN cab variants",
+        "Powertrain": "D26 / D30 diesel variants by market",
+        "Use": "Long-haul and heavy transport",
+        "Note": "Engine, power and equipment depend on configuration"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/MAN_TGX_2020.jpg?width=1200"
+      ],
+      "image_source_url": "https://www.man.eu/",
+      "image_credit": "MAN Truck & Bus · official model information",
+      "image_license": "Manufacturer image; reuse subject to source terms",
+      "description": "MAN TGX model-year 2026 reference for long-distance and heavy-duty operations. Cab, engine output, axle configuration and assistance systems vary by specification and market.",
+      "translations": {
+        "ru": {
+          "name": "TGX",
+          "description": "MAN TGX модельного 2026 года для дальних и тяжёлых перевозок. Кабина, мощность двигателя, колёсная формула и системы помощи зависят от комплектации и рынка."
+        },
+        "ka": {
+          "name": "TGX",
+          "description": "MAN TGX 2026 სამოდელო წლის მოდელი შორ მანძილზე და მძიმე გადაზიდვებისთვის. კაბინა, ძრავის სიმძლავრე და ღერძების კონფიგურაცია კომპლექტაციაზეა დამოკიდებული."
+        },
+        "en": {
+          "name": "TGX",
+          "description": "MAN TGX model-year 2026 reference for long-distance and heavy-duty operations. Cab, engine output, axle configuration and assistance systems vary by specification and market."
+        }
+      },
+      "make_name": "MAN",
+      "is_published": true
+    },
+    {
+      "slug": "daf-xg-xg-plus-2026",
+      "name": "XG / XG+",
+      "vehicle_type": "truck",
+      "generation": "DAF New Generation · 2026 model-year reference",
+      "model_year_from": 2026,
+      "model_year_to": 2026,
+      "specs": {
+        "Cab": "XG / XG+ extended cab",
+        "Powertrain": "PACCAR MX range; market-dependent",
+        "Use": "Long-haul freight",
+        "Note": "Confirm engine rating and dimensions by VIN/specification"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/DAF_XG%2B.jpg?width=1200"
+      ],
+      "image_source_url": "https://www.daf.com/",
+      "image_credit": "DAF Trucks · official model information",
+      "image_license": "Manufacturer image; reuse subject to source terms",
+      "description": "DAF XG and XG+ 2026 model-year reference, focused on driver space and long-haul operation. Engine, emissions package and equipment vary by market.",
+      "translations": {
+        "ru": {
+          "name": "XG / XG+",
+          "description": "DAF XG и XG+ модельного 2026 года с увеличенным пространством кабины для дальних рейсов. Двигатель, экологическое исполнение и оснащение зависят от рынка."
+        },
+        "ka": {
+          "name": "XG / XG+",
+          "description": "DAF XG და XG+ 2026 სამოდელო წლის მოდელები ფართო კაბინით შორ მანძილზე მუშაობისთვის. ძრავა და აღჭურვილობა ბაზრის მიხედვით იცვლება."
+        },
+        "en": {
+          "name": "XG / XG+",
+          "description": "DAF XG and XG+ 2026 model-year reference, focused on driver space and long-haul operation. Engine, emissions package and equipment vary by market."
+        }
+      },
+      "make_name": "DAF",
+      "is_published": true
+    },
+    {
+      "slug": "scania-super-2026",
+      "name": "Super R / S",
+      "vehicle_type": "truck",
+      "generation": "Scania Super · 2026 model-year reference",
+      "model_year_from": 2026,
+      "model_year_to": 2026,
+      "specs": {
+        "Cab": "R / S series",
+        "Powertrain": "13-litre Super powertrain family; market-dependent",
+        "Use": "Regional and long-haul freight",
+        "Note": "Exact power rating and configuration vary"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Scania_S730.jpg?width=1200"
+      ],
+      "image_source_url": "https://www.scania.com/",
+      "image_credit": "Scania · official model information",
+      "image_license": "Manufacturer image; reuse subject to source terms",
+      "description": "Scania R and S series with Super powertrain family, listed as a 2026 model-year reference. Select exact engine output, cab and axle configuration from the vehicle's build specification.",
+      "translations": {
+        "ru": {
+          "name": "Super R / S",
+          "description": "Scania серий R и S с силовой линейкой Super, справочная модельная линейка 2026 года. Точную мощность, кабину и колёсную формулу нужно уточнять по спецификации конкретного автомобиля."
+        },
+        "ka": {
+          "name": "Super R / S",
+          "description": "Scania R და S სერიები Super ძალური აგრეგატით, 2026 სამოდელო წლის საორიენტაციო ხაზი. ზუსტი სიმძლავრე და კონფიგურაცია კონკრეტული ავტომობილის მონაცემებით უნდა შემოწმდეს."
+        },
+        "en": {
+          "name": "Super R / S",
+          "description": "Scania R and S series with Super powertrain family, listed as a 2026 model-year reference. Select exact engine output, cab and axle configuration from the vehicle's build specification."
+        }
+      },
+      "make_name": "Scania",
+      "is_published": true
+    },
+    {
+      "slug": "schmitz-sko-cool-2026",
+      "name": "S.KO COOL",
+      "vehicle_type": "trailer",
+      "generation": "Schmitz Cargobull · 2026 model-year reference",
+      "model_year_from": 2026,
+      "model_year_to": 2026,
+      "specs": {
+        "Body": "Insulated refrigerated semi-trailer",
+        "Length": "Approx. 13.6 m class; verify individual unit",
+        "Use": "Temperature-controlled freight",
+        "Options": "Cooling unit and multi-temperature options vary"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Schmitz_Cool_%26_Fresh.jpg?width=1200"
+      ],
+      "image_source_url": "https://www.cargobull.com/",
+      "image_credit": "Schmitz Cargobull · official product information",
+      "image_license": "Manufacturer image; reuse subject to source terms",
+      "description": "2026 refrigerated semi-trailer family reference. Insulation, cooling unit, axle configuration, payload and double-deck options depend on the exact specification.",
+      "translations": {
+        "ru": {
+          "name": "S.KO COOL",
+          "description": "Рефрижераторное семейство полуприцепов Schmitz Cargobull, модельный ориентир 2026 года. Изоляция, холодильная установка, оси, полезная нагрузка и double-deck зависят от конкретной спецификации."
+        },
+        "ka": {
+          "name": "S.KO COOL",
+          "description": "Schmitz Cargobull-ის 2026 წლის რეფრიჟერატორული ნახევრადმისაბმელის საორიენტაციო ხაზი. იზოლაცია, სამაცივრე დანადგარი და ტევადობა კონკრეტულ კომპლექტაციაზეა დამოკიდებული."
+        },
+        "en": {
+          "name": "S.KO COOL",
+          "description": "2026 refrigerated semi-trailer family reference. Insulation, cooling unit, axle configuration, payload and double-deck options depend on the exact specification."
+        }
+      },
+      "make_name": "Schmitz Cargobull",
+      "is_published": true
+    },
+    {
+      "slug": "krone-cool-liner-2026",
+      "name": "Cool Liner",
+      "vehicle_type": "trailer",
+      "generation": "KRONE · 2026 model-year reference",
+      "model_year_from": 2026,
+      "model_year_to": 2026,
+      "specs": {
+        "Body": "Refrigerated semi-trailer",
+        "Length": "13.6 m class; verify individual unit",
+        "Use": "Chilled and frozen goods",
+        "Options": "Cooling unit, axles and interior fittings vary"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Krone_Cool_Liner.jpg?width=1200"
+      ],
+      "image_source_url": "https://www.krone-trailer.com/",
+      "image_credit": "KRONE Trailer · official product information",
+      "image_license": "Manufacturer image; reuse subject to source terms",
+      "description": "KRONE Cool Liner refrigerated trailer family reference for 2026. Check the exact cooling unit, insulation, tare weight, payload and equipment of each trailer.",
+      "translations": {
+        "ru": {
+          "name": "Cool Liner",
+          "description": "Семейство рефрижераторных полуприцепов KRONE Cool Liner, ориентир 2026 года. Проверяйте холодильную установку, изоляцию, собственную массу, полезную нагрузку и оснащение конкретного прицепа."
+        },
+        "ka": {
+          "name": "Cool Liner",
+          "description": "KRONE Cool Liner-ის 2026 წლის რეფრიჟერატორული ნახევრადმისაბმელის ხაზი. გადაამოწმეთ სამაცივრე დანადგარი, იზოლაცია, საკუთარი მასა და ტვირთამწეობა."
+        },
+        "en": {
+          "name": "Cool Liner",
+          "description": "KRONE Cool Liner refrigerated trailer family reference for 2026. Check the exact cooling unit, insulation, tare weight, payload and equipment of each trailer."
+        }
+      },
+      "make_name": "Krone",
+      "is_published": true
     }
   ],
   "listings": []
