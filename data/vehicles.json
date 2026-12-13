@@ -525,12 +525,6 @@
         "Use": "Long-haul and regional transport",
         "Note": "Exact specification depends on market and configuration"
       },
-      "image_urls": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Volvo_FH_Aero.jpg?width=1200"
-      ],
-      "image_source_url": "https://www.volvotrucks.com/",
-      "image_credit": "Volvo Trucks · official model information",
-      "image_license": "Manufacturer image; reuse subject to source terms",
       "description": "2026 model-year reference for Volvo FH Aero. The aerodynamic cab family is designed to reduce energy use; available drivetrains, power and equipment vary by market.",
       "translations": {
         "ru": {
@@ -562,12 +556,6 @@
         "Use": "Long-haul and heavy transport",
         "Note": "Engine, power and equipment depend on configuration"
       },
-      "image_urls": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/MAN_TGX_2020.jpg?width=1200"
-      ],
-      "image_source_url": "https://www.man.eu/",
-      "image_credit": "MAN Truck & Bus · official model information",
-      "image_license": "Manufacturer image; reuse subject to source terms",
       "description": "MAN TGX model-year 2026 reference for long-distance and heavy-duty operations. Cab, engine output, axle configuration and assistance systems vary by specification and market.",
       "translations": {
         "ru": {
@@ -599,12 +587,6 @@
         "Use": "Long-haul freight",
         "Note": "Confirm engine rating and dimensions by VIN/specification"
       },
-      "image_urls": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/DAF_XG%2B.jpg?width=1200"
-      ],
-      "image_source_url": "https://www.daf.com/",
-      "image_credit": "DAF Trucks · official model information",
-      "image_license": "Manufacturer image; reuse subject to source terms",
       "description": "DAF XG and XG+ 2026 model-year reference, focused on driver space and long-haul operation. Engine, emissions package and equipment vary by market.",
       "translations": {
         "ru": {
@@ -636,12 +618,6 @@
         "Use": "Regional and long-haul freight",
         "Note": "Exact power rating and configuration vary"
       },
-      "image_urls": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Scania_S730.jpg?width=1200"
-      ],
-      "image_source_url": "https://www.scania.com/",
-      "image_credit": "Scania · official model information",
-      "image_license": "Manufacturer image; reuse subject to source terms",
       "description": "Scania R and S series with Super powertrain family, listed as a 2026 model-year reference. Select exact engine output, cab and axle configuration from the vehicle's build specification.",
       "translations": {
         "ru": {
@@ -673,12 +649,6 @@
         "Use": "Temperature-controlled freight",
         "Options": "Cooling unit and multi-temperature options vary"
       },
-      "image_urls": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Schmitz_Cool_%26_Fresh.jpg?width=1200"
-      ],
-      "image_source_url": "https://www.cargobull.com/",
-      "image_credit": "Schmitz Cargobull · official product information",
-      "image_license": "Manufacturer image; reuse subject to source terms",
       "description": "2026 refrigerated semi-trailer family reference. Insulation, cooling unit, axle configuration, payload and double-deck options depend on the exact specification.",
       "translations": {
         "ru": {
@@ -710,12 +680,6 @@
         "Use": "Chilled and frozen goods",
         "Options": "Cooling unit, axles and interior fittings vary"
       },
-      "image_urls": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Krone_Cool_Liner.jpg?width=1200"
-      ],
-      "image_source_url": "https://www.krone-trailer.com/",
-      "image_credit": "KRONE Trailer · official product information",
-      "image_license": "Manufacturer image; reuse subject to source terms",
       "description": "KRONE Cool Liner refrigerated trailer family reference for 2026. Check the exact cooling unit, insulation, tare weight, payload and equipment of each trailer.",
       "translations": {
         "ru": {
@@ -747,12 +711,6 @@
         "Use": "Long-haul freight",
         "Equipment": "Safety and driver-assistance packages vary by market"
       },
-      "image_urls": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz_Actros_L.jpg?width=1200"
-      ],
-      "image_source_url": "https://www.mercedes-benz-trucks.com/",
-      "image_credit": "Mercedes-Benz Trucks · official model family",
-      "image_license": "Manufacturer image; reuse subject to source terms",
       "description": "Mercedes-Benz Actros L with ProCabin, included as a 2026 model-year reference. Exact engine output, axle configuration, cab equipment and assistance systems depend on market and vehicle specification.",
       "translations": {
         "ru": {
@@ -784,12 +742,6 @@
         "Use": "Regional and long-haul routes where charging infrastructure supports operation",
         "Note": "Range and payload depend on conditions and configuration"
       },
-      "image_urls": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz_eActros_600.jpg?width=1200"
-      ],
-      "image_source_url": "https://www.mercedes-benz-trucks.com/",
-      "image_credit": "Mercedes-Benz Trucks · official model family",
-      "image_license": "Manufacturer image; reuse subject to source terms",
       "description": "Mercedes-Benz eActros 600 battery-electric heavy truck, listed as a 2026 model-year reference. Actual range, charging time and payload vary with route, weather, load, charging power and configuration.",
       "translations": {
         "ru": {
