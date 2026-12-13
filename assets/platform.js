@@ -170,6 +170,16 @@
     }
   }
 
+  function localizedCategory(category) {
+    const labels = {
+      "Loading & pallets": { en: "Loading & pallets", ru: "Загрузка и палеты", ka: "დატვირთვა და პალეტები" },
+      "Documents & CMR": { en: "Documents & CMR", ru: "Документы и CMR", ka: "დოკუმენტები და CMR" },
+      "Navigation": { en: "Navigation", ru: "Навигация", ka: "ნავიგაცია" },
+      "Good to Know": { en: "Good to Know", ru: "Полезно знать", ka: "სასარგებლო ინფორმაცია" }
+    };
+    return labels[category]?.[language] || category || "";
+  }
+
   async function loadArticles() {
     const target = document.querySelector("[data-hub-articles]");
     if (!target) return;
@@ -177,7 +187,23 @@
       const data = await fetchFeed("hub");
       (data.articles || []).filter((item) => item.status === "published").forEach((item) => {
         const title = translated(item, "title") || item.title;
-        const card = makeCard(title, item.category, translated(item, "excerpt") || item.excerpt, item.cover_image_url);
+        const card = makeCard(title, localizedCategory(item.category), translated(item, "excerpt") || item.excerpt, item.cover_image_url);
+        const illustration = safeExternalUrl(item.illustration_url ? new URL(item.illustration_url, location.origin).href : "");
+        if (illustration) {
+          const figure = document.createElement("figure");
+          figure.className = "guide-illustration";
+          figure.style.margin = "16px 0";
+          const img = document.createElement("img");
+          img.src = illustration;
+          img.alt = translated(item, "illustration_alt") || item.illustration_alt?.[language] || title;
+          img.loading = "lazy";
+          img.style.width = "100%";
+          img.style.height = "auto";
+          img.style.display = "block";
+          img.style.borderRadius = "12px";
+          figure.appendChild(img);
+          card.appendChild(figure);
+        }
         const body = translated(item, "body") || item.body;
         if (body) {
           const details = document.createElement("details");
@@ -189,7 +215,10 @@
           details.append(summary, content);
           card.appendChild(details);
         }
-        (item.source_urls || []).forEach((source, index) => addAction(card, source, "Source " + (index + 1)));
+        (item.source_urls || []).forEach((source, index) => {
+          const label = item.source_labels?.[language]?.[index] || (language === "ru" ? "Источник " : language === "ka" ? "წყარო " : "Source ") + (index + 1);
+          addAction(card, source, label);
+        });
         target.appendChild(card);
       });
     } catch (error) {
