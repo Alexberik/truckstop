@@ -337,12 +337,6 @@
         "Cooling unit": "Carrier / Thermo King (varies)",
         "Use": "Food and temperature-controlled cargo"
       },
-      "image_urls": [
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Schmitz_Cool_%26_Fresh.jpg?width=1200"
-      ],
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Schmitz_Cool_%26_Fresh.jpg",
-      "image_credit": "Midnight Runner · Wikimedia Commons",
-      "image_license": "CC BY-SA 3.0 / GFDL",
       "description": "Insulated semi-trailer for chilled and frozen goods. Inspect insulation panels, door seals, floor condition, cooling-unit hours and service history; the refrigeration unit is a separate maintenance cost.",
       "translations": {
         "ru": {
