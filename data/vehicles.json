@@ -698,14 +698,7 @@
       },
       "make_name": "Schmitz Cargobull",
       "is_published": true,
-      "source_url": "https://www.cargobull.com/",
-      "image_urls": [
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Schmitz_Cool_%26_Fresh.jpg/960px-Schmitz_Cool_%26_Fresh.jpg"
-      ],
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Schmitz_Cool_%26_Fresh.jpg",
-      "image_credit": "Midnight Runner",
-      "image_license": "CC BY-SA 3.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "source_url": "https://www.cargobull.com/"
     },
     {
       "slug": "krone-cool-liner-2026",
