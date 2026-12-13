@@ -542,7 +542,14 @@
       },
       "make_name": "Volvo",
       "is_published": true,
-      "source_url": "https://www.volvotrucks.com/en-en/trucks/models/volvo-fh-aero.html"
+      "source_url": "https://www.volvotrucks.com/en-en/trucks/models/volvo-fh-aero.html",
+      "image_urls": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Volvo_FH_Aero_560_IAA_Transportation_2026_%28DSC8397%29.jpg/1280px-Volvo_FH_Aero_560_IAA_Transportation_2026_%28DSC8397%29.jpg"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Volvo_FH_Aero_560_IAA_Transportation_2026_(DSC8397).jpg",
+      "image_credit": "MarcelX42",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
       "slug": "man-tgx-2026",
@@ -574,7 +581,14 @@
       },
       "make_name": "MAN",
       "is_published": true,
-      "source_url": "https://www.man.eu/global/en/truck/all-models/the-man-tgx/overview/tgx-overview.html"
+      "source_url": "https://www.man.eu/global/en/truck/all-models/the-man-tgx/overview/tgx-overview.html",
+      "image_urls": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/MAN_TGX_18.470_IAA_Transportation_2026_%28DSC8854%29.jpg/1280px-MAN_TGX_18.470_IAA_Transportation_2026_%28DSC8854%29.jpg"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:MAN_TGX_18.470_IAA_Transportation_2026_(DSC8854).jpg",
+      "image_credit": "MarcelX42",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
       "slug": "daf-xg-xg-plus-2026",
@@ -606,7 +620,14 @@
       },
       "make_name": "DAF",
       "is_published": true,
-      "source_url": "https://www.daf.com/"
+      "source_url": "https://www.daf.com/",
+      "image_urls": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/DAF_XG%2B_530_IAA_Transportation_2026_%28DSC0674%29.jpg/1280px-DAF_XG%2B_530_IAA_Transportation_2026_%28DSC0674%29.jpg"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:DAF_XG%2B_530_IAA_Transportation_2026_(DSC0674).jpg",
+      "image_credit": "MarcelX42",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
       "slug": "scania-super-2026",
@@ -638,7 +659,14 @@
       },
       "make_name": "Scania",
       "is_published": true,
-      "source_url": "https://www.scania.com/group/en/home/products-and-services/trucks.html"
+      "source_url": "https://www.scania.com/group/en/home/products-and-services/trucks.html",
+      "image_urls": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Scania_Super_430_R_IAA_Transportation_2026_%28DSC9441%29.jpg/1280px-Scania_Super_430_R_IAA_Transportation_2026_%28DSC9441%29.jpg"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Scania_Super_430_R_IAA_Transportation_2026_(DSC9441).jpg",
+      "image_credit": "MarcelX42",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
       "slug": "schmitz-sko-cool-2026",
@@ -670,7 +698,14 @@
       },
       "make_name": "Schmitz Cargobull",
       "is_published": true,
-      "source_url": "https://www.cargobull.com/"
+      "source_url": "https://www.cargobull.com/",
+      "image_urls": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Schmitz_Cool_%26_Fresh.jpg/960px-Schmitz_Cool_%26_Fresh.jpg"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Schmitz_Cool_%26_Fresh.jpg",
+      "image_credit": "Midnight Runner",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
       "slug": "krone-cool-liner-2026",
@@ -702,7 +737,14 @@
       },
       "make_name": "Krone",
       "is_published": true,
-      "source_url": "https://www.krone-trailer.com/"
+      "source_url": "https://www.krone-trailer.com/",
+      "image_urls": [
+        "https://upload.wikimedia.org/wikipedia/commons/9/98/Csm_20b04004_Krone-Cool-Liner_96beb9ffbf.jpg"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Csm_20b04004_Krone-Cool-Liner_96beb9ffbf.jpg",
+      "image_credit": "Hermann Beusing / Bernard Krone Holding",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
       "slug": "mercedes-actros-l-procabin-2026",
@@ -734,7 +776,14 @@
       },
       "make_name": "Mercedes-Benz",
       "is_published": true,
-      "source_url": "https://www.mercedes-benz-trucks.com/"
+      "source_url": "https://www.mercedes-benz-trucks.com/",
+      "image_urls": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mercedes-Benz_Actros_L_ProCabin%2C_Nufam_2025%2C_Rheinstetten_%2820250927-P1051282%29.jpg/1280px-Mercedes-Benz_Actros_L_ProCabin%2C_Nufam_2025%2C_Rheinstetten_%2820250927-P1051282%29.jpg"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Actros_L_ProCabin,_Nufam_2025,_Rheinstetten_(20250927-P1051282).jpg",
+      "image_credit": "Matti Blume",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
       "slug": "mercedes-eactros-600-2026",
@@ -766,7 +815,14 @@
       },
       "make_name": "Mercedes-Benz",
       "is_published": true,
-      "source_url": "https://www.mercedes-benz-trucks.com/int/en/trucks/eactros.html"
+      "source_url": "https://www.mercedes-benz-trucks.com/int/en/trucks/eactros.html",
+      "image_urls": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Mercedes-Benz_eActros_600_L_IAA_Transportation_2026_%28DSC7221%29.jpg/1280px-Mercedes-Benz_eActros_600_L_IAA_Transportation_2026_%28DSC7221%29.jpg"
+      ],
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_eActros_600_L_IAA_Transportation_2026_(DSC7221).jpg",
+      "image_credit": "MarcelX42",
+      "image_license": "CC BY-SA 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   ],
   "listings": []
