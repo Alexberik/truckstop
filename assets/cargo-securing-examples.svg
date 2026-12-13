@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="t d">
+<title id="t">Examples of cargo securing methods</title><desc id="d">Illustrative examples of pallet top-over lashing, direct lashing, blocking, anti-slip mats and chocks for drums.</desc>
+<defs><style>.bg{fill:#111820}.panel{fill:#1b2630;stroke:#465563;stroke-width:2}.title{font:700 32px Arial,sans-serif;fill:#fff}.label{font:700 23px Arial,sans-serif;fill:#ffb14a}.small{font:18px Arial,sans-serif;fill:#c5d0d9}.floor{fill:#303b45;stroke:#aab6c1;stroke-width:2}.box{fill:#b87837;stroke:#ffe0a8;stroke-width:2}.strap{stroke:#f4a340;stroke-width:9;fill:none;stroke-linecap:round}.chain{stroke:#c6d0d9;stroke-width:6;fill:none;stroke-dasharray:9 6}.block{fill:#7e8b97;stroke:#d6dee5;stroke-width:2}.mat{fill:#267c77;stroke:#6ce0d1;stroke-width:2}</style></defs>
+<rect class="bg" width="1600" height="1040"/>
+<text class="title" x="70" y="65">CARGO SECURING · VISUAL EXAMPLES</text>
+<text class="small" x="70" y="100">Choose a method from the cargo, vehicle body, rated lashing points and a calculated securing plan.</text>
+<g transform="translate(60 145)">
+<rect class="panel" width="700" height="380" rx="18"/><text class="label" x="28" y="44">1 · PALLETISED LOAD — TOP-OVER LASHING</text>
+<rect class="floor" x="60" y="110" width="570" height="180" rx="8"/>
+<rect class="mat" x="130" y="190" width="420" height="70" rx="4"/>
+<rect class="box" x="150" y="125" width="110" height="60" rx="4"/><rect class="box" x="270" y="125" width="110" height="60" rx="4"/><rect class="box" x="390" y="125" width="110" height="60" rx="4"/><rect class="box" x="150" y="197" width="110" height="60" rx="4"/><rect class="box" x="270" y="197" width="110" height="60" rx="4"/>
+<path class="strap" d="M170 115 Q170 85 260 85 Q350 85 350 115 M430 115 Q430 85 520 85 Q610 85 610 115"/>
+<text class="small" x="65" y="330">Straps pass over the load; mats increase friction where suitable.</text>
+</g>
+<g transform="translate(840 145)">
+<rect class="panel" width="700" height="380" rx="18"/><text class="label" x="28" y="44">2 · MACHINERY — DIRECT LASHING</text>
+<rect class="floor" x="60" y="110" width="570" height="180" rx="8"/>
+<rect class="box" x="245" y="145" width="220" height="110" rx="8"/>
+<circle cx="275" cy="265" r="9" fill="#e3e9ef"/><circle cx="435" cy="265" r="9" fill="#e3e9ef"/>
+<path class="chain" d="M245 160 L120 115 M465 160 L580 115 M245 240 L120 285 M465 240 L580 285"/>
+<circle cx="120" cy="115" r="8" fill="#f4a340"/><circle cx="580" cy="115" r="8" fill="#f4a340"/><circle cx="120" cy="285" r="8" fill="#f4a340"/><circle cx="580" cy="285" r="8" fill="#f4a340"/>
+<text class="small" x="65" y="330">Chains connect designated cargo points to rated lashing points.</text>
+</g>
+<g transform="translate(60 570)">
+<rect class="panel" width="700" height="380" rx="18"/><text class="label" x="28" y="44">3 · BLOCKING / FORM-FIT</text>
+<rect class="floor" x="60" y="110" width="570" height="180" rx="8"/>
+<rect class="block" x="95" y="135" width="35" height="125" rx="3"/>
+<rect class="box" x="130" y="135" width="170" height="125" rx="5"/>
+<rect class="box" x="305" y="135" width="170" height="125" rx="5"/>
+<rect class="block" x="475" y="135" width="35" height="125" rx="3"/>
+<text class="small" x="65" y="330">Use rated headboards, beams, stanchions or void fillers.</text>
+</g>
+<g transform="translate(840 570)">
+<rect class="panel" width="700" height="380" rx="18"/><text class="label" x="28" y="44">4 · DRUMS — CHOCKS + LASHING</text>
+<rect class="floor" x="60" y="110" width="570" height="180" rx="8"/>
+<ellipse cx="260" cy="185" rx="70" ry="52" fill="#8b99a6" stroke="#dbe3ea" stroke-width="3"/>
+<ellipse cx="440" cy="185" rx="70" ry="52" fill="#8b99a6" stroke="#dbe3ea" stroke-width="3"/>
+<path class="block" d="M180 245 l25 -30 25 30z M355 245 l25 -30 25 30z M500 245 l25 -30 25 30z"/>
+<path class="strap" d="M190 125 Q350 70 510 125"/>
+<text class="small" x="65" y="330">Prevent rolling with suitable chocks; secure against all directions.</text>
+</g>
+<text class="small" x="70" y="1005">Illustrative only. Calculate lashing forces and verify labels, angles, friction, body strength and anchor-point capacity before use.</text>
+</svg>
