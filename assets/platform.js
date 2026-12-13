@@ -157,6 +157,10 @@
         const meta = [typeLabel, years, item.generation, specs].filter(Boolean).join(" · ");
         const card = makeCard(title, meta, translated(item, "description"), item.image_urls?.[0], item.image_source_url, item.image_credit);
         card.dataset.vehicleType = item.vehicle_type || "truck";
+        if (item.source_url) {
+          const label = language === "ru" ? "Информация производителя" : language === "ka" ? "მწარმოებლის ინფორმაცია" : "Manufacturer information";
+          addAction(card, item.source_url, label);
+        }
         target.appendChild(card);
       });
       const type = document.querySelector("[data-model-type]");
