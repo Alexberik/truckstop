@@ -185,6 +185,7 @@
           summary.textContent = language === "ru" ? "Читать материал" : language === "ka" ? "მასალის წაკითხვა" : "Read guide";
           const content = document.createElement("p");
           content.textContent = body;
+          content.style.whiteSpace = "pre-line";
           details.append(summary, content);
           card.appendChild(details);
         }
