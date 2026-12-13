@@ -733,6 +733,80 @@
       },
       "make_name": "Krone",
       "is_published": true
+    },
+    {
+      "slug": "mercedes-actros-l-procabin-2026",
+      "name": "Actros L ProCabin",
+      "vehicle_type": "truck",
+      "generation": "Actros L ProCabin · 2026 model-year reference",
+      "model_year_from": 2026,
+      "model_year_to": 2026,
+      "specs": {
+        "Cab": "ProCabin aerodynamic long-haul cab",
+        "Powertrain": "Diesel; engine rating varies by configuration",
+        "Use": "Long-haul freight",
+        "Equipment": "Safety and driver-assistance packages vary by market"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz_Actros_L.jpg?width=1200"
+      ],
+      "image_source_url": "https://www.mercedes-benz-trucks.com/",
+      "image_credit": "Mercedes-Benz Trucks · official model family",
+      "image_license": "Manufacturer image; reuse subject to source terms",
+      "description": "Mercedes-Benz Actros L with ProCabin, included as a 2026 model-year reference. Exact engine output, axle configuration, cab equipment and assistance systems depend on market and vehicle specification.",
+      "translations": {
+        "ru": {
+          "name": "Actros L ProCabin",
+          "description": "Mercedes-Benz Actros L с кабиной ProCabin, ориентир модельного 2026 года. Мощность двигателя, колёсная формула, оснащение кабины и системы помощи зависят от рынка и конкретной спецификации."
+        },
+        "ka": {
+          "name": "Actros L ProCabin",
+          "description": "Mercedes-Benz Actros L ProCabin კაბინით, 2026 სამოდელო წლის საორიენტაციო მოდელი. ძრავის სიმძლავრე და აღჭურვილობა კონკრეტულ კონფიგურაციაზეა დამოკიდებული."
+        },
+        "en": {
+          "name": "Actros L ProCabin",
+          "description": "Mercedes-Benz Actros L with ProCabin, included as a 2026 model-year reference. Exact engine output, axle configuration, cab equipment and assistance systems depend on market and vehicle specification."
+        }
+      },
+      "make_name": "Mercedes-Benz",
+      "is_published": true
+    },
+    {
+      "slug": "mercedes-eactros-600-2026",
+      "name": "eActros 600",
+      "vehicle_type": "truck",
+      "generation": "eActros 600 · 2026 model-year reference",
+      "model_year_from": 2026,
+      "model_year_to": 2026,
+      "specs": {
+        "Drive": "Battery-electric long-haul truck",
+        "Battery": "Approx. 600 kWh installed battery capacity (model designation)",
+        "Use": "Regional and long-haul routes where charging infrastructure supports operation",
+        "Note": "Range and payload depend on conditions and configuration"
+      },
+      "image_urls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz_eActros_600.jpg?width=1200"
+      ],
+      "image_source_url": "https://www.mercedes-benz-trucks.com/",
+      "image_credit": "Mercedes-Benz Trucks · official model family",
+      "image_license": "Manufacturer image; reuse subject to source terms",
+      "description": "Mercedes-Benz eActros 600 battery-electric heavy truck, listed as a 2026 model-year reference. Actual range, charging time and payload vary with route, weather, load, charging power and configuration.",
+      "translations": {
+        "ru": {
+          "name": "eActros 600",
+          "description": "Тяжёлый электрический грузовик Mercedes-Benz eActros 600, модельный ориентир 2026 года. Реальный запас хода, время зарядки и полезная нагрузка зависят от маршрута, погоды, груза, мощности зарядки и комплектации."
+        },
+        "ka": {
+          "name": "eActros 600",
+          "description": "Mercedes-Benz eActros 600 ელექტრო მძიმე სატვირთო, 2026 წლის საორიენტაციო მოდელი. სავალი მანძილი, დამუხტვის დრო და ტვირთამწეობა მარშრუტზე, ამინდსა და კონფიგურაციაზეა დამოკიდებული."
+        },
+        "en": {
+          "name": "eActros 600",
+          "description": "Mercedes-Benz eActros 600 battery-electric heavy truck, listed as a 2026 model-year reference. Actual range, charging time and payload vary with route, weather, load, charging power and configuration."
+        }
+      },
+      "make_name": "Mercedes-Benz",
+      "is_published": true
     }
   ],
   "listings": []
