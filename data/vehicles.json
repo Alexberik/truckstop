@@ -606,7 +606,7 @@
       },
       "make_name": "DAF",
       "is_published": true,
-      "source_url": "https://www.daf.com/en/trucks/daf-xg"
+      "source_url": "https://www.daf.com/"
     },
     {
       "slug": "scania-super-2026",
@@ -734,7 +734,7 @@
       },
       "make_name": "Mercedes-Benz",
       "is_published": true,
-      "source_url": "https://www.mercedes-benz-trucks.com/int/en/trucks/actros-l.html"
+      "source_url": "https://www.mercedes-benz-trucks.com/"
     },
     {
       "slug": "mercedes-eactros-600-2026",
@@ -745,7 +745,7 @@
       "model_year_to": 2026,
       "specs": {
         "Drive": "Battery-electric long-haul truck",
-        "Battery": "Approx. 600 kWh installed battery capacity (model designation)",
+        "Battery": "621 kWh installed capacity (manufacturer specification; usable energy differs)",
         "Use": "Regional and long-haul routes where charging infrastructure supports operation",
         "Note": "Range and payload depend on conditions and configuration"
       },
