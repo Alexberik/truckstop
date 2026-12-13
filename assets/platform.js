@@ -168,6 +168,7 @@
         const meta = [typeLabel, years, item.generation, specs].filter(Boolean).join(" · ");
         const card = makeCard(title, meta, translated(item, "description"), item.image_urls?.[0], item.image_source_url, item.image_credit, item.image_license_url, item.image_license);
         card.dataset.vehicleType = item.vehicle_type || "truck";
+        card.dataset.make = make;
         if (item.source_url) {
           const label = language === "ru" ? "Информация производителя" : language === "ka" ? "მწარმოებლის ინფორმაცია" : "Manufacturer information";
           addAction(card, item.source_url, label);
@@ -175,9 +176,25 @@
         target.appendChild(card);
       });
       const type = document.querySelector("[data-model-type]");
-      const filter = () => target.querySelectorAll(".listing-card").forEach((card) => {
-        card.hidden = !!(type?.value && card.dataset.vehicleType !== type.value);
-      });
+      const makeButtons = Array.from(document.querySelectorAll("[data-make-filter]"));
+      let selectedMake = "";
+      const filter = () => {
+        target.querySelectorAll(".listing-card").forEach((card) => {
+          card.hidden = !!(
+            (type?.value && card.dataset.vehicleType !== type.value) ||
+            (selectedMake && card.dataset.make !== selectedMake)
+          );
+        });
+        makeButtons.forEach((button) => {
+          const active = (button.dataset.makeFilter || "") === selectedMake;
+          button.classList.toggle("is-active", active);
+          button.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+      };
+      makeButtons.forEach((button) => button.addEventListener("click", () => {
+        selectedMake = button.dataset.makeFilter || "";
+        filter();
+      }));
       type?.addEventListener("change", filter);
       filter();
     } catch (error) {
