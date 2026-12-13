@@ -541,7 +541,8 @@
         }
       },
       "make_name": "Volvo",
-      "is_published": true
+      "is_published": true,
+      "source_url": "https://www.volvotrucks.com/en-en/trucks/models/volvo-fh-aero.html"
     },
     {
       "slug": "man-tgx-2026",
@@ -572,7 +573,8 @@
         }
       },
       "make_name": "MAN",
-      "is_published": true
+      "is_published": true,
+      "source_url": "https://www.man.eu/global/en/truck/all-models/the-man-tgx/overview/tgx-overview.html"
     },
     {
       "slug": "daf-xg-xg-plus-2026",
@@ -603,7 +605,8 @@
         }
       },
       "make_name": "DAF",
-      "is_published": true
+      "is_published": true,
+      "source_url": "https://www.daf.com/en/trucks/daf-xg"
     },
     {
       "slug": "scania-super-2026",
@@ -634,7 +637,8 @@
         }
       },
       "make_name": "Scania",
-      "is_published": true
+      "is_published": true,
+      "source_url": "https://www.scania.com/group/en/home/products-and-services/trucks.html"
     },
     {
       "slug": "schmitz-sko-cool-2026",
@@ -665,7 +669,8 @@
         }
       },
       "make_name": "Schmitz Cargobull",
-      "is_published": true
+      "is_published": true,
+      "source_url": "https://www.cargobull.com/"
     },
     {
       "slug": "krone-cool-liner-2026",
@@ -696,7 +701,8 @@
         }
       },
       "make_name": "Krone",
-      "is_published": true
+      "is_published": true,
+      "source_url": "https://www.krone-trailer.com/"
     },
     {
       "slug": "mercedes-actros-l-procabin-2026",
@@ -727,7 +733,8 @@
         }
       },
       "make_name": "Mercedes-Benz",
-      "is_published": true
+      "is_published": true,
+      "source_url": "https://www.mercedes-benz-trucks.com/int/en/trucks/actros-l.html"
     },
     {
       "slug": "mercedes-eactros-600-2026",
@@ -758,7 +765,8 @@
         }
       },
       "make_name": "Mercedes-Benz",
-      "is_published": true
+      "is_published": true,
+      "source_url": "https://www.mercedes-benz-trucks.com/int/en/trucks/eactros.html"
     }
   ],
   "listings": []
